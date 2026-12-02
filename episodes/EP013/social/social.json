@@ -1,0 +1,85 @@
+{
+  "$comment": "Nội dung social EP013, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP013). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP013",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Sếp biết cây đã được thay: Kiên là người thứ ba thay cây, người thứ hai là chính Sếp (tưới trà mỗi ngày); thứ có từ ngày mở công ty chỉ là cái chậu.",
+    "keepSecret": [
+      "người thứ ba thay cây",
+      "Sếp cũng từng làm chết cây",
+      "chỉ có cái chậu là từ ngày mở công ty"
+    ],
+    "allowedPremise": "Sếp giao Kiên chăm chậu cây mười hai năm tuổi. Kiên chăm kỹ tới mức cây úng nước, phải lén mua cây giống hệt; Trinh bắt gặp và đòi trà sữa để giữ bí mật.",
+    "punchlineMustNotAppear": [
+      "người thứ ba",
+      "người thứ hai",
+      "thay cây",
+      "cái chậu",
+      "ấm trà",
+      "tưới trà"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Chăm cây giúp sếp 🌱 | Hài công sở",
+      "body": "Sếp giao Kiên chăm chậu cây “theo anh từ ngày mở công ty”. Kiên chăm hết mình: tưới ngày ba lần, pha nước dinh dưỡng, mở nhạc cho cây nghe. Ba tuần trôi qua, cây vàng lá. Bảy giờ sáng hôm sau, Kiên lén ôm vào một chậu cây giống hệt… và bị Trinh bắt gặp.\n\nBạn đã từng “chăm” chết cây nào chưa?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Sếp: “Cây này theo anh mười hai năm rồi. Em chăm giúp anh nhé.” 🌱\nKiên: tưới ngày ba lần.\n\nChuyện gì xảy ra sau ba tuần?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP013.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP013.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 60000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

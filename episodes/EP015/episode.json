@@ -1,0 +1,56 @@
+{
+  "id": "EP015",
+  "title": "Ảnh thẻ nhân viên",
+  "contentVersion": 1,
+  "contentHash": "7d79933ade71feca8896b1196f3d262407a329a873a1b8d680de1c08fca64a09",
+  "createdAt": "2026-11-20T09:05:14.485Z",
+  "duration": {
+    "contentEndSec": 86.25,
+    "videoSec": 86.272,
+    "durationInFrames": 2588,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP015",
+    "episodeJson": "episodes/EP015/episode.json",
+    "episodeLock": "episodes/EP015/.lock",
+    "scriptDir": "episodes/EP015/script",
+    "script": "episodes/EP015/script/script.json",
+    "scriptMd": "episodes/EP015/script/script.md",
+    "timeline": "episodes/EP015/script/timeline.json",
+    "audioDir": "episodes/EP015/audio",
+    "preview": "episodes/EP015/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP015/audio/lines",
+    "assetsDir": "episodes/EP015/assets",
+    "exportsDir": "episodes/EP015/exports",
+    "video": "episodes/EP015/exports/EP015.mp4",
+    "captions": "episodes/EP015/exports/EP015.srt",
+    "thumbnailsDir": "episodes/EP015/thumbnails",
+    "thumbnail9x16": "episodes/EP015/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP015/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP015/social",
+    "social": "episodes/EP015/social/social.json",
+    "reportsDir": "episodes/EP015/reports",
+    "qaReport": "episodes/EP015/reports/qa-report.md",
+    "captionsQc": "episodes/EP015/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP015/delivery",
+    "publicAudio": "public/audio/episodes/EP015/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "79a5e10c01239a3f242835721c3564a0bef10c5ae134a821bf818bc163ef707f",
+    "sharedAssetsHash": "738474e3b0de0c722f1153982251e10e5d73ef5cc2f0f3560f42a53a2cfb6641",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep015-staging.ts",
+    "stagingHash": "929ba09625c2f284db27f7671145678f87808f347e974822f3550c84275c88d9",
+    "thumbnailDesignHash": "7798382dc9251d8e734ad0bd93df1791b664b926d1eeb4d42815aee679b078ea"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-20",
+      "tool": "npm run episode:verify -- EP015",
+      "result": "10/10 đạt",
+      "videoSha256": "e1ee373ba150ff612c12489c102ab25727473343421beae6811666bb050f0753"
+    }
+  }
+}

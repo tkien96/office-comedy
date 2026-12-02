@@ -1,6 +1,11 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import {
+  ElevatorBackground,
+  LobbyBackground,
+  CafeBackground,
+  HotelBackground,
+  StairwellBackground,
   MeetingRoomBackground,
   OfficeBackground,
   PantryBackground,
@@ -10,7 +15,7 @@ import { VIDEO } from "../design/tokens";
 import { SafeAreaOverlay } from "../ui/Overlays";
 
 const SCALE = 0.6;
-export const BG_SHEET = { width: 2240, height: 1400 } as const;
+export const BG_SHEET = { width: 2240, height: 3880 } as const;
 
 const Thumb: React.FC<{ title: string; children: React.ReactNode }> = ({ title, children }) => (
   <div>
@@ -60,6 +65,25 @@ export const BackgroundSheet: React.FC = () => (
       </Thumb>
       <Thumb title="Pantry">
         <PantryBackground steam={1} />
+      </Thumb>
+    </div>
+    <div style={{ display: "flex", gap: 60, padding: "0 60px 30px" }}>
+      <Thumb title="Sảnh tòa nhà">
+        <LobbyBackground />
+      </Thumb>
+      <Thumb title="Thang máy">
+        <ElevatorBackground floor={7} lit={12} />
+      </Thumb>
+      <Thumb title="Quán cà phê">
+        <CafeBackground />
+      </Thumb>
+    </div>
+    <div style={{ display: "flex", gap: 60, padding: "0 60px 30px" }}>
+      <Thumb title="Phòng khách sạn">
+        <HotelBackground tv={0.3} />
+      </Thumb>
+      <Thumb title="Cầu thang bộ">
+        <StairwellBackground floor={7} />
       </Thumb>
     </div>
   </AbsoluteFill>

@@ -1,0 +1,56 @@
+{
+  "id": "EP021",
+  "title": "Một ngày không nói dạ",
+  "contentVersion": 1,
+  "contentHash": "83462d11c35433e1dd79944f030e2e1f1c4c1b1384c6495bf0dfc7c64be1b371",
+  "createdAt": "2026-11-25T07:00:03.901Z",
+  "duration": {
+    "contentEndSec": 85.73,
+    "videoSec": 85.739,
+    "durationInFrames": 2572,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP021",
+    "episodeJson": "episodes/EP021/episode.json",
+    "episodeLock": "episodes/EP021/.lock",
+    "scriptDir": "episodes/EP021/script",
+    "script": "episodes/EP021/script/script.json",
+    "scriptMd": "episodes/EP021/script/script.md",
+    "timeline": "episodes/EP021/script/timeline.json",
+    "audioDir": "episodes/EP021/audio",
+    "preview": "episodes/EP021/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP021/audio/lines",
+    "assetsDir": "episodes/EP021/assets",
+    "exportsDir": "episodes/EP021/exports",
+    "video": "episodes/EP021/exports/EP021.mp4",
+    "captions": "episodes/EP021/exports/EP021.srt",
+    "thumbnailsDir": "episodes/EP021/thumbnails",
+    "thumbnail9x16": "episodes/EP021/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP021/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP021/social",
+    "social": "episodes/EP021/social/social.json",
+    "reportsDir": "episodes/EP021/reports",
+    "qaReport": "episodes/EP021/reports/qa-report.md",
+    "captionsQc": "episodes/EP021/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP021/delivery",
+    "publicAudio": "public/audio/episodes/EP021/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "193b670b35f31f0ab3cd2f45ed51d2c24f3ea0ed47d31fdca3294c4ccec91d86",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep021-staging.ts",
+    "stagingHash": "69865310b8599ad2a202ba8cf4a1d5f9dfab1c120a697319c2bac9425df14dab",
+    "thumbnailDesignHash": "278eb0ebbb2a9df342ed554c358da7e851fb567d9124b1efc2ad0fe1691c7dcd"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-25",
+      "tool": "npm run episode:verify -- EP021",
+      "result": "10/10 đạt",
+      "videoSha256": "87532d1389baf3c23856cbd1c6723b0352ab0905a97f9fdde60d6cf4201aac00"
+    }
+  }
+}

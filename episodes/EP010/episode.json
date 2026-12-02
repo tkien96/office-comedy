@@ -1,0 +1,56 @@
+{
+  "id": "EP010",
+  "title": "Thử thách 10.000 bước",
+  "contentVersion": 1,
+  "contentHash": "45c323bf8db46106a72c124cc884d202a7899df75e447528843fd2609dc4bfa2",
+  "createdAt": "2026-11-20T02:00:36.900Z",
+  "duration": {
+    "contentEndSec": 66.64,
+    "videoSec": 66.667,
+    "durationInFrames": 2000,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP010",
+    "episodeJson": "episodes/EP010/episode.json",
+    "episodeLock": "episodes/EP010/.lock",
+    "scriptDir": "episodes/EP010/script",
+    "script": "episodes/EP010/script/script.json",
+    "scriptMd": "episodes/EP010/script/script.md",
+    "timeline": "episodes/EP010/script/timeline.json",
+    "audioDir": "episodes/EP010/audio",
+    "preview": "episodes/EP010/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP010/audio/lines",
+    "assetsDir": "episodes/EP010/assets",
+    "exportsDir": "episodes/EP010/exports",
+    "video": "episodes/EP010/exports/EP010.mp4",
+    "captions": "episodes/EP010/exports/EP010.srt",
+    "thumbnailsDir": "episodes/EP010/thumbnails",
+    "thumbnail9x16": "episodes/EP010/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP010/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP010/social",
+    "social": "episodes/EP010/social/social.json",
+    "reportsDir": "episodes/EP010/reports",
+    "qaReport": "episodes/EP010/reports/qa-report.md",
+    "captionsQc": "episodes/EP010/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP010/delivery",
+    "publicAudio": "public/audio/episodes/EP010/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "79a5e10c01239a3f242835721c3564a0bef10c5ae134a821bf818bc163ef707f",
+    "sharedAssetsHash": "dbbb624b920fe35d8106e314e87e6d9fce53ae35c75de1838dfa7a7ac68b2524",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep010-staging.ts",
+    "stagingHash": "d1ffc1b223b017ff88057fdc97bf9578b60a352f5a3a8a2866969c211ceb0ee3",
+    "thumbnailDesignHash": "0898e2553d9affd37e2e893dffa8110467d3d2c432f84de069a39c92aee09528"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-20",
+      "tool": "npm run episode:verify -- EP010",
+      "result": "10/10 đạt",
+      "videoSha256": "57b141bf3706359ed01ea3687dee0b30f0ab892f171391c3cfbedfa776803ea7"
+    }
+  }
+}

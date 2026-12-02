@@ -1,0 +1,56 @@
+{
+  "id": "EP020",
+  "title": "Ổ cắm cuối cùng",
+  "contentVersion": 1,
+  "contentHash": "5f25db8ab6de5772e2544ade61f2f48b69bc2850df61fe17ec2322bf04a28ce7",
+  "createdAt": "2026-11-25T04:36:48.762Z",
+  "duration": {
+    "contentEndSec": 69.32,
+    "videoSec": 69.333,
+    "durationInFrames": 2080,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP020",
+    "episodeJson": "episodes/EP020/episode.json",
+    "episodeLock": "episodes/EP020/.lock",
+    "scriptDir": "episodes/EP020/script",
+    "script": "episodes/EP020/script/script.json",
+    "scriptMd": "episodes/EP020/script/script.md",
+    "timeline": "episodes/EP020/script/timeline.json",
+    "audioDir": "episodes/EP020/audio",
+    "preview": "episodes/EP020/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP020/audio/lines",
+    "assetsDir": "episodes/EP020/assets",
+    "exportsDir": "episodes/EP020/exports",
+    "video": "episodes/EP020/exports/EP020.mp4",
+    "captions": "episodes/EP020/exports/EP020.srt",
+    "thumbnailsDir": "episodes/EP020/thumbnails",
+    "thumbnail9x16": "episodes/EP020/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP020/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP020/social",
+    "social": "episodes/EP020/social/social.json",
+    "reportsDir": "episodes/EP020/reports",
+    "qaReport": "episodes/EP020/reports/qa-report.md",
+    "captionsQc": "episodes/EP020/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP020/delivery",
+    "publicAudio": "public/audio/episodes/EP020/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "193b670b35f31f0ab3cd2f45ed51d2c24f3ea0ed47d31fdca3294c4ccec91d86",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep020-staging.ts",
+    "stagingHash": "fbcd6dd06efcd4cc182faaecabc8a557eb81d1313e9907f91362fa33dcb66eac",
+    "thumbnailDesignHash": "8e5541ce064d3d92d056d8b218d7602f31688ccca8f83933c2f122b34f9420c7"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-25",
+      "tool": "npm run episode:verify -- EP020",
+      "result": "10/10 đạt",
+      "videoSha256": "d556af147f55ab210aa02db208cc32b0f5801ce1c11a6b61c4d215da19b70719"
+    }
+  }
+}

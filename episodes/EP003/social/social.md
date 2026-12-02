@@ -10,6 +10,23 @@ Tạo từ `social/social.json` bằng `npm run episode:social -- EP003`. Đừn
 - Được dùng: Hộp cơm của Kiên biến mất khỏi tủ lạnh văn phòng, chỉ còn tờ giấy "Cảm ơn, ngon lắm!". Kiên điều tra, nghi Trinh vì Trinh đang ăn cơm sườn.
 - Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng.
 
+## Nội dung dùng chung
+
+### Bài nhá hàng · `shared.teaser`
+
+- Dùng cho: `youtube.teaser`, `facebook.teaser`, `tiktok.teaser`
+
+**Nội dung**
+
+```text
+Hộp cơm của Kiên biến mất khỏi tủ lạnh.
+Trinh thì đang ăn cơm sườn ngon lành. 👀
+
+Bạn đoán ai là thủ phạm?
+
+#haicongso #congso
+```
+
 ## YouTube
 
 ### Video · `youtube.video`
@@ -42,14 +59,19 @@ Phim hoạt hình hài công sở, lồng tiếng Việt.
 - Loại bài: community_text
 - Media: ảnh `thumbnails/teaser-1x1.png`
 - Ghi chú: Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng).
+- Dùng chung (`shared.teaser`): nội dung, hashtag
 - Giới hạn: Bài cộng đồng, đăng tay.
-- Hash nội dung: `3fa9facf894cc53b`
+- Hash nội dung: `64fff9e4b9a02305`
 
 **Nội dung (bản dán)**
 
 ```text
-Mở tủ lạnh văn phòng, hộp cơm biến mất. Chỉ còn tờ giấy "Cảm ơn, ngon lắm!" 😶
-Tập mới của Kiên kể chuyện đó.
+Hộp cơm của Kiên biến mất khỏi tủ lạnh.
+Trinh thì đang ăn cơm sườn ngon lành. 👀
+
+Bạn đoán ai là thủ phạm?
+
+#haicongso #congso
 ```
 
 ## Facebook Page
@@ -75,6 +97,7 @@ Tag ngay đồng nghiệp hay "mượn" đồ trong tủ lạnh 👇
 
 - Loại bài: photo
 - Media: ảnh `thumbnails/teaser-1x1.png`
+- Dùng chung (`shared.teaser`): nội dung, hashtag
 - Giới hạn: Bài ảnh trên Page.
 - Hash nội dung: `a3a330b9f892f48d`
 
@@ -112,13 +135,17 @@ Ai lấy hộp cơm của tôi? Còn để lại lời cảm ơn nữa 🍱
 
 - Loại bài: photo
 - Media: ảnh `thumbnails/teaser-1x1.png`
+- Dùng chung (`shared.teaser`): nội dung, hashtag
 - Giới hạn: Bài ảnh TikTok, đăng tay.
-- Hash nội dung: `9a8643db402c90ae`
+- Hash nội dung: `a3a330b9f892f48d`
 
 **Nội dung (bản dán)**
 
 ```text
-Hộp cơm biến mất. Ai là thủ phạm? 👀
+Hộp cơm của Kiên biến mất khỏi tủ lạnh.
+Trinh thì đang ăn cơm sườn ngon lành. 👀
+
+Bạn đoán ai là thủ phạm?
 
 #haicongso #congso
 ```

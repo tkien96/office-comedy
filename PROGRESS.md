@@ -4,6 +4,149 @@ Ghi lại tiến độ để tiếp tục được khi phiên làm việc bị g
 
 ## Trạng thái hiện tại
 
+- **2026-12-01: EP024 "Mất wifi" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng chọn ý tưởng 1 (lần đề xuất EP024) nhưng yêu cầu đổi mật khẩu ("xin về sớm" quá bình thường) → mật khẩu "mai em nghỉ việc" (`maiemnghiviec`); Sếp: "Ba năm rồi mà mai vẫn chưa tới nhỉ… Anh cũng có một mật khẩu như thế. Mười năm rồi." Bản đề xuất `p-mx4jmlbm-w27et3` (v1, người dùng đã áp dụng). 6 cảnh: văn phòng ×2, pantry, phòng họp ×3. Nội dung kết thúc 74,16 s → 2225 khung.
+  - Video `episodes/EP024/exports/EP024.mp4`: 74,176 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep024-staging.ts` (thông báo, tên mạng, mật khẩu bằng thẻ checklist; chữ "Mất kết nối" trên bảng ở S4, không phóng to cảnh đó). Ảnh bìa `src/episodes/ep024-thumbnails.ts` (9:16 cỡ 104 để dòng phụ không tràn). Composition/Still `EP024`, lệnh `render:ep024`.
+  - Social dạng dùng chung (giấu mật khẩu / mười năm / ngày mai); phụ đề 0 lỗi (1 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-12-01: EP023 "Cây bút biến mất" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng chọn ý tưởng 3 (lần đề xuất EP021) và áp dụng bản đề xuất `p-mx4j1fpt-ygwxds` (v1). 6 cảnh: văn phòng, pantry, văn phòng, phòng họp ×3. Thêm chi tiết Kiên mua 50 cây bút mới để số 47 cây trong cặp Sếp hợp lý; Sếp tưởng ống bút là bút chung (hiểu lầm vô hại). Nội dung kết thúc 69,84 s → 2096 khung.
+  - Video `episodes/EP023/exports/EP023.mp4`: 69,867 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep023-staging.ts` (bút và số đếm bằng thẻ checklist; chữ "Hãng bút KIÊN?" ở S6 không phóng to để khỏi che tiêu đề bảng KPI). Ảnh bìa `src/episodes/ep023-thumbnails.ts`. Composition/Still `EP023`, lệnh `render:ep023`.
+  - Social dạng dùng chung (giấu hãng bút / túi áo / cặp / nhập bút); phụ đề 0 lỗi (4 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-11-25: EP022 "Máy chấm công nhận diện khuôn mặt" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng chọn ý tưởng 2 (lần đề xuất EP021) và áp dụng bản đề xuất `p-mwvsftw4-cjymv9` (v1). 6 cảnh: sảnh, sảnh, pantry, sảnh, văn phòng, sảnh; nối EP015 (ảnh thẻ hắt hơi) và EP017 (Sếp ăn sáng lúc đi công tác). Nội dung kết thúc 74,67 s → 2241 khung.
+  - Video `episodes/EP022/exports/EP022.mp4`: 74,709 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep022-staging.ts` (cổng chấm công, ảnh thẻ, quà hỏi thăm bằng thẻ checklist có `toBeat`; Sếp đi vào từ trái ở S6). Ảnh bìa `src/episodes/ep022-thumbnails.ts` (tiêu đề 9:16 chia 3 dòng, 1:1 cỡ 64 để không tràn). Composition/Still `EP022`, lệnh `render:ep022`.
+  - Social dạng dùng chung (giấu bánh mì / Sếp không qua cổng); phụ đề 0 lỗi (2 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-11-25: EP021 "Một ngày không nói dạ" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng chọn ý tưởng 1 (lần đề xuất EP021) và áp dụng bản đề xuất `p-mwvry4pj-bga38l` (v1). 7 cảnh: pantry, văn phòng, phòng họp, thang máy (chị Hạnh), văn phòng ×3. Âm thanh 36 câu + 11 nhịp hành động, nội dung kết thúc 85,73 s → 2572 khung.
+  - Video `episodes/EP021/exports/EP021.mp4`: 85,739 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep021-staging.ts` (luật chơi, sổ của Trinh, tờ giấy "OK ạ" bằng thẻ checklist; chữ "DẠ!" đặt y250 để không đè đầu Sếp). Ảnh bìa `src/episodes/ep021-thumbnails.ts`. Composition/Still `EP021`, lệnh `render:ep021`.
+  - Social dạng dùng chung (giấu về sớm / Dạ có / thua cược); phụ đề 0 lỗi (9 cảnh báo nhẹ: tốc độ đọc, cue ngắn); delivery khớp nguồn; lint đạt.
+- **2026-11-25: EP020 "Ổ cắm cuối cùng" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng áp dụng kịch bản (v1). Âm thanh 31 câu + 6 nhịp hành động, nội dung kết thúc 69,32 s → 2080 khung. Video `episodes/EP020/exports/EP020.mp4`: 69,333 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep020-staging.ts` (ổ cắm, pin, lịch sạc bằng thẻ chữ; chữ lớn ở văn phòng đặt x420 y470 để tránh đồng hồ, ở phòng họp đặt trên bảng KPI). Ảnh bìa `src/episodes/ep020-thumbnails.ts`. Composition/Still `EP020`, lệnh `render:ep020`.
+  - Social dạng dùng chung (giấu lịch họp, xếp hàng, phần thưởng); phụ đề 0 lỗi (7 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-11-25: EP020 — bản đề xuất `p-mwvmu2cw-e27by4` (người dùng đã áp dụng).** Ý tưởng 3 của lần đề xuất EP018: phòng sửa điện, chỉ còn ổ cắm dưới bàn Kiên; Kiên lập lịch sạc 15 phút (ưu tiên mình, đổi lượt bằng bánh); Sếp hết pin và xếp hàng đúng lịch; Sếp giao Kiên lập lịch họp cả phòng. Bối cảnh có sẵn. Ước tính ~75 s (thật dự kiến ~70 s).
+
+- **2026-11-25: EP019 "Diễn tập phòng cháy" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng áp dụng kịch bản (v1). Âm thanh 27 câu + 6 nhịp hành động, nội dung kết thúc 71,02 s → 2131 khung. Video `episodes/EP019/exports/EP019.mp4`: 71,04 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep019-staging.ts`: S3 Kiên đứng sau hàng bàn, ôm cây từ a03, camera giữ trên Kiên tới hết cảnh để chậu cây gốc ở góc phòng ra khỏi khung; S4 cầu thang bộ số tầng 12 → 1; S6 Sếp vào từ trái, nhận chậu cây ở a06. Ảnh bìa `src/episodes/ep019-thumbnails.ts` (cầu thang bộ). Composition/Still `EP019`, lệnh `render:ep019`.
+  - Social dạng dùng chung (giấu điểm thấp, vật cản, cảm động, bản tin); phụ đề 0 lỗi (6 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-11-25: EP019 — bản đề xuất `p-mwvmb5s3-mcp29h` (người dùng đã áp dụng).** Ý tưởng 2 của lần đề xuất EP018: Kiên làm đội trưởng thoát hiểm, theo phản xạ ôm chậu cây của Sếp chạy xuống 12 tầng; Sếp cảm động ("lần đầu có người cứu nó, chứ không phải giết nó"), phòng bị điểm thấp nhất vì mang vật cản lối thoát hiểm. Nối EP012, EP013, EP015. Ước tính ~77 s.
+  - Dùng chung mới: bối cảnh `stairwell` (`StairwellBackground`: số tầng sơn trên tường, biển lối thoát hiểm, bình chữa cháy, tay vịn; `stairs: {fromFloor, toFloor}` trong dàn cảnh cho số tầng chạy theo cảnh) và đạo cụ `carry: { item: "plant", fromBeat?, toBeat? }` trong `CastPlacement` (`HeldPlant`, tay theo màu da nhân vật; ảnh bìa có `carry: "plant"`). Đã nối EpisodeVideo, ảnh bìa, Studio, scriptdoc, episode-docs, BackgroundSheet. Studio đã build lại và khởi động lại.
+
+- **2026-11-20: EP018 "Trợ lý ảo trả lời thay" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng áp dụng kịch bản (v1). Âm thanh 30 câu + 6 nhịp hành động, nội dung kết thúc 73,25 s → 2198 khung. Video `episodes/EP018/exports/EP018.mp4`: 73,28 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep018-staging.ts` (trợ lý ảo chỉ thể hiện bằng thẻ chữ). Ảnh bìa `src/episodes/ep018-thumbnails.ts`. Composition/Still `EP018`, lệnh `render:ep018`.
+  - Social dạng dùng chung (giấu "Sếp cũng", "hai trợ lý", "214"); phụ đề 0 lỗi (5 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-11-20: EP018 — bản đề xuất `p-mwotapp2-smcgox` (người dùng đã áp dụng).** Ý tưởng 1: trợ lý ảo của Kiên học tật cả nể, nhận 12 việc trong năm phút, "từ chối được đúng ba chữ"; Sếp cũng dùng trợ lý ảo giao việc, hai trợ lý nhắn nhau 214 tin; "Chỉ có tôi là phải làm thật." Bối cảnh có sẵn (văn phòng, pantry, phòng họp). Ước tính ~80 s.
+
+- **2026-11-20: EP017 "Sếp đi công tác" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng áp dụng kịch bản (v1). Âm thanh 26 câu + 7 nhịp hành động, nội dung kết thúc 68,9 s → 2067 khung. Video `episodes/EP017/exports/EP017.mp4`: 68,907 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep017-staging.ts` (S4 khách sạn: Sếp ngồi, TV đổi màu; S5–S6 Sếp ngoài khung hình, thẻ cuộc gọi video). Ảnh bìa `src/episodes/ep017-thumbnails.ts` (9:16 văn phòng, 1:1 khách sạn). Composition/Still `EP017`, lệnh `render:ep017`.
+  - Social dạng dùng chung (giấu bánh mì, xem phim, về sớm, lag); phụ đề 0 lỗi (4 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-11-20: EP017 — bản đề xuất `p-mwoss445-jt65w1` (người dùng đã áp dụng).** Ý tưởng 2: Sếp gọi video từ khách sạn mà tưởng camera chưa bật (TV chiếu phim, cầm bánh mì); hai bên giữ bí mật cho nhau ("tụi em cũng chưa từng ra pantry"). Bối cảnh mới dùng chung `hotel` (`HotelBackground`: cửa sổ thành phố đêm, TV có màn hình đổi màu theo `tv`, giường, đèn ngủ) nối vào EpisodeVideo, ảnh bìa, Studio, scriptdoc, episode-docs, BackgroundSheet (cao 3880). S5–S6 Sếp nói qua cuộc gọi (ngoài khung hình, thẻ). Ước tính ~74 s.
+
+- **2026-11-20: EP016 "Khách hàng khó tính" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng áp dụng kịch bản (v1) và duyệt giọng chị Hạnh = preset Thục Đoan. Âm thanh 33 câu + 5 nhịp hành động, nội dung kết thúc 83,36 s → 2501 khung. Video episodes/EP016/exports/EP016.mp4: 83,371 s, 1080x1920@30, h264 yuv420p + aac; episode:verify 10/10 đạt.
+  - Dàn cảnh src/episodes/ep016-staging.ts (S2: ba người ngồi bàn quán cà phê scale 1.0; S5: chị Hạnh và Kiên). Ảnh bìa src/episodes/ep016-thumbnails.ts (quán cà phê, chị Hạnh chỉ tay). Composition/Still EP016, lệnh render:ep016.
+  - episode.json: voiceConfigHash ghi lại theo cấu hình lúc tạo âm thanh (lúc cấp mã giọng chị Hạnh chưa duyệt). Social dạng dùng chung (giấu bản một, final, đổi tên file); phụ đề 0 lỗi (4 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-11-20: EP016 — chuẩn bị (nhân vật, bối cảnh, giọng).**
+  - `episode-audio.ts` thêm nhánh giọng preset (`approved.type = "preset"`: không clone, không file tham chiếu; kiểm model và preset có trong model đang chạy). Giọng clone giữ nguyên kiểm quyền.
+  - Nhân vật mới `hanh` (chị Hạnh, khách hàng ~40, miền Nam): `src/characters/designs.ts` (HANH), kiểu tóc `hanhBob` trong `Hair.tsx`, thêm vào `CharacterId`, danh sách vai (scriptdoc, captions, episode-docs, vieneu-*), Studio, CharacterSheet (cao 3740).
+  - Bối cảnh mới `cafe` (`CafeBackground`: tường gạch, bảng menu, cửa kính nhìn ra phố, đèn thả). Nối vào EpisodeVideo, ảnh bìa, Studio, scriptdoc, episode-docs, BackgroundSheet.
+  - Giọng: 4 ứng viên preset nữ miền Nam theo metadata gói (Thùy Dung tin tức, Thục Đoan kể chuyện, Mỹ Duyên đọc truyện, Kim Thanh đọc truyện) đọc cùng một câu → `out/tts-vieneu/hanh-samples-01/`. Mỹ Duyên có cờ tốc độ chậm bất thường (cần nghe). `config/casting.json` → `hanh.approved = null`; `episode:audio` sẽ dừng tới khi duyệt. `episode-audio.ts` hiện chỉ hỗ trợ giọng clone: nếu duyệt preset phải thêm nhánh giọng preset.
+  - Đổi `config/casting.json` làm `episode:status` các tập cũ báo "Cấu hình giọng: ĐÃ ĐỔI" (giọng ba vai cũ không đổi; video đã xuất không ảnh hưởng).
+  - Kịch bản 7 cảnh (S2, S5 ở quán cà phê); lời dẫn tính là Kiên nên cảnh cuối (Sếp + Trinh) kết bằng nhịp hành động có thẻ chữ thay vì lời dẫn. Ước tính ~86 s.
+
+- **2026-11-20: EP015 "Ảnh thẻ nhân viên" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng áp dụng kịch bản (v1). Âm thanh 37 câu + 9 nhịp hành động, nội dung kết thúc 86,25 s → 2588 khung. Video `episodes/EP015/exports/EP015.mp4`: 86,272 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep015-staging.ts`: ảnh thẻ chỉ thể hiện bằng thẻ chữ (kết quả chụp từng lần, màn hình cổng, bản tin thang máy); đèn flash = camera giật nhẹ. Ảnh bìa `src/episodes/ep015-thumbnails.ts` (phòng họp). Composition/Still `EP015`, lệnh `render:ep015`.
+  - Social dạng dùng chung (giấu "bản tin", "gương mặt…của tháng", "hết sức"); phụ đề 0 lỗi (5 cảnh báo); delivery khớp nguồn; lint đạt.
+- **2026-11-20: EP015 — bản đề xuất `p-mwor7yad-76fhjo` (người dùng đã áp dụng).** Ý tưởng 3 người dùng chọn: Kiên tập cười cho ảnh thẻ, nhắm mắt hai lần rồi hắt hơi đúng lúc bấm máy; cổng ra vào chào bằng ảnh hắt hơi; Sếp chọn ảnh đó cho bản tin "Gương mặt nhân viên chăm chỉ của tháng" trên màn hình thang máy. Bối cảnh có sẵn (văn phòng, pantry, phòng họp, sảnh, thang máy). Ước tính ~94 s (thật dự kiến ~86 s).
+
+- **2026-11-20: EP014 "Một ngày nghỉ phép" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng áp dụng kịch bản (v1). Âm thanh 33 câu + 5 nhịp hành động, nội dung kết thúc 83,04 s → 2492 khung. Video `episodes/EP014/exports/EP014.mp4`: 83,072 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep014-staging.ts` (Kiên vào sảnh từ trái, Sếp vào phòng họp từ trái bằng `exit`; mỗi cảnh tối đa một stamp vì stamp giữ đến hết cảnh). Ảnh bìa `src/episodes/ep014-thumbnails.ts` (sảnh). Composition/Still `EP014`, lệnh `render:ep014`.
+  - Social dạng dùng chung (giấu "ngày công", "giữ phép", "tám tiếng"; tránh tên thứ trong tuần để khỏi vướng bộ lọc hứa ngày); phụ đề 0 lỗi (5 cảnh báo); delivery khớp nguồn; lint đạt.
+  - Lưu ý thẻ: kiểu `calendar` luôn thêm "N buổi" vào tiêu đề (dành cho lịch họp). Thẻ khác dùng `checklist`.
+- **2026-11-20: EP013 render lại** vì thẻ "Nhật ký cây" dùng kiểu `calendar` nên hiện thừa "3 buổi"; đổi sang `checklist`. Video mới vẫn 87,915 s / 2637 khung, `episode:verify` 10/10; `episode.json` (stagingHash, videoSha256) và delivery đã cập nhật, khớp nguồn.
+- **2026-11-20: EP014 — bản đề xuất kịch bản `p-mwop45yt-rhauyc` (người dùng đã áp dụng).** Ý tưởng 2 người dùng chọn, câu chốt chính: Kiên nghỉ phép nhưng "tiện đường ghé lấy cái sạc" rồi làm đủ tám tiếng; Sếp ghi ngày công, giữ phép; tháng sau Kiên lại ghé lấy sạc. Bối cảnh có sẵn (văn phòng, sảnh, pantry, phòng họp). Ước tính ~93 s (thật dự kiến ~85 s).
+
+- **2026-11-20: EP013 "Cây cảnh của phòng" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Người dùng áp dụng kịch bản (v1). Âm thanh 38 câu + 5 nhịp hành động, nội dung kết thúc 87,89 s → 2637 khung. Video `episodes/EP013/exports/EP013.mp4`: 87,915 s, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep013-staging.ts` (chậu cây có sẵn trong nền văn phòng; tình trạng cây thể hiện bằng thẻ; Trinh vào sảnh từ trái, Sếp vào văn phòng từ phải bằng `exit`). Thẻ stamp giữ đến hết cảnh (thiết kế bộ dựng chung) nên bỏ chữ "7:00" ở sảnh để không chồng chữ. Ảnh bìa `src/episodes/ep013-thumbnails.ts`. Composition/Still `EP013`, lệnh `render:ep013`.
+  - Social dạng dùng chung (đổi "Ba tuần sau" vì bộ lọc hứa ngày bắt nhầm "tuần sau"); phụ đề 0 lỗi (3 cảnh báo); delivery khớp nguồn; lint đạt.
+  - Ý tưởng ban đầu Cây thật (người dùng chọn, để Kiên không bị ngốc): Kiên chăm quá kỹ nên cây úng; lén thay cây mới từ sảnh, Trinh bắt gặp đòi trà sữa; câu chốt Sếp: "Em là người thứ ba thay cây đấy" / "Người thứ hai là anh", cái chậu mới là thứ có từ ngày mở công ty. Dùng lại bối cảnh có sẵn (văn phòng, pantry, sảnh, phòng họp). Ước tính ~95 s.
+
+- **2026-11-20: EP012 "Kẹt thang máy với sếp" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Kịch bản: người dùng áp dụng bản đề xuất `p-mwohv6kg-292uot` (v1). Âm thanh 32 câu + 5 nhịp hành động, nội dung kết thúc 64,92 s → 1948 khung.
+  - Video `episodes/EP012/exports/EP012.mp4`: 64,939 s, 1948 khung, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep012-staging.ts`: S1 sảnh (Sếp bước vào từ phải bằng `exit`), S2 thang chạy 1→7, S3 dừng ở 7 + đèn chớp rồi tối, S4 văn phòng (ghế Kiên trống, thẻ tin nhắn), S5 vẫn tối ở tầng 7, S6 Sếp bấm 12 (nút sáng, đèn sáng lại, chạy 7→12). Ảnh bìa `src/episodes/ep012-thumbnails.ts` (để lộ số tầng 7). Composition/Still `EP012`, lệnh `render:ep012`.
+  - Social dạng dùng chung (giấu "chưa ai bấm tầng", "tiết kiệm điện", "thang bộ"); phụ đề 0 lỗi (9 cảnh báo tốc độ/độ dài cue); delivery khớp nguồn; lint đạt.
+- **2026-11-20: EP012 — chuẩn bị (trước khi áp dụng kịch bản).**
+  - Bối cảnh mới dùng chung (`src/backgrounds/Backgrounds.tsx`): `LobbyBackground` (sảnh tòa nhà) và `ElevatorBackground` (thang máy: đèn số tầng + mũi tên, bảng nút 1–12 có nút sáng). Location mới `lobby`, `elevator` trong `src/episode/types.ts`, `tools/episode/scriptdoc.ts`, ảnh bìa, Studio, `episode:docs`, BackgroundSheet.
+  - Dàn cảnh thang máy: `elevator: { startFloor, moves[], flicker, lit[] }` (số tầng chạy theo nhịp, đèn chớp rồi tối bớt phủ cả nhân vật). Tài nguyên dựng chung đổi → `episode:status` các tập cũ sẽ báo "tài nguyên dựng chung: đã đổi" (video đã xuất không ảnh hưởng).
+
+- **2026-11-20: EP011 "Mười hai bản in" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Kịch bản viết bằng Claude Code → `script:propose` → người dùng áp dụng (v1). Kiên bấm In 12 lần; Trinh vỗ hông máy; Sếp đếm và khen "đúng số người họp"; Kiên thành người phụ trách máy in. Máy in ngoài khung hình (góc pantry), thể hiện bằng thẻ.
+  - Âm thanh: 29 câu + 7 nhịp hành động, nội dung kết thúc 66,74 s → 2003 khung.
+  - Video `episodes/EP011/exports/EP011.mp4`: 66,773 s, 2003 khung, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep011-staging.ts` (chữ lớn ở pantry đổi xanh đậm cho dễ đọc trên tủ cam), ảnh bìa `src/episodes/ep011-thumbnails.ts`, composition/Still `EP011`, lệnh `render:ep011`. Tài nguyên dựng chung không đổi.
+  - Social dạng dùng chung; phụ đề 0 lỗi (6 cảnh báo); delivery khớp nguồn.
+
+- **2026-11-20: Sửa lỗi Studio mất kết nối sau một thời gian.** Nguyên nhân: Studio đang chạy dưới trình duyệt preview của ứng dụng Claude; ứng dụng dừng server khi đóng/dọn khung preview ("was stopped by the app", sau 1 h 46 min; log không có lỗi). Sửa: hook chạy `studio/supervise.mjs` ở nền (tự dựng lại khi sập, đã thử: dừng server → chạy lại sau ~3 s); `.claude/launch.json` chỉ gắn preview vào Studio đang chạy. EP011: bản đề xuất kịch bản `p-mwoee9v6-20ezyf` đang chờ người dùng áp dụng.
+
+- **2026-11-20: EP010 "Thử thách 10.000 bước" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Kịch bản viết bằng Claude Code → `script:propose` → người dùng áp dụng (v1). Kiên cho điện thoại "tự đi bộ" (ghế xoay, lắc khi nghe máy, trốn phòng họp); Sếp đứng đầu với 12.000 bước "toàn là đi tìm em" và được giải nghỉ phép (gài ở cảnh 1).
+  - Âm thanh: 32 câu + 6 nhịp hành động, nội dung kết thúc 66,64 s → 2000 khung.
+  - Video `episodes/EP010/exports/EP010.mp4`: 66,667 s, 2000 khung, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep010-staging.ts` (văn phòng, pantry, phòng họp; bảng xếp hạng bằng thẻ), ảnh bìa `src/episodes/ep010-thumbnails.ts` (cảnh pantry), composition/Still `EP010`, lệnh `render:ep010`. Tài nguyên dựng chung không đổi.
+  - Social: tập đầu tiên viết theo **dạng dùng chung** (`shared.video`/`shared.teaser`, YouTube thêm `#Shorts`). Phụ đề 0 lỗi (8 cảnh báo tốc độ đọc), delivery khớp nguồn.
+
+- **2026-11-20: Studio: HTTPS https://office-comedy.ai và ô "Đã đăng". Chưa commit.**
+  - `npm run studio:cert` (studio/cert.mjs) tạo chứng chỉ trong `runtime/certs/`: CA giới hạn đúng `office-comedy.ai`, khoá CA xoá ngay; máy chủ bật thêm HTTPS cổng 443 trên 127.0.0.1 khi có chứng chỉ. Đã kiểm bằng curl/Node (TLS 1.3, tên khác bị từ chối, Host/Origin lạ 403).
+  - **Còn chờ người dùng:** thêm `127.0.0.1 office-comedy.ai` vào file hosts (admin) và tin cậy `runtime/certs/office-comedy.ai-ca.crt` (CurrentUserRoot). Chưa thử trong trình duyệt thật vì hai bước này chưa làm.
+  - Ô "Đã đăng" trên card và đầu trang tập, lọc đã/chưa đăng; `setPublished` ghi `published` trong `episode.json`; CLI `episode:published`. Đã thử trên EP009 rồi bỏ dấu, file khớp từng byte như cũ.
+
+- **2026-11-20: Studio: danh sách tập dạng card 9:16 có xem video tại chỗ; social có nội dung dùng chung. Chưa commit.**
+  - Danh sách tập: card dọc 9:16 (ảnh bìa, thời lượng); bấm ▶ phát video ngay trong card, mỗi lúc một video; bản điện thoại 2 cột.
+  - Social: `shared.video` / `shared.teaser` trong `social.json` dùng cho mọi nền tảng; bài riêng chỉ khi ghi đè; `extraHashtags` (YouTube giữ `#Shorts`). `resolvePost` dùng chung cho kiểm tra, `social.md`, delivery, hash. Studio: sửa nội dung chung, sửa riêng/bỏ riêng từng nền tảng, "Dùng nội dung này cho mọi nền tảng".
+  - EP001–EP009 vẫn ở dạng tách từng nền tảng (chưa chuyển); `social.md` và delivery của cả 9 tập vẫn khớp nguồn. Đã thử chuyển dùng chung trên bản sao và trên EP009 rồi khôi phục nguyên trạng (hash khớp).
+  - Tự khởi động Studio khi mở phiên Claude Code: hook SessionStart trong `.claude/settings.local.json` → `.claude/hooks/start-studio.ps1` (log `runtime/studio/autostart.log`).
+
+- **2026-11-19: EP009 "Khảo sát ẩn danh" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Kịch bản viết bằng Claude Code → `script:propose` → người dùng áp dụng (v1). Theo hướng người dùng đổi: Kiên vì cả nể chấm 5 sao cho tăng ca; Sếp muốn tuyên dương, Kiên phải giấu. Manh mối giờ nộp 23:40 (đồng hồ cảnh 1); Sếp bỏ tăng ca buổi tối, tuyên dương Kiên là "người tăng ca cuối cùng".
+  - Âm thanh: 37 câu + 7 nhịp hành động, nội dung kết thúc 85,44 s → 2564 khung (trong khoảng 60–90 s).
+  - Video `episodes/EP009/exports/EP009.mp4`: 85,483 s, 2564 khung, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep009-staging.ts` (văn phòng, pantry, phòng họp), ảnh bìa `src/episodes/ep009-thumbnails.ts`, composition/Still `EP009`, lệnh `render:ep009`. Tài nguyên dựng chung không đổi.
+  - Phụ đề (0 lỗi, 7 cảnh báo tốc độ đọc/thời gian hiển thị), social, delivery đã tạo (`--check` khớp nguồn). Người dùng tự đăng bằng `episodes/EP009/delivery/`.
+
+- **2026-11-19: EP008 "Sếp học thả cảm xúc" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Kịch bản viết bằng Claude Code → `script:propose` → người dùng áp dụng (v1). Sếp học thả cảm xúc, thả lệch chỗ; tin xin lỗi kết bằng mặt cười, hóa ra Sếp cố ý. Viết theo hướng không chế giễu tuổi tác: Sếp ham học, thắng ở câu chốt.
+  - Âm thanh: 28 câu + 7 nhịp hành động, nội dung kết thúc 63,83 s → 1915 khung; mọi câu −20,8…−17,5 LUFS.
+  - Video `episodes/EP008/exports/EP008.mp4`: 63,851 s, 1915 khung, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep008-staging.ts` (thẻ nhóm chat, biểu tượng ghi bằng chữ), ảnh bìa `src/episodes/ep008-thumbnails.ts`, composition/Still `EP008`, lệnh `render:ep008`. Tài nguyên dựng chung không đổi.
+  - Phụ đề, social, delivery đã tạo (`--check` khớp nguồn). Người dùng tự đăng bằng `episodes/EP008/delivery/`.
+
+- **2026-11-19: EP007 "Sinh nhật bất ngờ" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Kịch bản viết bằng Claude Code → `script:propose` → người dùng áp dụng (v1). Kiên lén chuẩn bị sinh nhật "cho Sếp"; hóa ra là sinh nhật Kiên, Trinh và Sếp bày trò. Tập đầu tiên kết ấm áp. Không hát bài hát có thật.
+  - Âm thanh: 31 câu + 9 nhịp hành động, nội dung kết thúc 72,69 s → 2181 khung; mọi câu −20,9…−17,8 LUFS (không có câu im lặng).
+  - Video `episodes/EP007/exports/EP007.mp4`: 72,704 s, 2181 khung, 1080x1920@30, h264 yuv420p + aac; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep007-staging.ts` (văn phòng, pantry, phòng họp), ảnh bìa `src/episodes/ep007-thumbnails.ts`, composition/Still `EP007`, lệnh `render:ep007`. Tài nguyên dựng chung không đổi.
+  - Phụ đề, social, delivery đã tạo (`--check` khớp nguồn). Người dùng tự đăng bằng `episodes/EP007/delivery/`.
+
+- **2026-11-19: EP006 "Ngày Kiên nói không" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
+  - Kịch bản viết bằng Claude Code → `script:propose` → người dùng áp dụng (v1). Kiên học cách từ chối, lố đà; buột miệng từ chối nghỉ phép thứ Sáu, Trinh giành suất nghỉ rồi nhờ Kiên trực thay.
+  - Bản đầu ~61 s, đã thêm 3 nhịp có diễn biến.
+  - **Sự cố âm thanh:** câu "Không." (k01, k05, chung một cache) TTS trả gần như im lặng kèm tiếng click (−70 LUFS); bước cân độ to kéo cả tập xuống −70 LUFS. Đã chuyển bản lỗi sang `cache/tts/rejected/ec1fe4196cc41291b3f6d6d6-EP006-silent` và tạo lại câu đó (−19,3 LUFS). Thêm chốt chặn trong `tools/tts/cli/episode-audio.ts` (`MIX.minLineLufs = -45`): câu gần như im lặng thì dừng và chỉ đúng cache entry cần chuyển. EP002–EP005 không bị ảnh hưởng (câu nhỏ nhất ≈ −21 LUFS).
+  - Âm thanh: 35 câu + 8 nhịp hành động, nội dung kết thúc 66,38 s → 1992 khung.
+  - Video `episodes/EP006/exports/EP006.mp4`: 66,411 s, 1992 khung, 1080x1920@30, h264 yuv420p + aac, −21,6 LUFS; `episode:verify` 10/10 đạt.
+  - Dàn cảnh `src/episodes/ep006-staging.ts` (thẻ "Đã từ chối: 1…6"), ảnh bìa `src/episodes/ep006-thumbnails.ts`, composition/Still `EP006`, lệnh `render:ep006`. Tài nguyên dựng chung không đổi.
+  - Phụ đề 0 lỗi; social qua bộ lọc; delivery `--check` khớp nguồn. Người dùng tự đăng bằng `episodes/EP006/delivery/`.
+
 - **2026-11-19: EP005 "Một phút thôi" — ĐÃ RENDER VÀ KIỂM TRA, bộ đăng thủ công sẵn sàng. Chưa đăng, chưa commit.**
   - Kịch bản viết bằng Claude Code → `script:propose` → người dùng áp dụng (v1). Trinh nhờ Kiên "một phút thôi" cả buổi chiều; Sếp khen, Trinh nhận công, Sếp giao thêm ba trang, Trinh lại nhờ Kiên.
   - Bản đầu ~56 s (< 60 s) và một câu dẫn 60 ký tự: đã thêm diễn biến và tách câu.

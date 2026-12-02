@@ -1,0 +1,501 @@
+{
+  "id": "p-mworvscb-0h9cej",
+  "createdAt": "2026-11-20T09:24:25.787Z",
+  "hash": "fb5c3792c7ee3bf834f3d1aa7147b30e23046064d97b9dd3a655cdbddad37d29",
+  "source": "claude-code",
+  "kind": "draft",
+  "instruction": "Bản đầu: nhân vật mới chị Hạnh (khách hàng), bối cảnh quán cà phê; Trinh gửi lại bản một đổi tên final; Sếp giao Trinh dạy đặt tên file.",
+  "scope": [],
+  "baseVersion": null,
+  "baseHash": null,
+  "status": "accepted",
+  "check": {
+    "errors": [],
+    "warnings": [
+      "Số câu Kiên/Trinh có từ \"sếp\": 1"
+    ],
+    "lint": {
+      "problems": [],
+      "notes": [
+        "Số câu Kiên/Trinh có từ \"sếp\": 1"
+      ],
+      "estimateSec": 85.9
+    },
+    "estimateSec": 85.9
+  },
+  "script": {
+    "$comment": "Dữ liệu kịch bản EP016 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian. Nhân vật mới: chị Hạnh (hanh), khách hàng ~40 tuổi, miền Nam; xưng \"chị\", gọi Kiên/Trinh là \"em\"; Kiên/Trinh gọi \"chị\", xưng \"em\". Bối cảnh mới: quán cà phê (cafe). Lần này Trinh thắng; Sếp không biết trước.",
+    "id": "EP016",
+    "title": "Khách hàng khó tính",
+    "logline": "Chị Hạnh muốn logo to hơn mà nhìn nhỏ lại. Kiên sửa tới bản bảy, tới 11 giờ đêm. Trinh chỉ cần hai phút.",
+    "creative": {
+      "premise": "Kiên sửa mẫu quảng cáo theo góp ý mâu thuẫn của khách hàng tới bản bảy; Trinh nhận gửi bản tiếp theo và khách khen ngay.",
+      "punchline": "Trinh gửi lại đúng bản một, chỉ đổi tên thành ban-cuoi-that-su-final-2.pdf; Sếp giao Trinh dạy cả phòng cách đặt tên file."
+    },
+    "fps": 30,
+    "timing": {
+      "turnGapSec": 0.22,
+      "sameTurnGapSec": 0.2,
+      "leadInSec": 0.25
+    },
+    "scenes": [
+      {
+        "id": "S1",
+        "title": "Khách mới",
+        "location": "office",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Văn phòng. Trinh có mặt, không thoại."
+      },
+      {
+        "id": "S2",
+        "title": "Góp ý chút xíu",
+        "location": "cafe",
+        "speakers": [
+          "kien",
+          "hanh"
+        ],
+        "note": "Quán cà phê. Trinh ngồi cạnh, không thoại."
+      },
+      {
+        "id": "S3",
+        "title": "Bản bảy",
+        "location": "office",
+        "speakers": [
+          "kien",
+          "trinh"
+        ],
+        "note": "Văn phòng về đêm."
+      },
+      {
+        "id": "S4",
+        "title": "Hai phút",
+        "location": "pantry",
+        "speakers": [
+          "kien",
+          "trinh"
+        ]
+      },
+      {
+        "id": "S5",
+        "title": "Đúng ý",
+        "location": "cafe",
+        "speakers": [
+          "kien",
+          "hanh"
+        ]
+      },
+      {
+        "id": "S6",
+        "title": "Bí quyết",
+        "location": "office",
+        "speakers": [
+          "kien",
+          "trinh"
+        ]
+      },
+      {
+        "id": "S7",
+        "title": "Bài học",
+        "location": "office",
+        "speakers": [
+          "trinh",
+          "sep"
+        ],
+        "note": "Kiên có mặt, không thoại."
+      }
+    ],
+    "beats": [
+      {
+        "id": "n01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Công ty tôi vừa nhận một khách hàng mới: chị Hạnh.",
+        "visual": "Văn phòng. Sếp đứng sau bàn Kiên và Trinh.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "s01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "sep",
+        "text": "Kiên, Trinh, mẫu quảng cáo cho chị Hạnh giao các em nhé.",
+        "expression": {
+          "sep": "neutral",
+          "kien": "happy",
+          "trinh": "neutral"
+        }
+      },
+      {
+        "id": "k01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ, khách có dễ không sếp?",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "s02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "sep",
+        "text": "Khách này khó đấy. Các em cẩn thận nhé.",
+        "expression": {
+          "sep": "suspicious"
+        }
+      },
+      {
+        "id": "n02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Lần cuối sếp nói câu đó, chúng tôi sửa mười bốn bản.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "h01",
+        "scene": "S2",
+        "kind": "line",
+        "role": "hanh",
+        "text": "Chị xem rồi. Ý tưởng tốt lắm em.",
+        "visual": "Quán cà phê. Chị Hạnh ngồi đối diện Kiên, Trinh ngồi cạnh.",
+        "expression": {
+          "hanh": "happy",
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "k02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ, vậy mình chốt bản này luôn hả chị?",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "h02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "hanh",
+        "text": "Chị góp ý chút xíu thôi nha.",
+        "expression": {
+          "hanh": "neutral"
+        }
+      },
+      {
+        "id": "h03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "hanh",
+        "text": "Logo em làm to hơn chút, mà nhìn nhỏ lại giùm chị.",
+        "expression": {
+          "hanh": "neutral",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… to hơn, mà nhìn nhỏ lại ạ?",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "h04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "hanh",
+        "text": "Màu thì nổi hơn, nhưng nhẹ nhàng thôi em.",
+        "expression": {
+          "hanh": "happy"
+        }
+      },
+      {
+        "id": "h05",
+        "scene": "S2",
+        "kind": "line",
+        "role": "hanh",
+        "text": "Với lại chữ ít thôi, mà phải đủ ý hết nha.",
+        "expression": {
+          "hanh": "neutral",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tôi ghi kín ba trang sổ. Không trang nào hiểu được.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a01",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Văn phòng về đêm. Thẻ phiên bản: bản 2, bản 3, bản 4… đồng hồ quay tới 11 giờ đêm.",
+        "sec": 2
+      },
+      {
+        "id": "k04",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Bản bảy rồi em. Chị Hạnh vẫn nói chưa đúng ý.",
+        "expression": {
+          "kien": "embarrassed",
+          "trinh": "neutral"
+        }
+      },
+      {
+        "id": "t01",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Chị ấy nói chưa đúng chỗ nào?",
+        "expression": {
+          "trinh": "neutral"
+        }
+      },
+      {
+        "id": "k05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Chị nói nó còn thiếu… cái hồn.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t02",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Trong bảy bản, chị ấy thích bản nào nhất?",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "k06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Không bản nào. Nhưng bản một bị chê ít nhất.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "a02",
+        "scene": "S4",
+        "kind": "action",
+        "desc": "Sáng hôm sau. Pantry. Trinh bình thản pha trà.",
+        "sec": 1.4
+      },
+      {
+        "id": "t03",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh để em gửi bản tiếp theo cho.",
+        "expression": {
+          "trinh": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k07",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Em sửa kịp hả? Mười giờ gặp chị Hạnh rồi đó.",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "t04",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Kịp. Em sửa nhanh lắm.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "n04",
+        "scene": "S4",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Trinh sửa đúng hai phút. Tôi không thấy Trinh vẽ gì.",
+        "expression": {
+          "kien": "suspicious"
+        }
+      },
+      {
+        "id": "a03",
+        "scene": "S5",
+        "kind": "action",
+        "desc": "Quán cà phê. Chị Hạnh cầm bản in mới, nhìn rất lâu.",
+        "sec": 1.6
+      },
+      {
+        "id": "h06",
+        "scene": "S5",
+        "kind": "line",
+        "role": "hanh",
+        "text": "Đây rồi. Đúng cái chị cần ngay từ đầu.",
+        "expression": {
+          "hanh": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "h07",
+        "scene": "S5",
+        "kind": "line",
+        "role": "hanh",
+        "text": "Logo vừa to vừa nhỏ. Màu vừa nổi vừa nhẹ.",
+        "expression": {
+          "hanh": "happy"
+        }
+      },
+      {
+        "id": "k08",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… chị thấy được là em mừng rồi ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "h08",
+        "scene": "S5",
+        "kind": "line",
+        "role": "hanh",
+        "text": "Lần sau mấy em cứ làm vầy ngay từ đầu nha.",
+        "expression": {
+          "hanh": "happy",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k09",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Em sửa gì vậy? Anh nhìn mãi không ra.",
+        "visual": "Văn phòng. Kiên quay sang bàn Trinh.",
+        "expression": {
+          "kien": "suspicious",
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "t05",
+        "scene": "S6",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Em mở bản một, rồi đổi tên file thôi.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "a04",
+        "scene": "S6",
+        "kind": "action",
+        "desc": "Thẻ tên file: ban-cuoi-that-su-final-2.pdf",
+        "sec": 1.6
+      },
+      {
+        "id": "k10",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Bản một? Bản bị chê đầu tiên đó hả?",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "t06",
+        "scene": "S6",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Dạ. Khách nào cũng thích chữ final hết anh.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "s03",
+        "scene": "S7",
+        "kind": "line",
+        "role": "sep",
+        "text": "Trinh này, chị Hạnh vừa gọi điện khen đấy.",
+        "visual": "Sếp đi tới sau bàn Trinh.",
+        "expression": {
+          "sep": "happy",
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "t07",
+        "scene": "S7",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Dạ, em chỉ đặt tên file cho đúng thôi ạ.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "s04",
+        "scene": "S7",
+        "kind": "line",
+        "role": "sep",
+        "text": "Thế tuần sau em dạy cả phòng cách đặt tên file nhé.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "a05",
+        "scene": "S7",
+        "kind": "action",
+        "desc": "Thẻ: Buổi học đặt tên file: 2 phút. Kiên ngồi bàn bên cắm cúi ghi kín ba trang sổ; Trinh nháy mắt; kết thúc.",
+        "sec": 2
+      }
+    ],
+    "duration": {
+      "minSec": 60,
+      "targetRangeSec": [
+        60,
+        90
+      ]
+    }
+  },
+  "statusNote": "Thành phiên bản 1"
+}

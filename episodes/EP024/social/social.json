@@ -1,0 +1,84 @@
+{
+  "$comment": "Nội dung social EP024, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP024). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP024",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Mật khẩu là \"mai em nghỉ việc\", đặt từ ba năm trước; Kiên vẫn ở đây. Sếp: ba năm rồi mà mai vẫn chưa tới; anh cũng có một mật khẩu như thế, mười năm rồi.",
+    "keepSecret": [
+      "mật khẩu là mai em nghỉ việc",
+      "Sếp cũng có một mật khẩu như thế",
+      "ngày mai chưa tới"
+    ],
+    "allowedPremise": "Cả tòa nhà mất wifi, Kiên phát mạng từ điện thoại với tên \"Kiên đẹp trai 5G\". Mật khẩu thì Kiên chỉ chịu viết ra giấy, không dám đọc to. Rồi Sếp cần mạng gấp cho cuộc họp với khách.",
+    "punchlineMustNotAppear": [
+      "nghỉ việc",
+      "maiemnghiviec",
+      "mười năm",
+      "ngày mai",
+      "chưa tới"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Mất wifi 📶 | Hài công sở",
+      "body": "Cả tòa nhà mất wifi. Kiên hào phóng phát mạng từ điện thoại, và cả phòng thấy tên mạng hiện lên: \"Kiên đẹp trai 5G\". Nhưng đó chưa phải phần xấu hổ nhất. Mật khẩu thì Kiên nhất quyết không đọc to, chỉ chịu viết ra giấy. Cho tới khi Sếp cần mạng gấp, khách đang chờ.\n\nMật khẩu wifi của bạn có dám đọc to không?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Wifi khả dụng: \"Kiên đẹp trai 5G\" 📶\nĐó chưa phải phần xấu hổ nhất.\n\nBạn đoán mật khẩu là gì?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP024.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP024.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 20000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

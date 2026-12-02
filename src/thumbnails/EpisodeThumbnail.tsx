@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Freeze } from "remotion";
-import { MeetingRoomBackground, OfficeBackground, OfficeDeskRow, PantryBackground } from "../backgrounds/Backgrounds";
+import { CafeBackground, HeldPlant, HotelBackground, StairwellBackground, ElevatorBackground, LobbyBackground, MeetingRoomBackground, OfficeBackground, OfficeDeskRow, PantryBackground } from "../backgrounds/Backgrounds";
 import { Character } from "../characters/Character";
 import { CHARACTERS } from "../characters/designs";
 import { DEFAULT_STATE, type CharacterId, type CharacterState } from "../characters/types";
@@ -18,6 +18,8 @@ export type ThumbCast = {
   y: number;
   scale: number;
   state: Partial<CharacterState>;
+  /** Holds a potted plant in both arms. */
+  carry?: "plant";
 };
 
 export type ThumbText = {
@@ -36,7 +38,11 @@ export type ThumbText = {
 export type ThumbnailSpec = {
   width: number;
   height: number;
-  location: "office" | "meeting" | "pantry";
+  location: "office" | "meeting" | "pantry" | "lobby" | "elevator" | "cafe" | "hotel" | "stairwell";
+  /** Elevator covers: floor on the indicator and a lit button. */
+  elevator?: { floor: number; lit?: number };
+  /** Stairwell covers: painted floor number. */
+  stairsFloor?: number;
   /** World → image camera: world point (focusX, focusY) lands at image center. */
   camera: { zoom: number; focusX: number; focusY: number };
   deskTop?: number;
@@ -52,6 +58,11 @@ const WORLD = { width: 1080, height: 1920 };
 const Background: React.FC<{ spec: ThumbnailSpec }> = ({ spec }) => {
   if (spec.location === "meeting") return <MeetingRoomBackground />;
   if (spec.location === "pantry") return <PantryBackground />;
+  if (spec.location === "lobby") return <LobbyBackground />;
+  if (spec.location === "cafe") return <CafeBackground />;
+  if (spec.location === "hotel") return <HotelBackground tv={0.3} />;
+  if (spec.location === "stairwell") return <StairwellBackground floor={spec.stairsFloor ?? 12} />;
+  if (spec.location === "elevator") return <ElevatorBackground floor={spec.elevator?.floor ?? 1} lit={spec.elevator?.lit ?? null} />;
   return <OfficeBackground clockHour={spec.clock?.hour} clockMinute={spec.clock?.minute} />;
 };
 
@@ -83,6 +94,7 @@ export const EpisodeThumbnail: React.FC<{ spec: ThumbnailSpec }> = ({ spec }) =>
                 changedAt={-60}
                 style={{ width: "100%", height: "100%" }}
               />
+              {c.carry === "plant" ? <HeldPlant skin={CHARACTERS[c.character].skin} /> : null}
             </div>
           ))}
           {spec.deskTop !== undefined ? <OfficeDeskRow top={spec.deskTop} /> : null}

@@ -1,0 +1,56 @@
+{
+  "id": "EP014",
+  "title": "Một ngày nghỉ phép",
+  "contentVersion": 1,
+  "contentHash": "84f195025901cf76450e95e871767a7a76243ee7cb188792ed4a600ad69f9682",
+  "createdAt": "2026-11-20T08:06:13.016Z",
+  "duration": {
+    "contentEndSec": 83.04,
+    "videoSec": 83.072,
+    "durationInFrames": 2492,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP014",
+    "episodeJson": "episodes/EP014/episode.json",
+    "episodeLock": "episodes/EP014/.lock",
+    "scriptDir": "episodes/EP014/script",
+    "script": "episodes/EP014/script/script.json",
+    "scriptMd": "episodes/EP014/script/script.md",
+    "timeline": "episodes/EP014/script/timeline.json",
+    "audioDir": "episodes/EP014/audio",
+    "preview": "episodes/EP014/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP014/audio/lines",
+    "assetsDir": "episodes/EP014/assets",
+    "exportsDir": "episodes/EP014/exports",
+    "video": "episodes/EP014/exports/EP014.mp4",
+    "captions": "episodes/EP014/exports/EP014.srt",
+    "thumbnailsDir": "episodes/EP014/thumbnails",
+    "thumbnail9x16": "episodes/EP014/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP014/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP014/social",
+    "social": "episodes/EP014/social/social.json",
+    "reportsDir": "episodes/EP014/reports",
+    "qaReport": "episodes/EP014/reports/qa-report.md",
+    "captionsQc": "episodes/EP014/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP014/delivery",
+    "publicAudio": "public/audio/episodes/EP014/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "79a5e10c01239a3f242835721c3564a0bef10c5ae134a821bf818bc163ef707f",
+    "sharedAssetsHash": "738474e3b0de0c722f1153982251e10e5d73ef5cc2f0f3560f42a53a2cfb6641",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep014-staging.ts",
+    "stagingHash": "a5f70902a4b78ad8850ca714935512eba93960f6878535c50251b6546c92ebba",
+    "thumbnailDesignHash": "2b7bb40ff2c3cdeba89452d041853605c03804c683e994ec704742159cc9ce06"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-20",
+      "tool": "npm run episode:verify -- EP014",
+      "result": "10/10 đạt",
+      "videoSha256": "8f6be1dc3a45c192001ad608b2d665efb4bf6e1294c9844bff325b2ec652b2c9"
+    }
+  }
+}

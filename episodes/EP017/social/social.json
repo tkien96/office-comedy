@@ -1,0 +1,86 @@
+{
+  "$comment": "Nội dung social EP017, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP017). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP017",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Camera của Sếp bật từ đầu: cả phòng thấy Sếp ở khách sạn xem phim, cầm bánh mì. Sếp cho về sớm, dặn không ai thấy gì; Kiên đáp tụi em cũng chưa từng ra pantry; hai bên giữ bí mật cho nhau.",
+    "keepSecret": [
+      "camera của Sếp đang bật",
+      "Sếp xem phim, cầm bánh mì",
+      "về sớm",
+      "giữ bí mật cho nhau"
+    ],
+    "allowedPremise": "Sếp đi công tác ba ngày, dặn có gì sẽ gọi video. Kiên và Trinh thư giãn ở pantry. Sếp bất ngờ gọi video, hai người tức tốc dựng cảnh bận rộn.",
+    "punchlineMustNotAppear": [
+      "bánh mì",
+      "xem phim",
+      "camera bên",
+      "về sớm",
+      "lag",
+      "không ai thấy"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Sếp đi công tác 📹 | Hài công sở",
+      "body": "Sếp đi công tác ba ngày: “Có gì anh gọi video nhé.” Ngày đầu, Kiên pha ly cà phê mười lăm phút, Trinh mở nhạc. Rồi điện thoại rung: Sếp gọi video. Mở hết bảng tính, dán giấy nhớ, ngồi thẳng lưng… Một, hai, ba, bấm nhận.\n\nSếp vắng, phòng bạn có “như mọi ngày” không?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Sếp: “Có gì anh gọi video nhé.” 📹\nKiên: “Tụi em làm việc như mọi ngày ạ.”\n\nBạn đoán cuộc gọi đó sẽ thế nào?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP017.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP017.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 30000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

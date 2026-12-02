@@ -1,0 +1,1868 @@
+{
+  "episode": "EP017",
+  "contentEndSec": 68.9,
+  "durationSec": 68.9,
+  "fps": 30,
+  "durationInFrames": 2067,
+  "durationRule": "durationInFrames = ceil(contentEndSec × fps); contentEndSec = điểm kết thúc của mục cuối cùng trên timeline (âm thanh hoặc hành động)",
+  "minDurationSec": 60,
+  "targetRangeSec": [
+    60,
+    90
+  ],
+  "durationStatus": "trong khoảng mục tiêu 60–90 s",
+  "sampleRate": 48000,
+  "model": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+  "voices": {
+    "narrator": {
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "ref": "kien",
+      "settings": {
+        "temperature": 0.8,
+        "top_k": 25,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "max_chars": 256,
+        "silence_p": 0.15,
+        "crossfade_p": 0,
+        "apply_watermark": false,
+        "ref_denoise": false
+      }
+    },
+    "sep": {
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "ref": "sep",
+      "settings": {
+        "temperature": 0.8,
+        "top_k": 25,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "max_chars": 256,
+        "silence_p": 0.15,
+        "crossfade_p": 0,
+        "apply_watermark": false,
+        "ref_denoise": false
+      }
+    },
+    "kien": {
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "ref": "kien",
+      "settings": {
+        "temperature": 0.8,
+        "top_k": 25,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "max_chars": 256,
+        "silence_p": 0.15,
+        "crossfade_p": 0,
+        "apply_watermark": false,
+        "ref_denoise": false
+      }
+    },
+    "trinh": {
+      "voiceId": "ref:b07ad2220f15db399ce12bda426919582de6093a7c5fd29f5390b87e602a3011",
+      "ref": "trinh",
+      "settings": {
+        "temperature": 0.8,
+        "top_k": 25,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "max_chars": 256,
+        "silence_p": 0.15,
+        "crossfade_p": 0,
+        "apply_watermark": false,
+        "ref_denoise": false
+      }
+    }
+  },
+  "mix": {
+    "targetLufs": -18,
+    "maxTruePeakDb": -1.5,
+    "minLineLufs": -45,
+    "appliedTargetLufs": -20.4,
+    "preview": "episodes/EP017/audio/dialogue-preview.wav",
+    "lufs": -20.6,
+    "truePeakDb": -1.5
+  },
+  "edgeRules": {
+    "speechRmsDb": -38,
+    "speechPeakDb": -30,
+    "floorMaxPeakDb": -35,
+    "minOnsetJumpDb": 15,
+    "minLeadSec": 0.15,
+    "decayGuardSec": 0.06,
+    "prerollSec": 0.08,
+    "attackGuardSec": 0.03,
+    "postrollSec": 0.12,
+    "fadeInSec": 0.015,
+    "fadeOutSec": 0.04
+  },
+  "breakdown": {
+    "lineClipsSec": 57.52,
+    "actionSec": 10.5,
+    "gapsSec": 0.88,
+    "frameAlignTailSec": 0,
+    "gapNotes": []
+  },
+  "items": [
+    {
+      "id": "n01",
+      "scene": "S1",
+      "kind": "line",
+      "role": "narrator",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Sếp tôi đi công tác ba ngày. Lần đầu tiên trong năm.",
+      "file": "episodes/EP017/audio/lines/01_n01_narrator.wav",
+      "startSec": 0.16,
+      "endSec": 2.61,
+      "speechStartSec": 0.25,
+      "speechEndSec": 2.49,
+      "startFrame": 5,
+      "endFrame": 78,
+      "cacheKey": "eda8585dabfa64fa931a2cb5",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:51:50.307Z",
+      "rawSec": 2.48,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.09,
+          "floorPeakDb": -65.7,
+          "floorMedianRmsDb": -94.2,
+          "onsetJumpDb": 63.9,
+          "trimmed": false,
+          "reason": "ngắn (0.09 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.15,
+          "floorPeakDb": -44.2,
+          "trimmed": true,
+          "reason": "đuôi 0.15 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -44.2 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.8,
+          "truePeakDb": -1.2
+        },
+        "gainDb": -0.6,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -1.8
+        }
+      },
+      "qc": {
+        "durationSec": 2.45,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -1.85,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -56,
+        "innerSilences": [],
+        "speechSec": 2.45,
+        "syllables": 12,
+        "syllablesPerSec": 4.9,
+        "flags": []
+      }
+    },
+    {
+      "id": "s01",
+      "scene": "S1",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Anh đi Đà Nẵng ba ngày. Có gì anh gọi video nhé.",
+      "file": "episodes/EP017/audio/lines/02_s01_sep.wav",
+      "startSec": 2.64,
+      "endSec": 5.7,
+      "speechStartSec": 2.71,
+      "speechEndSec": 5.58,
+      "startFrame": 79,
+      "endFrame": 171,
+      "cacheKey": "ba97e082d9693f100583bf5b",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:51:59.720Z",
+      "rawSec": 3.12,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.07,
+          "floorPeakDb": -68.7,
+          "floorMedianRmsDb": -77.7,
+          "onsetJumpDb": 59.7,
+          "trimmed": false,
+          "reason": "ngắn (0.07 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.18,
+          "floorPeakDb": -71.2,
+          "trimmed": true,
+          "reason": "đuôi 0.18 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -71.2 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.7,
+          "truePeakDb": -3.1
+        },
+        "gainDb": -0.7,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -3.8
+        }
+      },
+      "qc": {
+        "durationSec": 3.06,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -3.85,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -71.1,
+        "innerSilences": [
+          {
+            "start": 1.28,
+            "end": 1.612,
+            "duration": 0.332
+          }
+        ],
+        "speechSec": 2.728,
+        "syllables": 12,
+        "syllablesPerSec": 4.4,
+        "flags": []
+      }
+    },
+    {
+      "id": "k01",
+      "scene": "S1",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Dạ sếp cứ yên tâm. Tụi em làm việc như mọi ngày ạ.",
+      "file": "episodes/EP017/audio/lines/03_k01_kien.wav",
+      "startSec": 5.73,
+      "endSec": 8.28,
+      "speechStartSec": 5.8,
+      "speechEndSec": 8.16,
+      "startFrame": 172,
+      "endFrame": 248,
+      "cacheKey": "a84f6a08eced9ed2acc55ca1",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:03.020Z",
+      "rawSec": 2.64,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.07,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -94.6,
+          "onsetJumpDb": 68.5,
+          "trimmed": false,
+          "reason": "ngắn (0.07 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.21,
+          "floorPeakDb": -44.2,
+          "trimmed": true,
+          "reason": "đuôi 0.21 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -44.2 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.4,
+          "truePeakDb": -2.2
+        },
+        "gainDb": -1,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -3.2
+        }
+      },
+      "qc": {
+        "durationSec": 2.55,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -3.23,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -57,
+        "innerSilences": [
+          {
+            "start": 0.921,
+            "end": 1.305,
+            "duration": 0.384
+          }
+        ],
+        "speechSec": 2.166,
+        "syllables": 13,
+        "syllablesPerSec": 6,
+        "flags": []
+      }
+    },
+    {
+      "id": "s02",
+      "scene": "S1",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Ừ. Như mọi ngày là được.",
+      "file": "episodes/EP017/audio/lines/04_s02_sep.wav",
+      "startSec": 8.31,
+      "endSec": 9.94,
+      "speechStartSec": 8.38,
+      "speechEndSec": 9.82,
+      "startFrame": 249,
+      "endFrame": 298,
+      "cacheKey": "2baa19ab48bb890dd6dd4ec3",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:04.837Z",
+      "rawSec": 1.68,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.07,
+          "floorPeakDb": -74.7,
+          "floorMedianRmsDb": -86.2,
+          "onsetJumpDb": 68.2,
+          "trimmed": false,
+          "reason": "ngắn (0.07 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.17,
+          "floorPeakDb": -72.2,
+          "trimmed": true,
+          "reason": "đuôi 0.17 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -72.2 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -21.8,
+          "truePeakDb": -2.9
+        },
+        "gainDb": 1.4,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -1.5
+        }
+      },
+      "qc": {
+        "durationSec": 1.63,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -1.54,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -75.8,
+        "innerSilences": [
+          {
+            "start": 0.373,
+            "end": 0.655,
+            "duration": 0.282
+          }
+        ],
+        "speechSec": 1.348,
+        "syllables": 6,
+        "syllablesPerSec": 4.45,
+        "flags": []
+      }
+    },
+    {
+      "id": "n02",
+      "scene": "S1",
+      "kind": "line",
+      "role": "narrator",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Câu đó nghe như lời dặn. Tôi lại nghe như lời cảnh báo.",
+      "file": "episodes/EP017/audio/lines/05_n02_narrator.wav",
+      "startSec": 9.98,
+      "endSec": 12.3,
+      "speechStartSec": 10.04,
+      "speechEndSec": 12.17,
+      "startFrame": 299,
+      "endFrame": 369,
+      "cacheKey": "646ad5e48e8cbdbe256fd3dd",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:06.020Z",
+      "rawSec": 2.32,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -93.6,
+          "onsetJumpDb": 84.7,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.13,
+          "floorPeakDb": -45.8,
+          "trimmed": false,
+          "reason": "ngắn (0.13 s), giữ nguyên"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.4,
+          "truePeakDb": -1.2
+        },
+        "gainDb": -1,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -2.2
+        }
+      },
+      "qc": {
+        "durationSec": 2.32,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -2.22,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -57.6,
+        "innerSilences": [],
+        "speechSec": 2.32,
+        "syllables": 13,
+        "syllablesPerSec": 5.6,
+        "flags": []
+      }
+    },
+    {
+      "id": "a01",
+      "scene": "S2",
+      "kind": "action",
+      "startSec": 12.3,
+      "endSec": 13.8,
+      "durationSec": 1.5,
+      "startFrame": 369,
+      "endFrame": 414,
+      "desc": "Pantry. Trinh mở nhạc trên điện thoại, Kiên pha cà phê thật chậm."
+    },
+    {
+      "id": "t01",
+      "scene": "S2",
+      "kind": "line",
+      "role": "trinh",
+      "voiceId": "ref:b07ad2220f15db399ce12bda426919582de6093a7c5fd29f5390b87e602a3011",
+      "text": "Anh pha ly cà phê này mười lăm phút rồi đó.",
+      "file": "episodes/EP017/audio/lines/06_t01_trinh.wav",
+      "startSec": 13.8,
+      "endSec": 16.32,
+      "speechStartSec": 13.86,
+      "speechEndSec": 16.2,
+      "startFrame": 414,
+      "endFrame": 490,
+      "cacheKey": "583a27ae6ca699a4cfadb583",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:07.703Z",
+      "rawSec": 2.56,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -95.1,
+          "onsetJumpDb": 80.3,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.16,
+          "floorPeakDb": -41.4,
+          "trimmed": true,
+          "reason": "đuôi 0.16 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -41.4 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.9,
+          "truePeakDb": -1.4
+        },
+        "gainDb": -0.5,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -1.9
+        }
+      },
+      "qc": {
+        "durationSec": 2.52,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -1.94,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -54.8,
+        "innerSilences": [],
+        "speechSec": 2.52,
+        "syllables": 11,
+        "syllablesPerSec": 4.37,
+        "flags": []
+      }
+    },
+    {
+      "id": "k02",
+      "scene": "S2",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Ngày thường anh pha ba phút. Hôm nay pha cho đúng nghề.",
+      "file": "episodes/EP017/audio/lines/07_k02_kien.wav",
+      "startSec": 16.34,
+      "endSec": 18.72,
+      "speechStartSec": 16.42,
+      "speechEndSec": 18.6,
+      "startFrame": 490,
+      "endFrame": 562,
+      "cacheKey": "0aa62412de17202e516f96ed",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:10.827Z",
+      "rawSec": 2.4,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.08,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -96.6,
+          "onsetJumpDb": 75,
+          "trimmed": false,
+          "reason": "ngắn (0.08 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.14,
+          "floorPeakDb": -42.7,
+          "trimmed": true,
+          "reason": "đuôi 0.14 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -42.7 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.6,
+          "truePeakDb": -3.9
+        },
+        "gainDb": 0.2,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -3.7
+        }
+      },
+      "qc": {
+        "durationSec": 2.38,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -3.65,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -54.2,
+        "innerSilences": [],
+        "speechSec": 2.38,
+        "syllables": 12,
+        "syllablesPerSec": 5.04,
+        "flags": []
+      }
+    },
+    {
+      "id": "t02",
+      "scene": "S2",
+      "kind": "line",
+      "role": "trinh",
+      "voiceId": "ref:b07ad2220f15db399ce12bda426919582de6093a7c5fd29f5390b87e602a3011",
+      "text": "Vậy trưa nay mình ăn trưa hai tiếng nha anh.",
+      "file": "episodes/EP017/audio/lines/08_t02_trinh.wav",
+      "startSec": 18.75,
+      "endSec": 21.16,
+      "speechStartSec": 18.82,
+      "speechEndSec": 21.04,
+      "startFrame": 563,
+      "endFrame": 635,
+      "cacheKey": "6b27cb173e7f925582d222ef",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:12.408Z",
+      "rawSec": 2.48,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.07,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -93.1,
+          "onsetJumpDb": 79.6,
+          "trimmed": false,
+          "reason": "ngắn (0.07 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.19,
+          "floorPeakDb": -47.2,
+          "trimmed": true,
+          "reason": "đuôi 0.19 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -47.2 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.7,
+          "truePeakDb": -2.6
+        },
+        "gainDb": -0.7,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -3.3
+        }
+      },
+      "qc": {
+        "durationSec": 2.41,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -3.3,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -57.8,
+        "innerSilences": [],
+        "speechSec": 2.41,
+        "syllables": 10,
+        "syllablesPerSec": 4.15,
+        "flags": []
+      }
+    },
+    {
+      "id": "k03",
+      "scene": "S2",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Anh đề nghị ăn từ mười một giờ cho kịp.",
+      "file": "episodes/EP017/audio/lines/09_k03_kien.wav",
+      "startSec": 21.2,
+      "endSec": 22.98,
+      "speechStartSec": 21.26,
+      "speechEndSec": 22.86,
+      "startFrame": 636,
+      "endFrame": 689,
+      "cacheKey": "74eee6e1c83d5b1f4e631945",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:14.112Z",
+      "rawSec": 1.84,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -78.3,
+          "floorMedianRmsDb": -93.9,
+          "onsetJumpDb": 80.7,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.18,
+          "floorPeakDb": -41.3,
+          "trimmed": true,
+          "reason": "đuôi 0.18 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -41.3 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.1,
+          "truePeakDb": -1.5
+        },
+        "gainDb": -0.3,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -1.8
+        }
+      },
+      "qc": {
+        "durationSec": 1.78,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -1.77,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -51.3,
+        "innerSilences": [],
+        "speechSec": 1.78,
+        "syllables": 10,
+        "syllablesPerSec": 5.62,
+        "flags": []
+      }
+    },
+    {
+      "id": "n03",
+      "scene": "S2",
+      "kind": "line",
+      "role": "narrator",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Ngày đầu vắng sếp, năng suất của tôi bằng một ly cà phê.",
+      "file": "episodes/EP017/audio/lines/10_n03_narrator.wav",
+      "startSec": 22.98,
+      "endSec": 25.56,
+      "speechStartSec": 23.08,
+      "speechEndSec": 25.44,
+      "startFrame": 689,
+      "endFrame": 767,
+      "cacheKey": "552cf7ef7d4a89bc644ddcf6",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:15.340Z",
+      "rawSec": 2.64,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.1,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -95.2,
+          "onsetJumpDb": 75.1,
+          "trimmed": false,
+          "reason": "ngắn (0.10 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.18,
+          "floorPeakDb": -50.3,
+          "trimmed": true,
+          "reason": "đuôi 0.18 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -50.3 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.1,
+          "truePeakDb": -4.6
+        },
+        "gainDb": -0.3,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -4.9
+        }
+      },
+      "qc": {
+        "durationSec": 2.58,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -4.93,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -58.5,
+        "innerSilences": [],
+        "speechSec": 2.58,
+        "syllables": 13,
+        "syllablesPerSec": 5.04,
+        "flags": []
+      }
+    },
+    {
+      "id": "a02",
+      "scene": "S3",
+      "kind": "action",
+      "startSec": 25.56,
+      "endSec": 26.96,
+      "durationSec": 1.4,
+      "startFrame": 767,
+      "endFrame": 809,
+      "desc": "Văn phòng. Điện thoại Kiên rung. Thẻ: Cuộc gọi video đến · Sếp."
+    },
+    {
+      "id": "k04",
+      "scene": "S3",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Sếp gọi video! Mở bảng tính lên, mở hết lên em!",
+      "file": "episodes/EP017/audio/lines/11_k04_kien.wav",
+      "startSec": 26.96,
+      "endSec": 29.45,
+      "speechStartSec": 27.03,
+      "speechEndSec": 29.33,
+      "startFrame": 809,
+      "endFrame": 884,
+      "cacheKey": "dbf8c8166efbf438cd30b10a",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:17.072Z",
+      "rawSec": 2.56,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.07,
+          "floorPeakDb": -53.7,
+          "floorMedianRmsDb": -86.2,
+          "onsetJumpDb": 70,
+          "trimmed": false,
+          "reason": "ngắn (0.07 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.19,
+          "floorPeakDb": -43.3,
+          "trimmed": true,
+          "reason": "đuôi 0.19 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -43.3 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.5,
+          "truePeakDb": -1.5
+        },
+        "gainDb": -0.9,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -2.4
+        }
+      },
+      "qc": {
+        "durationSec": 2.49,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -2.4,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -55.3,
+        "innerSilences": [
+          {
+            "start": 0.738,
+            "end": 1.026,
+            "duration": 0.287
+          }
+        ],
+        "speechSec": 2.203,
+        "syllables": 11,
+        "syllablesPerSec": 4.99,
+        "flags": []
+      }
+    },
+    {
+      "id": "t03",
+      "scene": "S3",
+      "kind": "line",
+      "role": "trinh",
+      "voiceId": "ref:b07ad2220f15db399ce12bda426919582de6093a7c5fd29f5390b87e602a3011",
+      "text": "Dán giấy nhớ lên màn hình đi anh, nhìn cho bận!",
+      "file": "episodes/EP017/audio/lines/12_t03_trinh.wav",
+      "startSec": 29.48,
+      "endSec": 32.16,
+      "speechStartSec": 29.55,
+      "speechEndSec": 32.04,
+      "startFrame": 884,
+      "endFrame": 965,
+      "cacheKey": "166349a9ca43780962b559eb",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:18.763Z",
+      "rawSec": 2.72,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.07,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -93.8,
+          "onsetJumpDb": 78.5,
+          "trimmed": false,
+          "reason": "ngắn (0.07 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.16,
+          "floorPeakDb": -44.1,
+          "trimmed": true,
+          "reason": "đuôi 0.16 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -44.1 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.5,
+          "truePeakDb": -4
+        },
+        "gainDb": 0.1,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -3.9
+        }
+      },
+      "qc": {
+        "durationSec": 2.68,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -3.94,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -62,
+        "innerSilences": [],
+        "speechSec": 2.68,
+        "syllables": 11,
+        "syllablesPerSec": 4.1,
+        "flags": []
+      }
+    },
+    {
+      "id": "k05",
+      "scene": "S3",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Anh bấm nhận nha. Một, hai, ba…",
+      "file": "episodes/EP017/audio/lines/13_k05_kien.wav",
+      "startSec": 32.18,
+      "endSec": 33.7,
+      "speechStartSec": 32.26,
+      "speechEndSec": 33.58,
+      "startFrame": 965,
+      "endFrame": 1011,
+      "cacheKey": "193a92210dc99fadde75beb0",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:21.562Z",
+      "rawSec": 1.6,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.08,
+          "floorPeakDb": -58.3,
+          "floorMedianRmsDb": -93.2,
+          "onsetJumpDb": 75.8,
+          "trimmed": false,
+          "reason": "ngắn (0.08 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.2,
+          "floorPeakDb": -38.1,
+          "trimmed": true,
+          "reason": "đuôi 0.20 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -38.1 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.9,
+          "truePeakDb": -2.1
+        },
+        "gainDb": -0.5,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -2.6
+        }
+      },
+      "qc": {
+        "durationSec": 1.52,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -2.64,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -49,
+        "innerSilences": [],
+        "speechSec": 1.52,
+        "syllables": 7,
+        "syllablesPerSec": 4.61,
+        "flags": []
+      }
+    },
+    {
+      "id": "a03",
+      "scene": "S3",
+      "kind": "action",
+      "startSec": 33.7,
+      "endSec": 35.1,
+      "durationSec": 1.4,
+      "startFrame": 1011,
+      "endFrame": 1053,
+      "desc": "Kiên bấm nhận. Cả hai ngồi thẳng lưng, mặt nghiêm túc như đang họp quý."
+    },
+    {
+      "id": "a04",
+      "scene": "S4",
+      "kind": "action",
+      "startSec": 35.1,
+      "endSec": 36.9,
+      "durationSec": 1.8,
+      "startFrame": 1053,
+      "endFrame": 1107,
+      "desc": "Phòng khách sạn. Sếp ngồi trước giường, TV đang chiếu phim, tay cầm ổ bánh mì. Camera của Sếp đang bật."
+    },
+    {
+      "id": "s03",
+      "scene": "S4",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Alô? Sao anh chưa thấy gì nhỉ?",
+      "file": "episodes/EP017/audio/lines/14_s03_sep.wav",
+      "startSec": 36.9,
+      "endSec": 39.11,
+      "speechStartSec": 36.96,
+      "speechEndSec": 38.99,
+      "startFrame": 1107,
+      "endFrame": 1173,
+      "cacheKey": "cd5b5ef06464ba8410d73ff2",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:22.757Z",
+      "rawSec": 2.24,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -71.2,
+          "floorMedianRmsDb": -83,
+          "onsetJumpDb": 69.3,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.15,
+          "floorPeakDb": -65.2,
+          "trimmed": true,
+          "reason": "đuôi 0.15 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -65.2 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20,
+          "truePeakDb": -2.6
+        },
+        "gainDb": -0.4,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -3
+        }
+      },
+      "qc": {
+        "durationSec": 2.21,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -3,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -67.9,
+        "innerSilences": [
+          {
+            "start": 0.496,
+            "end": 0.896,
+            "duration": 0.4
+          }
+        ],
+        "speechSec": 1.81,
+        "syllables": 7,
+        "syllablesPerSec": 3.87,
+        "flags": []
+      }
+    },
+    {
+      "id": "s04",
+      "scene": "S4",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Chắc camera bên anh chưa bật. Thôi, nghe được là được.",
+      "file": "episodes/EP017/audio/lines/15_s04_sep.wav",
+      "startSec": 39.17,
+      "endSec": 42.18,
+      "speechStartSec": 39.21,
+      "speechEndSec": 42.06,
+      "startFrame": 1175,
+      "endFrame": 1265,
+      "cacheKey": "e3fe1faab3df982e75a87108",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:24.301Z",
+      "rawSec": 3.04,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.04,
+          "floorPeakDb": -65.7,
+          "floorMedianRmsDb": -76,
+          "onsetJumpDb": 64.3,
+          "trimmed": false,
+          "reason": "ngắn (0.04 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.15,
+          "floorPeakDb": -66.2,
+          "trimmed": true,
+          "reason": "đuôi 0.15 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -66.2 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.5,
+          "truePeakDb": -2.3
+        },
+        "gainDb": 0.1,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -2.2
+        }
+      },
+      "qc": {
+        "durationSec": 3.01,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -2.21,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -65.6,
+        "innerSilences": [
+          {
+            "start": 1.356,
+            "end": 1.648,
+            "duration": 0.292
+          }
+        ],
+        "speechSec": 2.718,
+        "syllables": 11,
+        "syllablesPerSec": 4.05,
+        "flags": []
+      }
+    },
+    {
+      "id": "n04",
+      "scene": "S4",
+      "kind": "line",
+      "role": "narrator",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Tôi nói thật: camera bên sếp bật rồi. Bật từ đầu.",
+      "file": "episodes/EP017/audio/lines/16_n04_narrator.wav",
+      "startSec": 42.22,
+      "endSec": 45.06,
+      "speechStartSec": 42.28,
+      "speechEndSec": 44.94,
+      "startFrame": 1267,
+      "endFrame": 1352,
+      "cacheKey": "535ae465905b0d9191b38038",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:27.001Z",
+      "rawSec": 2.88,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -94.3,
+          "onsetJumpDb": 81.5,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.16,
+          "floorPeakDb": -46.8,
+          "trimmed": true,
+          "reason": "đuôi 0.16 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -46.8 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.5,
+          "truePeakDb": -2.6
+        },
+        "gainDb": -0.9,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -3.5
+        }
+      },
+      "qc": {
+        "durationSec": 2.84,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -3.56,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -56.9,
+        "innerSilences": [
+          {
+            "start": 1.855,
+            "end": 2.157,
+            "duration": 0.302
+          }
+        ],
+        "speechSec": 2.538,
+        "syllables": 11,
+        "syllablesPerSec": 4.33,
+        "flags": []
+      }
+    },
+    {
+      "id": "a05",
+      "scene": "S5",
+      "kind": "action",
+      "startSec": 45.06,
+      "endSec": 46.66,
+      "durationSec": 1.6,
+      "startFrame": 1352,
+      "endFrame": 1400,
+      "desc": "Văn phòng. Thẻ màn hình gọi video: Sếp, TV chiếu phim, ổ bánh mì. Kiên và Trinh đứng hình."
+    },
+    {
+      "id": "k06",
+      "scene": "S5",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Dạ… sếp ơi, tụi em thấy sếp rồi ạ.",
+      "file": "episodes/EP017/audio/lines/17_k06_kien.wav",
+      "startSec": 46.66,
+      "endSec": 48.5,
+      "speechStartSec": 46.73,
+      "speechEndSec": 48.37,
+      "startFrame": 1400,
+      "endFrame": 1455,
+      "cacheKey": "087f3ad2114b75fbbcb9d0ff",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:28.896Z",
+      "rawSec": 1.84,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.07,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -93,
+          "onsetJumpDb": 61.8,
+          "trimmed": false,
+          "reason": "ngắn (0.07 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.13,
+          "floorPeakDb": -50.9,
+          "trimmed": false,
+          "reason": "ngắn (0.13 s), giữ nguyên"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -21.6,
+          "truePeakDb": -3.8
+        },
+        "gainDb": 1.2,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -2.6
+        }
+      },
+      "qc": {
+        "durationSec": 1.84,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -2.63,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -60.4,
+        "innerSilences": [],
+        "speechSec": 1.84,
+        "syllables": 9,
+        "syllablesPerSec": 4.89,
+        "flags": []
+      }
+    },
+    {
+      "id": "s05",
+      "scene": "S5",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Thấy… thấy những gì?",
+      "file": "episodes/EP017/audio/lines/18_s05_sep.wav",
+      "startSec": 48.58,
+      "endSec": 49.62,
+      "speechStartSec": 48.59,
+      "speechEndSec": 49.5,
+      "startFrame": 1457,
+      "endFrame": 1489,
+      "cacheKey": "934d7c1d37b5c69f1dd379b0",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:30.146Z",
+      "rawSec": 1.28,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.01,
+          "floorPeakDb": -120,
+          "floorMedianRmsDb": -120,
+          "onsetJumpDb": 99.7,
+          "trimmed": false,
+          "reason": "ngắn (0.01 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.36,
+          "floorPeakDb": -72.2,
+          "trimmed": true,
+          "reason": "đuôi 0.36 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -72.2 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.5,
+          "truePeakDb": -3.9
+        },
+        "gainDb": 0.1,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -3.8
+        }
+      },
+      "qc": {
+        "durationSec": 1.04,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -3.79,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -83.8,
+        "innerSilences": [],
+        "speechSec": 1.04,
+        "syllables": 4,
+        "syllablesPerSec": 3.85,
+        "flags": []
+      }
+    },
+    {
+      "id": "k07",
+      "scene": "S5",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Dạ, thấy… cái bánh mì ạ.",
+      "file": "episodes/EP017/audio/lines/19_k07_kien.wav",
+      "startSec": 49.64,
+      "endSec": 50.81,
+      "speechStartSec": 49.72,
+      "speechEndSec": 50.69,
+      "startFrame": 1489,
+      "endFrame": 1524,
+      "cacheKey": "1dc5cf5b6c70f41e9bbec860",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:31.042Z",
+      "rawSec": 1.2,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.08,
+          "floorPeakDb": -90.3,
+          "floorMedianRmsDb": -96,
+          "onsetJumpDb": 70.4,
+          "trimmed": false,
+          "reason": "ngắn (0.08 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.15,
+          "floorPeakDb": -42.5,
+          "trimmed": true,
+          "reason": "đuôi 0.15 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -42.5 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.5,
+          "truePeakDb": -1.3
+        },
+        "gainDb": -0.9,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -2.2
+        }
+      },
+      "qc": {
+        "durationSec": 1.17,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -2.22,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -53,
+        "innerSilences": [],
+        "speechSec": 1.17,
+        "syllables": 6,
+        "syllablesPerSec": 5.13,
+        "flags": []
+      }
+    },
+    {
+      "id": "a06",
+      "scene": "S5",
+      "kind": "action",
+      "startSec": 50.81,
+      "endSec": 52.41,
+      "durationSec": 1.6,
+      "startFrame": 1524,
+      "endFrame": 1572,
+      "desc": "Ba giây im lặng. Hai bên nhìn nhau qua màn hình."
+    },
+    {
+      "id": "s06",
+      "scene": "S5",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Mạng chỗ anh… hơi lag.",
+      "file": "episodes/EP017/audio/lines/20_s06_sep.wav",
+      "startSec": 52.41,
+      "endSec": 54.01,
+      "speechStartSec": 52.47,
+      "speechEndSec": 53.94,
+      "startFrame": 1572,
+      "endFrame": 1620,
+      "cacheKey": "fe3e2e35e46ac6b987866015",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:31.887Z",
+      "rawSec": 1.6,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -70.3,
+          "floorMedianRmsDb": -90.3,
+          "onsetJumpDb": 73.7,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.07,
+          "floorPeakDb": -71.2,
+          "trimmed": false,
+          "reason": "ngắn (0.07 s), giữ nguyên"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.7,
+          "truePeakDb": -4.6
+        },
+        "gainDb": 0.3,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -4.3
+        }
+      },
+      "qc": {
+        "durationSec": 1.6,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -4.29,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -42.7,
+        "innerSilences": [
+          {
+            "start": 0.698,
+            "end": 0.997,
+            "duration": 0.298
+          }
+        ],
+        "speechSec": 1.302,
+        "syllables": 5,
+        "syllablesPerSec": 3.84,
+        "flags": [
+          "80 ms cuối còn to (-42.7 dB): nghi bị cắt cuối câu"
+        ]
+      }
+    },
+    {
+      "id": "k08",
+      "scene": "S5",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Dạ, bên em cũng lag lắm ạ. Hình đứng im luôn.",
+      "file": "episodes/EP017/audio/lines/21_k08_kien.wav",
+      "startSec": 54.05,
+      "endSec": 56.11,
+      "speechStartSec": 54.16,
+      "speechEndSec": 55.99,
+      "startFrame": 1622,
+      "endFrame": 1683,
+      "cacheKey": "30c4985b00e821de17bcf858",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:32.974Z",
+      "rawSec": 2.08,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.11,
+          "floorPeakDb": -78.3,
+          "floorMedianRmsDb": -94.6,
+          "onsetJumpDb": 78.9,
+          "trimmed": false,
+          "reason": "ngắn (0.11 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.14,
+          "floorPeakDb": -56.5,
+          "trimmed": true,
+          "reason": "đuôi 0.14 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -56.5 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -18.7,
+          "truePeakDb": -1.1
+        },
+        "gainDb": -1.7,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -2.8
+        }
+      },
+      "qc": {
+        "durationSec": 2.06,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -2.79,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -57.8,
+        "innerSilences": [],
+        "speechSec": 2.06,
+        "syllables": 11,
+        "syllablesPerSec": 5.34,
+        "flags": []
+      }
+    },
+    {
+      "id": "s07",
+      "scene": "S6",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Thế nhé. Hôm nay các em về sớm.",
+      "file": "episodes/EP017/audio/lines/22_s07_sep.wav",
+      "startSec": 56.12,
+      "endSec": 58.15,
+      "speechStartSec": 56.21,
+      "speechEndSec": 58.03,
+      "startFrame": 1684,
+      "endFrame": 1745,
+      "cacheKey": "fa7209f2bf7c9e34e8576230",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:34.468Z",
+      "rawSec": 2.24,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.09,
+          "floorPeakDb": -66.2,
+          "floorMedianRmsDb": -75.6,
+          "onsetJumpDb": 59.8,
+          "trimmed": false,
+          "reason": "ngắn (0.09 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.33,
+          "floorPeakDb": -69.5,
+          "trimmed": true,
+          "reason": "đuôi 0.33 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -69.5 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.6,
+          "truePeakDb": -4.4
+        },
+        "gainDb": 0.2,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -4.2
+        }
+      },
+      "qc": {
+        "durationSec": 2.03,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -4.21,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -72.6,
+        "innerSilences": [
+          {
+            "start": 0.441,
+            "end": 0.729,
+            "duration": 0.288
+          }
+        ],
+        "speechSec": 1.742,
+        "syllables": 8,
+        "syllablesPerSec": 4.59,
+        "flags": []
+      }
+    },
+    {
+      "id": "s08",
+      "scene": "S6",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Cuộc gọi này… không ai thấy gì cả.",
+      "file": "episodes/EP017/audio/lines/23_s08_sep.wav",
+      "startSec": 58.19,
+      "endSec": 60.21,
+      "speechStartSec": 58.25,
+      "speechEndSec": 60.09,
+      "startFrame": 1746,
+      "endFrame": 1806,
+      "cacheKey": "faddf41f4fb70373a0c3b868",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:35.962Z",
+      "rawSec": 2.08,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -61.7,
+          "floorMedianRmsDb": -86.1,
+          "onsetJumpDb": 74.4,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.18,
+          "floorPeakDb": -69.5,
+          "trimmed": true,
+          "reason": "đuôi 0.18 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -69.5 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.5,
+          "truePeakDb": -2
+        },
+        "gainDb": 0.1,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -1.9
+        }
+      },
+      "qc": {
+        "durationSec": 2.02,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -1.89,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -67.3,
+        "innerSilences": [],
+        "speechSec": 2.02,
+        "syllables": 8,
+        "syllablesPerSec": 3.96,
+        "flags": []
+      }
+    },
+    {
+      "id": "k09",
+      "scene": "S6",
+      "kind": "line",
+      "role": "kien",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Dạ. Tụi em cũng chưa từng ra pantry ạ.",
+      "file": "episodes/EP017/audio/lines/24_k09_kien.wav",
+      "startSec": 60.25,
+      "endSec": 62.18,
+      "speechStartSec": 60.31,
+      "speechEndSec": 62.06,
+      "startFrame": 1808,
+      "endFrame": 1865,
+      "cacheKey": "a34798112d22aa0ab6cd8f83",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:37.366Z",
+      "rawSec": 2,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -63.9,
+          "floorMedianRmsDb": -85.2,
+          "onsetJumpDb": 59.3,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.19,
+          "floorPeakDb": -42.5,
+          "trimmed": true,
+          "reason": "đuôi 0.19 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -42.5 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -21.2,
+          "truePeakDb": -3.5
+        },
+        "gainDb": 0.8,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -2.7
+        }
+      },
+      "qc": {
+        "durationSec": 1.93,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -2.72,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -49.7,
+        "innerSilences": [],
+        "speechSec": 1.93,
+        "syllables": 9,
+        "syllablesPerSec": 4.66,
+        "flags": []
+      }
+    },
+    {
+      "id": "s09",
+      "scene": "S6",
+      "kind": "line",
+      "role": "sep",
+      "voiceId": "ref:f19ba79593237254d45e8b7bc91595b51af2ca685765eecce63ab53ad5e16230",
+      "text": "Tốt. Mình hiểu nhau thế là được.",
+      "file": "episodes/EP017/audio/lines/25_s09_sep.wav",
+      "startSec": 62.22,
+      "endSec": 63.91,
+      "speechStartSec": 62.28,
+      "speechEndSec": 63.79,
+      "startFrame": 1867,
+      "endFrame": 1917,
+      "cacheKey": "d4b47a80acc3349fa81418ec",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:38.723Z",
+      "rawSec": 1.76,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -72.2,
+          "floorMedianRmsDb": -84,
+          "onsetJumpDb": 69.6,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.19,
+          "floorPeakDb": -74.7,
+          "trimmed": true,
+          "reason": "đuôi 0.19 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -74.7 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19,
+          "truePeakDb": -3.5
+        },
+        "gainDb": -1.4,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -4.9
+        }
+      },
+      "qc": {
+        "durationSec": 1.69,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -4.92,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -81.5,
+        "innerSilences": [
+          {
+            "start": 0.211,
+            "end": 0.465,
+            "duration": 0.255
+          }
+        ],
+        "speechSec": 1.435,
+        "syllables": 7,
+        "syllablesPerSec": 4.88,
+        "flags": []
+      }
+    },
+    {
+      "id": "n05",
+      "scene": "S6",
+      "kind": "line",
+      "role": "narrator",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Đó là ngày làm việc ngắn nhất của phòng tôi.",
+      "file": "episodes/EP017/audio/lines/26_n05_narrator.wav",
+      "startSec": 63.95,
+      "endSec": 65.83,
+      "speechStartSec": 64.01,
+      "speechEndSec": 65.71,
+      "startFrame": 1919,
+      "endFrame": 1975,
+      "cacheKey": "b011987e12df6abf9001b957",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:39.946Z",
+      "rawSec": 2,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -65.7,
+          "floorMedianRmsDb": -94.1,
+          "onsetJumpDb": 76.4,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.24,
+          "floorPeakDb": -37.1,
+          "trimmed": true,
+          "reason": "đuôi 0.24 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -37.1 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -19.6,
+          "truePeakDb": -3.5
+        },
+        "gainDb": -0.8,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -4.3
+        }
+      },
+      "qc": {
+        "durationSec": 1.88,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -4.29,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -48,
+        "innerSilences": [],
+        "speechSec": 1.88,
+        "syllables": 10,
+        "syllablesPerSec": 5.32,
+        "flags": []
+      }
+    },
+    {
+      "id": "n06",
+      "scene": "S6",
+      "kind": "line",
+      "role": "narrator",
+      "voiceId": "ref:806c4f559c3a4cf0d30045b650044c008d565ae95ae7d8df94f27c5b953b5712",
+      "text": "Và cũng là ngày cả phòng tôi đoàn kết nhất.",
+      "file": "episodes/EP017/audio/lines/27_n06_narrator.wav",
+      "startSec": 65.87,
+      "endSec": 67.7,
+      "speechStartSec": 65.93,
+      "speechEndSec": 67.58,
+      "startFrame": 1976,
+      "endFrame": 2031,
+      "cacheKey": "b9c57a83b4c4fb4db08b1363",
+      "fromCache": false,
+      "createdAt": "2026-11-20T09:52:41.279Z",
+      "rawSec": 1.92,
+      "edges": {
+        "leading": {
+          "lengthSec": 0.06,
+          "floorPeakDb": -72.2,
+          "floorMedianRmsDb": -92.3,
+          "onsetJumpDb": 67.4,
+          "trimmed": false,
+          "reason": "ngắn (0.06 s), giữ nguyên"
+        },
+        "trailing": {
+          "lengthSec": 0.21,
+          "floorPeakDb": -35.7,
+          "trimmed": true,
+          "reason": "đuôi 0.21 s, sau 60 ms tắt dần chỉ còn nền (đỉnh ≤ -35.7 dBFS); giữ 120 ms"
+        }
+      },
+      "loudness": {
+        "before": {
+          "lufs": -20.1,
+          "truePeakDb": -1.4
+        },
+        "gainDb": -0.3,
+        "after": {
+          "lufs": -20.4,
+          "truePeakDb": -1.7
+        }
+      },
+      "qc": {
+        "durationSec": 1.83,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peakDb": -1.77,
+        "leadingSilenceSec": 0,
+        "trailingSilenceSec": 0,
+        "tailRmsDb": -46.2,
+        "innerSilences": [],
+        "speechSec": 1.83,
+        "syllables": 10,
+        "syllablesPerSec": 5.46,
+        "flags": []
+      }
+    },
+    {
+      "id": "a07",
+      "scene": "S6",
+      "kind": "action",
+      "startSec": 67.7,
+      "endSec": 68.9,
+      "durationSec": 1.2,
+      "startFrame": 2031,
+      "endFrame": 2067,
+      "desc": "Kiên tắt cuộc gọi, thở phào; Trinh giơ ngón cái; kết thúc."
+    }
+  ]
+}

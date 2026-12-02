@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-20T07:48:44.661Z",
+  "requestToken": "cc-ep013-cay-canh-cua-phong-20261120",
+  "ideaSource": "user",
+  "title": "Cây cảnh của phòng",
+  "idea": "Sếp giao Kiên chăm chậu cây \"theo anh từ ngày mở công ty\". Kiên chăm quá kỹ (tưới ngày ba lần, pha nước dinh dưỡng, mở nhạc) nên cây úng nước, vàng lá. Trinh phát hiện. Kiên lén mua chậu cây mới giống hệt, mang vào từ sảnh lúc bảy giờ sáng; Trinh bắt gặp và đòi trà sữa để giữ bí mật. Sếp dừng lại nhìn cây rất lâu.",
+  "punchlineDirection": "Sếp: \"Em là người thứ ba thay cây đấy. Người thứ hai là anh.\" Cây thật; ai được giao chăm cũng từng làm chết nó, kể cả Sếp.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn bản cây thật cho EP013 (không dùng cây giả để Kiên không bị ngốc), câu chốt \"người thứ ba thay cây\". Dùng lại bối cảnh có sẵn: văn phòng, pantry, sảnh tòa nhà, phòng họp.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

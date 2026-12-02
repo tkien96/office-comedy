@@ -199,6 +199,60 @@
       "candidatesNote": "Ứng viên preset bên dưới là lịch sử (người dùng chưa hài lòng); vai này đang thử giọng tham chiếu.",
       "region": "Bắc",
       "sampleTextNote": "Câu mẫu Sếp vẫn hợp quy tắc mới (Sếp xưng anh, gọi em)."
+    },
+    "hanh": {
+      "displayName": "Chị Hạnh",
+      "direction": "Khách hàng nữ khoảng 40 tuổi, miền Nam. Lịch sự, nói chậm, chắc giọng; góp ý liên tục và hay mâu thuẫn mà không gắt. Không the thé, không làm quá.",
+      "approved": {
+        "voiceId": "Thục Đoan",
+        "type": "preset",
+        "model": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+        "settings": {
+          "temperature": 0.8,
+          "top_k": 25,
+          "top_p": 0.95,
+          "repetition_penalty": 1.2,
+          "max_chars": 256,
+          "silence_p": 0.15,
+          "crossfade_p": 0,
+          "apply_watermark": false
+        },
+        "metadata": "female · region Nam · style doc_truyen (metadata chính thức của gói vieneu 3.8.4)",
+        "sample": "out\\tts-vieneu\\hanh-samples-01\\02_hanh__thuc-doan.wav",
+        "sampleCacheKey": "dcd7d162e9e4b7a287034409",
+        "approvedAt": "2026-11-20",
+        "approvedBy": "người dùng (nghe 4 mẫu, chọn Thục Đoan)"
+      },
+      "candidates": [
+        {
+          "voiceId": "Thùy Dung",
+          "status": "không chọn",
+          "metadata": "female · region Nam · style tin_tuc",
+          "sample": "out/tts-vieneu/hanh-samples-01/01_hanh__thuy-dung.wav"
+        },
+        {
+          "voiceId": "Thục Đoan",
+          "status": "đã duyệt",
+          "metadata": "female · region Nam · style doc_truyen",
+          "sample": "out/tts-vieneu/hanh-samples-01/02_hanh__thuc-doan.wav"
+        },
+        {
+          "voiceId": "Mỹ Duyên",
+          "status": "không chọn",
+          "metadata": "female · region Nam · style doc_truyen",
+          "sample": "out/tts-vieneu/hanh-samples-01/03_hanh__my-duyen.wav"
+        },
+        {
+          "voiceId": "Kim Thanh",
+          "status": "không chọn",
+          "metadata": "female · region Nam · style doc_truyen",
+          "sample": "out/tts-vieneu/hanh-samples-01/04_hanh__kim-thanh.wav"
+        }
+      ],
+      "sampleText": "Logo em làm to hơn chút, mà nhìn nhỏ lại giùm chị nha. Màu thì nổi hơn, nhưng nhẹ nhàng thôi em.",
+      "region": "Nam",
+      "addedAt": "2026-11-20",
+      "note": "Nhân vật khách (EP016). Giọng preset chính thức (không clone). Giữ cố định cho mọi cảnh, mọi tập."
     }
   },
   "addressing": {

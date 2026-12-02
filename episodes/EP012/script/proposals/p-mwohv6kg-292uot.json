@@ -1,0 +1,496 @@
+{
+  "id": "p-mwohv6kg-292uot",
+  "createdAt": "2026-11-20T04:44:01.408Z",
+  "hash": "6b7aec16c71ec4f9d1b824ee322a88a453ca3a92abb856d44f5ff47603866a7a",
+  "source": "claude-code",
+  "kind": "draft",
+  "instruction": "Kịch bản EP012 viết bằng Claude Code: kẹt thang máy với sếp; bối cảnh mới sảnh + thang máy.",
+  "scope": [],
+  "baseVersion": null,
+  "baseHash": null,
+  "status": "accepted",
+  "check": {
+    "errors": [],
+    "warnings": [
+      "n01: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Tám giờ năm mươi chín. Họp lúc chín giờ.\"",
+      "n03: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Năm giây im lặng. Dài như một cuộc họp quý.\"",
+      "n05: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Rồi chuyển sang chuyện nhà.\"",
+      "Số câu Kiên/Trinh có từ \"sếp\": 5"
+    ],
+    "lint": {
+      "problems": [],
+      "notes": [
+        "n01: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Tám giờ năm mươi chín. Họp lúc chín giờ.\"",
+        "n03: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Năm giây im lặng. Dài như một cuộc họp quý.\"",
+        "n05: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Rồi chuyển sang chuyện nhà.\"",
+        "Số câu Kiên/Trinh có từ \"sếp\": 5"
+      ],
+      "estimateSec": 74.1
+    },
+    "estimateSec": 74.1
+  },
+  "script": {
+    "$comment": "Dữ liệu kịch bản EP012 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian. Bối cảnh mới: sảnh tòa nhà (lobby) và trong thang máy (elevator). Thang chỉ dừng ở tầng 7 vì có người gọi rồi bỏ đi; đèn tối là chế độ tiết kiệm điện khi không ai bấm tầng. Sếp điềm tĩnh, thắng ở câu chốt.",
+    "id": "EP012",
+    "title": "Kẹt thang máy với sếp",
+    "logline": "Kiên đi muộn, chui vào thang máy cùng Sếp. Thang dừng, đèn chớp, Kiên tưởng bị kẹt nên báo cáo tất cả mọi thứ. Hóa ra chẳng ai bấm tầng.",
+    "creative": {
+      "premise": "Kiên tưởng bị kẹt thang máy với Sếp nên tranh thủ báo cáo mọi việc, kể cả chuyện nhà.",
+      "punchline": "Sếp bấm tầng 12, thang chạy bình thường: thang không kẹt, chỉ là chưa ai bấm tầng; Sếp đứng nghe vì báo cáo của Kiên hay hơn mọi cuộc họp."
+    },
+    "fps": 30,
+    "timing": {
+      "turnGapSec": 0.22,
+      "sameTurnGapSec": 0.2,
+      "leadInSec": 0.25
+    },
+    "scenes": [
+      {
+        "id": "S1",
+        "title": "Tám giờ năm mươi chín",
+        "location": "lobby",
+        "speakers": [
+          "narrator"
+        ],
+        "note": "Sảnh tòa nhà. Lời dẫn của Kiên."
+      },
+      {
+        "id": "S2",
+        "title": "Im lặng",
+        "location": "elevator",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Thang đi lên, số tầng tăng dần."
+      },
+      {
+        "id": "S3",
+        "title": "Kẹt rồi",
+        "location": "elevator",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Thang dừng ở tầng 7, đèn chớp rồi tối bớt."
+      },
+      {
+        "id": "S4",
+        "title": "Tin nhắn",
+        "location": "office",
+        "speakers": [
+          "trinh"
+        ],
+        "note": "Ghế Kiên trống."
+      },
+      {
+        "id": "S5",
+        "title": "Mười phút sau",
+        "location": "elevator",
+        "speakers": [
+          "kien",
+          "sep"
+        ]
+      },
+      {
+        "id": "S6",
+        "title": "Tầng 12",
+        "location": "elevator",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Lời dẫn chốt là của Kiên."
+      }
+    ],
+    "beats": [
+      {
+        "id": "n01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tám giờ năm mươi chín. Họp lúc chín giờ.",
+        "visual": "Sảnh tòa nhà. Kiên chạy vội về phía thang máy đang mở.",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "a01",
+        "scene": "S1",
+        "kind": "action",
+        "desc": "Kiên lao vào thang máy. Cửa sắp đóng thì Sếp bước vào, tay cầm tách trà.",
+        "sec": 1.5
+      },
+      {
+        "id": "n02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Người cuối cùng tôi muốn gặp lúc đang đi muộn.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s01",
+        "scene": "S2",
+        "kind": "line",
+        "role": "sep",
+        "text": "Chào em.",
+        "visual": "Trong thang máy. Số tầng bắt đầu tăng.",
+        "expression": {
+          "sep": "neutral",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k01",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ chào sếp! Hôm nay… trời đẹp quá ạ.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "s02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "sep",
+        "text": "Mưa từ sáng đấy.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "k02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… mưa cũng đẹp ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Năm giây im lặng. Dài như một cuộc họp quý.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Cà phê dưới sảnh lại tăng giá rồi ạ.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "s03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "sep",
+        "text": "Thế à.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "s03b",
+        "scene": "S2",
+        "kind": "line",
+        "role": "sep",
+        "text": "Hôm nay em đi muộn à?",
+        "expression": {
+          "sep": "suspicious"
+        }
+      },
+      {
+        "id": "k03b",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ không ạ. Em đi sớm, chỉ là đến muộn thôi ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a02",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Thang khựng lại ở tầng 7. Đèn chớp tắt mấy lần rồi tối bớt.",
+        "sec": 1.6
+      },
+      {
+        "id": "k04",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Kẹt rồi sếp ơi!",
+        "expression": {
+          "kien": "surprised",
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "s04",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "text": "Bình tĩnh nào.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "k05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ. Nhân tiện… em báo cáo nhanh luôn ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "sameTurn": true,
+        "text": "Báo cáo tháng em trễ hai ngày, em đang làm ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k07",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "sameTurn": true,
+        "text": "Còn dự án mới, em có một ý tưởng thế này ạ…",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "s05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "text": "Ừ. Em nói tiếp đi.",
+        "visual": "Sếp lấy sổ ra, bắt đầu ghi chép.",
+        "expression": {
+          "sep": "suspicious"
+        },
+        "pose": {
+          "sep": "phone"
+        }
+      },
+      {
+        "id": "a03",
+        "scene": "S4",
+        "kind": "action",
+        "desc": "Văn phòng. Ghế Kiên trống. Thẻ tin nhắn: \"Trinh: Anh đâu rồi? Họp 9 giờ đó.\" — \"Kiên: Anh kẹt thang máy với sếp (mặt hoảng)\".",
+        "sec": 1.8
+      },
+      {
+        "id": "t01",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Kẹt thang máy với sếp? Mười phút rồi đó.",
+        "expression": {
+          "trinh": "surprised"
+        },
+        "pose": {
+          "trinh": "phone"
+        }
+      },
+      {
+        "id": "t02",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "sameTurn": true,
+        "text": "Chắc anh ấy báo cáo xong cả năm luôn rồi.",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "n04",
+        "scene": "S5",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Mười phút sau, tôi đã báo cáo xong mọi việc.",
+        "visual": "Thang máy vẫn tối bớt. Sếp vẫn ghi chép.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "n05",
+        "scene": "S5",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Rồi chuyển sang chuyện nhà.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k08",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "text": "Con mèo nhà em cũng hay trễ giờ ăn sáng ạ.",
+        "expression": {
+          "kien": "happy",
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "k08b",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "sameTurn": true,
+        "text": "Mẹ em còn hỏi bao giờ em được tăng lương ạ.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "s06",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Ừ. Câu cuối anh ghi riêng.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "k09",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Sếp ơi, có nên bấm chuông cứu hộ không ạ?",
+        "expression": {
+          "kien": "embarrassed",
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "a04",
+        "scene": "S6",
+        "kind": "action",
+        "desc": "Sếp với tay bấm nút tầng 12. Nút sáng, đèn bật sáng, thang chạy lên êm ru.",
+        "sec": 1.6
+      },
+      {
+        "id": "s07",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "text": "Thang không kẹt. Chỉ là chưa ai bấm tầng.",
+        "expression": {
+          "sep": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "s08",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Đèn tối là chế độ tiết kiệm điện thôi.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "k10",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ?! Vậy sao sếp không bấm sớm ạ?",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "s09",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "text": "Vì báo cáo của em hay hơn mọi cuộc họp.",
+        "expression": {
+          "sep": "happy",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s10",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Từ mai, sáng nào em cũng đi thang máy với anh nhé.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "n06",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Từ hôm đó, tôi không bao giờ đi muộn nữa.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n07",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Vì tôi đi thang bộ, lên tầng mười hai.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a05",
+        "scene": "S6",
+        "kind": "action",
+        "desc": "Thang tới tầng 12. Sếp mỉm cười nhấp trà; Kiên thở dài; kết thúc.",
+        "sec": 1.2
+      }
+    ],
+    "duration": {
+      "minSec": 60,
+      "targetRangeSec": [
+        60,
+        90
+      ]
+    }
+  },
+  "statusNote": "Thành phiên bản 1"
+}

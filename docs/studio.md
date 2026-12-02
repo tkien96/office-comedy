@@ -18,19 +18,41 @@ Thay đổi ngày **2026-11-16** (theo quyết định của người dùng):
 - Chỉ nghe trên `127.0.0.1`, nên máy khác trong mạng LAN không vào được. Dừng bằng Ctrl+C trong cửa sổ đang chạy.
 - Cần **Node 22.18 trở lên** (khuyên dùng Node 24): máy chủ chạy thẳng file TypeScript bằng type stripping có sẵn của Node. `studio/start.mjs` kiểm phiên bản trước khi nạp file `.ts`.
 - Cần chạy `npm install` **một lần** trước đó. Launcher không tự cài dependency.
+- Tự khởi động khi mở phiên Claude Code trong dự án: hook SessionStart trong `.claude/settings.local.json` gọi `.claude/hooks/start-studio.ps1` (chỉ chạy khi cổng chưa có ai nghe; log `runtime/studio/autostart.log`).
+  - Hook build giao diện rồi chạy `node studio/supervise.mjs` ở nền, tách khỏi ứng dụng Claude. Supervisor tự khởi động lại Studio nếu nó dừng (nghỉ 3 s; tối đa 5 lần / 10 phút; không chạy thêm khi cổng đã có người nghe).
+  - **Không chạy Studio bằng trình duyệt preview của ứng dụng Claude**: server do preview chạy sẽ bị ứng dụng dừng khi đóng/dọn khung preview (nguyên nhân lỗi "Không kết nối được máy chủ Studio" ngày 2026-11-20). `.claude/launch.json` nay chỉ *gắn* preview vào Studio đang chạy (`url`, không có lệnh).
+  - Khởi động lại sau khi sửa mã máy chủ: dừng tiến trình `node studiosupervise.mjs` và `node … studio/start.mjs` (Task Manager), rồi chạy lại `.claude/hooks/start-studio.ps1` hoặc `npm run studio`.
+
+### HTTPS: https://office-comedy.ai (thêm 2026-11-20)
+
+Studio có thêm một địa chỉ HTTPS, cũng chỉ nghe `127.0.0.1`. Địa chỉ `http://127.0.0.1:5178` vẫn giữ nguyên (preview, hook).
+
+1. `npm run studio:cert` tạo chứng chỉ cục bộ bằng openssl của Git for Windows (không tải gì về), ghi vào `runtime/certs/` (không đưa vào Git):
+   - một CA dùng riêng, bị giới hạn bằng `nameConstraints` để chỉ ký được cho đúng `office-comedy.ai`;
+   - chứng chỉ máy chủ (EC P-256, SAN `office-comedy.ai`, hạn 825 ngày);
+   - **khoá riêng của CA bị xoá ngay sau khi ký**, nên dù CA được tin cậy cũng không ký thêm được chứng chỉ nào. Gia hạn: `npm run studio:cert -- --force` rồi tin cậy CA mới.
+2. Người dùng tự làm (đổi cài đặt Windows; lệnh in ra ở cuối bước 1):
+   - file hosts (PowerShell **Run as administrator**): `127.0.0.1 office-comedy.ai`;
+   - tin cậy CA cho tài khoản: `Import-Certificate … -CertStoreLocation Cert:CurrentUserRoot` (Windows hỏi xác nhận; so dấu vân tay in ra). Chrome và Edge dùng kho này; Firefox có kho riêng.
+3. Khởi động lại Studio. Có chứng chỉ thì máy chủ bật thêm HTTPS ở cổng 443 (`STUDIO_HTTPS_PORT` để đổi, ví dụ 8443). Cổng bận hoặc chứng chỉ lỗi thì chỉ ghi cảnh báo, HTTP vẫn chạy.
+
+- Đổi tên: `STUDIO_HTTPS_HOST` (đặt giống nhau khi tạo chứng chỉ và khi chạy).
+- `.ai` là tên miền thật: dòng trong file hosts làm máy này luôn trỏ `office-comedy.ai` về Studio, không ra trang ngoài.
+- Host/Origin hợp lệ thêm `office-comedy.ai` / `https://office-comedy.ai`; các lớp bảo vệ khác giữ nguyên.
+- Đã kiểm (2026-11-20): TLS 1.3, chuỗi chứng chỉ hợp lệ với CA, tên khác bị từ chối (ERR_TLS_CERT_ALTNAME_INVALID), Host lạ 403, Origin lạ 403. curl (Schannel) cần `--ssl-no-revoke` vì chứng chỉ cục bộ không có điểm thu hồi.
 
 ## Chức năng
 
 | Trang / tab | Làm gì |
 |---|---|
-| Danh sách tập | Tìm, lọc (đang làm / đủ mọi phần / lỗi dữ liệu), ảnh bìa, thời lượng, phần còn thiếu |
+| Danh sách tập | Ô **Đã đăng** trên mỗi card, lọc đã đăng / chưa đăng. Card dọc 9:16 với ảnh bìa; bấm ▶ để xem video ngay trên card (mỗi lúc một video). Tìm, lọc (đang làm / đủ mọi phần / lỗi dữ liệu), thời lượng, phần còn thiếu |
 | Tạo tập mới | Cấp mã tập + lưu yêu cầu (`script/request.json`); không gọi model |
-| Tổng quan | Thời lượng, phiên bản nội dung, các phần có/chưa có, file xuất còn khớp nguồn không |
+| Tổng quan | Ô **Đã đăng** ở đầu trang tập. Thời lượng, phiên bản nội dung, các phần có/chưa có, file xuất còn khớp nguồn không |
 | Kịch bản | Bản hiện hành + kiểm tra tự động, sửa tay, bản đề xuất (xem khác biệt, chấp nhận/bỏ), lịch sử và phục hồi phiên bản, câu yêu cầu để nhờ Claude Code |
 | Âm thanh và video | Phát âm thanh đã ghép và video cuối (tua được) |
 | Phụ đề | Bảng cue, bấm để tua video |
 | Hình ảnh | Thumbnail 9:16, ảnh nhá hàng 1:1 |
-| Nội dung social | Xem, sao chép bản dán, sửa từng bài (tiêu đề, mô tả, hashtag, khung bìa) |
+| Nội dung social | Nội dung dùng chung cho mọi nền tảng (hoặc riêng từng nền tảng), sao chép bản dán, sửa (tiêu đề, mô tả, hashtag, khung bìa) |
 | Bộ đăng thủ công | Tạo/cập nhật `delivery/`, kiểm còn khớp nguồn, tải ZIP |
 | Báo cáo | QC tập, kiểm tra phụ đề, kịch bản và social bản đọc |
 | Công việc nền | Lịch sử tạo bộ delivery (và bản ghi Claude API cũ, chỉ để xem) |
@@ -68,16 +90,28 @@ tools/episode/       nghiệp vụ dùng chung cho CLI và Studio
 |---|---|---|
 | Metadata, phiên bản, kết quả kiểm tra | `episodes/EPxxx/episode.json` | Đọc |
 | Kịch bản | `episodes/EPxxx/script/` | Đọc; đổi bản hiện hành chỉ qua `commitVersion` |
-| Nội dung social | `episodes/EPxxx/social/social.json` | Đọc; sửa từng bài qua `updateSocialPost`, rồi tạo lại `social.md` |
+| Nội dung social | `episodes/EPxxx/social/social.json` | Đọc; sửa nội dung chung qua `updateSharedPost`, từng bài qua `updateSocialPost`, chuyển sang dùng chung qua `shareFromPost`; rồi tạo lại `social.md` |
 | Bộ delivery | `episodes/EPxxx/delivery/` + `manifest.json` | Tạo lại bằng `episode:delivery`, chạy trong tiến trình con |
 | Công việc nền | `runtime/studio/tasks.json` | Chỉ là dữ liệu vận hành |
 
 ### Sửa social
 
-- Chỉ sửa được các trường đã có trong bài: `title`, `body`, `hashtags`, `coverTimestampMs`.
+- **Nội dung dùng chung** (thêm 2026-11-20): `social.json` có thể có `shared.video` / `shared.teaser` (`title?`, `body`, `hashtags`).
+  - Bài của nền tảng không ghi `title`/`body`/`hashtags` thì lấy từ `shared`; ghi thì dùng chữ riêng (ghi đè). Chỉ `youtube.video` có ô tiêu đề.
+  - `extraHashtags` của một bài được nối thêm vào hashtag chung (ví dụ `#Shorts` cho YouTube).
+  - Hàm `resolvePost` (`tools/episode/manifest.ts`) cho ra bài như khi đăng; kiểm tra social, `social.md`, bộ delivery và hash đều dùng bản này. File không có `shared` giữ nguyên kết quả cũ.
+  - Studio: "Dùng nội dung này cho mọi nền tảng" (`shareFromPost`) lấy chữ của một bài làm nội dung chung và bỏ chữ riêng ở các bài cùng loại (giữ ảnh, khung bìa, ghi chú; YouTube giữ `#Shorts`). "Sửa riêng cho nền tảng này" tạo chữ riêng; "Dùng nội dung chung" bỏ chữ riêng.
+  - Sau khi đổi nội dung nên tạo lại bộ đăng thủ công.
+- Chỉ sửa được `title`, `body`, `hashtags`, `coverTimestampMs` (tiêu đề chỉ ở bài có ô tiêu đề).
 - Máy chủ kiểm hợp lệ: độ dài theo nền tảng, dạng hashtag, Unicode NFC.
-- Chống ghi đè: gửi kèm hash bài đang xem. Bài đã bị đổi từ CLI hoặc tab khác thì trả 409.
+- Chống ghi đè: gửi kèm hash bài đang xem (bài đã ghép nội dung chung; nội dung chung có hash riêng). Bài đã bị đổi từ CLI hoặc tab khác thì trả 409.
 - Ghi nguyên tử dưới khoá `episodes/EPxxx/.lock`, CLI cũng dùng khoá này. Cảnh báo lộ câu chốt hoặc hứa ngày giờ được hiển thị.
+
+### Đánh dấu đã đăng (thêm 2026-11-20)
+
+- Người dùng tự tích sau khi đăng tay. Ghi `published: { at, by }` vào `episode.json` qua `setPublished` (khoá + ghi nguyên tử); bỏ tích thì xoá trường này.
+- Chỉ là ghi nhận của người dùng: không đăng, không kiểm tra trên mạng, không đổi hash nội dung hay phiên bản. Không phải bước duyệt.
+- CLI: `npm run episode:published -- EPxxx` (bỏ: `--off`); `episode:status` có dòng "Đã đăng".
 
 ### Bộ đăng thủ công (delivery)
 
@@ -89,7 +123,7 @@ tools/episode/       nghiệp vụ dùng chung cho CLI và Studio
 
 ## An toàn
 
-- Nghe `127.0.0.1`. Kiểm `Host` (chống DNS rebinding).
+- Nghe `127.0.0.1` (cả HTTP và HTTPS). Kiểm `Host` (chống DNS rebinding): chỉ `127.0.0.1:<cổng>`, `localhost:<cổng>` và tên HTTPS khi đã có chứng chỉ.
 - Request thay đổi dữ liệu phải có `Origin` của chính Studio, header `X-Studio: 1` và JSON (chống CSRF).
 - API nhận mã tập (phải là thư mục có thật) và tên cố định (loại media, báo cáo, bài social), không nhận đường dẫn hay lệnh.
 - File phục vụ phải nằm trong thư mục tập, hoặc trong `studio/dist` với giao diện. Đã kiểm sau khi giải symlink/junction.

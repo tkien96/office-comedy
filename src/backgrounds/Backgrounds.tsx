@@ -215,6 +215,322 @@ export const PantryBackground: React.FC<{ steam?: number }> = ({ steam = 0 }) =>
   </Frame>
 );
 
+/** Building lobby: reception desk, elevator bank with floor indicators, marble floor. */
+export const LobbyBackground: React.FC<{ floor?: number }> = ({ floor = 1 }) => (
+  <Frame>
+    <rect width={1080} height={1920} fill="#efe7da" />
+    {/* ceiling + downlights */}
+    <rect width={1080} height={140} fill="#faf7f2" />
+    {[150, 420, 690, 960].map((x) => (
+      <ellipse key={x} cx={x} cy={118} rx={70} ry={14} fill="#fef3c7" stroke="#d6cfc2" strokeWidth={3} />
+    ))}
+    {/* wall panels */}
+    {[0, 270, 540, 810].map((x) => (
+      <rect key={x} x={x + 8} y={160} width={254} height={1010} fill="#e7dccb" stroke="#d4c6b0" strokeWidth={4} />
+    ))}
+    {/* building sign */}
+    <g transform="translate(540,230)">
+      <rect x={-360} y={-52} width={720} height={104} rx={14} fill="#1f2937" {...O} />
+      <text x={0} y={16} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={44} fill="#fde68a" letterSpacing={2}>
+        TÒA NHÀ VĂN PHÒNG
+      </text>
+    </g>
+    {/* elevator bank: two doors with floor indicators */}
+    {[
+      { x: 150, open: false },
+      { x: 600, open: true },
+    ].map((d) => (
+      <g key={d.x} transform={`translate(${d.x},360)`}>
+        <rect x={-20} y={-20} width={370} height={820} rx={10} fill="#b8a98f" {...O} />
+        <rect x={0} y={60} width={330} height={740} fill={d.open ? "#475569" : "#cbd5e1"} {...O} strokeWidth={5} />
+        {d.open ? (
+          <>
+            <rect x={0} y={60} width={46} height={740} fill="#cbd5e1" {...O} strokeWidth={4} />
+            <rect x={284} y={60} width={46} height={740} fill="#cbd5e1" {...O} strokeWidth={4} />
+            <rect x={60} y={120} width={210} height={20} rx={6} fill="#94a3b8" />
+          </>
+        ) : (
+          <line x1={165} y1={60} x2={165} y2={800} stroke="#2b2118" strokeWidth={4} />
+        )}
+        <rect x={105} y={0} width={120} height={46} rx={8} fill="#0f172a" {...O} strokeWidth={3} />
+        <text x={165} y={35} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={32} fill="#f87171">
+          {d.open ? floor : 12}
+        </text>
+      </g>
+    ))}
+    {/* call buttons between the doors */}
+    <g transform="translate(518,760)">
+      <rect width={44} height={96} rx={10} fill="#e2e8f0" {...O} strokeWidth={3} />
+      <circle cx={22} cy={28} r={11} fill="#fde68a" stroke="#2b2118" strokeWidth={3} />
+      <circle cx={22} cy={68} r={11} fill="#f8fafc" stroke="#2b2118" strokeWidth={3} />
+    </g>
+    {/* marble floor */}
+    <rect y={1170} width={1080} height={750} fill="#d9d2c5" />
+    {Array.from({ length: 6 }, (_, r) =>
+      Array.from({ length: 5 }, (_, c) => (
+        <rect key={`m${r}-${c}`} x={c * 216 + (r % 2 ? 108 : 0) - 108} y={1170 + r * 125} width={216} height={125} fill={(r + c) % 2 ? "#e4ddd0" : "#d1c8b8"} stroke="#c9bfae" strokeWidth={2} />
+      )),
+    )}
+    <rect y={1170} width={1080} height={10} fill="#b8a98f" />
+    <Plant x={1010} y={1080} s={0.9} />
+    <Plant x={70} y={1080} s={0.8} />
+  </Frame>
+);
+
+/**
+ * Inside the elevator, looking at the back wall. `floor` is shown on the
+ * indicator, `dir` adds an arrow (moving), `dim` darkens the cabin (0–1, for a
+ * light flicker), `lit` lights that floor's button on the panel.
+ */
+export const ElevatorBackground: React.FC<{ floor?: number; dir?: "up" | "down" | null; dim?: number; lit?: number | null }> = ({ floor = 1, dir = null, dim = 0, lit = null }) => (
+  <Frame>
+    <rect width={1080} height={1920} fill="#cfd8e3" />
+    {/* ceiling light panel */}
+    <rect width={1080} height={150} fill="#e2e8f0" />
+    <rect x={180} y={40} width={720} height={70} rx={14} fill="#fefce8" stroke="#cbd5e1" strokeWidth={4} />
+    {/* side walls in perspective */}
+    <path d="M0,150 L120,210 L120,1130 L0,1220 Z" fill="#b6c2d1" {...O} strokeWidth={3} />
+    <path d="M1080,150 L960,210 L960,1130 L1080,1220 Z" fill="#b6c2d1" {...O} strokeWidth={3} />
+    {/* brushed steel back wall panels */}
+    <rect x={120} y={210} width={840} height={920} fill="#dbe3ec" {...O} strokeWidth={4} />
+    {[120, 400, 680].map((x) => (
+      <g key={x}>
+        <rect x={x + 10} y={222} width={260} height={896} fill="#e5ebf2" stroke="#c2ccd8" strokeWidth={3} />
+        {Array.from({ length: 6 }, (_, i) => (
+          <line key={i} x1={x + 30 + i * 40} y1={240} x2={x + 30 + i * 40} y2={1100} stroke="#d3dbe5" strokeWidth={2} />
+        ))}
+      </g>
+    ))}
+    {/* floor indicator */}
+    <g transform="translate(540,300)">
+      <rect x={-150} y={-62} width={300} height={124} rx={16} fill="#0f172a" {...O} strokeWidth={5} />
+      <text x={dir ? 30 : 0} y={30} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={84} fill="#f87171">
+        {floor}
+      </text>
+      {dir ? <path d={dir === "up" ? "M-90,22 L-60,-28 L-30,22 Z" : "M-90,-22 L-60,28 L-30,-22 Z"} fill="#f87171" /> : null}
+    </g>
+    {/* button panel (floors 1–12) above head height on the right */}
+    <g transform="translate(830,250)">
+      <rect width={110} height={300} rx={14} fill="#94a3b8" {...O} strokeWidth={4} />
+      {Array.from({ length: 12 }, (_, i) => {
+        const n = 12 - i;
+        const col = n % 2 === 1 ? 0 : 1;
+        const row = Math.floor((12 - n) / 2);
+        const on = lit === n;
+        return (
+          <g key={n} transform={`translate(${32 + col * 46},${36 + row * 44})`}>
+            <circle r={17} fill={on ? "#fde68a" : "#f1f5f9"} stroke="#2b2118" strokeWidth={3} />
+            <text y={7} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={18} fill="#1f2937">
+              {n}
+            </text>
+          </g>
+        );
+      })}
+    </g>
+    {/* handrail */}
+    <rect x={140} y={1010} width={800} height={18} rx={9} fill="#e2e8f0" {...O} strokeWidth={3} />
+    {[200, 880].map((x) => (
+      <rect key={x} x={x} y={1028} width={14} height={40} fill="#94a3b8" />
+    ))}
+    {/* floor */}
+    <path d="M0,1220 L120,1130 L960,1130 L1080,1220 L1080,1920 L0,1920 Z" fill="#475569" />
+    {Array.from({ length: 5 }, (_, i) => (
+      <line key={i} x1={0} y1={1300 + i * 120} x2={1080} y2={1300 + i * 120} stroke="#526175" strokeWidth={4} />
+    ))}
+    {dim > 0 ? <rect width={1080} height={1920} fill="#0b1220" opacity={Math.min(0.75, dim)} /> : null}
+  </Frame>
+);
+
+/**
+ * Café near the office (client meetings). Brick wall, street window, chalk menu,
+ * pendant lamps. Pair with a desk row (deskTop) for seated scenes: it reads as
+ * the café's long wooden table.
+ */
+export const CafeBackground: React.FC = () => (
+  <Frame>
+    <rect width={1080} height={1920} fill="#f3e3c8" />
+    {/* ceiling + pendant lamps */}
+    <rect width={1080} height={130} fill="#3f2a1d" />
+    {/* brick accent wall on the left */}
+    <rect x={0} y={130} width={420} height={1040} fill="#c2673f" />
+    {Array.from({ length: 26 }, (_, r) =>
+      Array.from({ length: 5 }, (_, c) => (
+        <rect key={`b${r}-${c}`} x={c * 92 + (r % 2 ? 46 : 0) - 46} y={136 + r * 40} width={86} height={34} rx={3} fill={(r + c) % 3 ? "#b85c36" : "#cc7148"} />
+      )),
+    )}
+    {/* chalk menu board */}
+    <g transform="translate(70,380)">
+      <rect width={290} height={380} rx={10} fill="#1f2a24" stroke="#8b5a2b" strokeWidth={12} />
+      <text x={145} y={70} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={48} fill="#fef3c7">MENU</text>
+      {["Cà phê sữa", "Bạc xỉu", "Trà đào", "Cacao đá"].map((t, i) => (
+        <text key={t} x={30} y={140 + i * 58} fontFamily={FONT_FAMILY} fontWeight={600} fontSize={30} fill="#e2e8f0">{t}</text>
+      ))}
+    </g>
+    {/* big street window on the right */}
+    <rect x={480} y={230} width={540} height={700} rx={8} fill="#bfe3f2" {...O} strokeWidth={8} />
+    <rect x={480} y={760} width={540} height={170} fill="#9ca3af" />
+    <rect x={480} y={740} width={540} height={20} fill="#6b7280" />
+    {[560, 760, 950].map((x) => (
+      <g key={x}>
+        <rect x={x - 8} y={600} width={16} height={150} fill="#7c4a26" />
+        <circle cx={x} cy={570} r={70} fill="#4ade80" stroke="#15803d" strokeWidth={4} />
+      </g>
+    ))}
+    <line x1={750} y1={230} x2={750} y2={930} stroke="#2b2118" strokeWidth={8} />
+    {/* window lettering */}
+    <text x={615} y={300} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={40} fill="#b45309">CÀ PHÊ</text>
+    {/* shelf with cups */}
+    <rect x={480} y={980} width={540} height={16} fill="#8b5a2b" {...O} strokeWidth={3} />
+    {[530, 610, 690, 830, 910, 990].map((x, i) => (
+      <rect key={x} x={x - 22} y={934} width={44} height={46} rx={6} fill={i % 2 ? "#fef3c7" : "#fdba74"} {...O} strokeWidth={3} />
+    ))}
+    {/* pendant lamps (in front of wall and window) */}
+    {[200, 540, 880].map((x) => (
+      <g key={x}>
+        <line x1={x} y1={130} x2={x} y2={250} stroke="#2b2118" strokeWidth={4} />
+        <path d={`M${x - 46},300 Q${x},228 ${x + 46},300 Z`} fill="#b45309" {...O} strokeWidth={3} />
+        <ellipse cx={x} cy={304} rx={20} ry={8} fill="#fde68a" />
+      </g>
+    ))}
+    {/* wood floor */}
+    <rect y={1170} width={1080} height={750} fill="#a87444" />
+    {Array.from({ length: 7 }, (_, i) => (
+      <line key={i} x1={0} y1={1240 + i * 100} x2={1080} y2={1240 + i * 100} stroke="#94633a" strokeWidth={5} />
+    ))}
+    <rect y={1170} width={1080} height={10} fill="#7c4a26" />
+    <Plant x={440} y={1080} s={0.8} />
+  </Frame>
+);
+
+/**
+ * Hotel room on a business trip: bed with headboard, bedside lamp, wall TV
+ * (`tv` 0–1 animates the screen colours for a film playing), city window.
+ */
+export const HotelBackground: React.FC<{ tv?: number }> = ({ tv = 0 }) => {
+  const hue = Math.round((tv * 360) % 360);
+  return (
+    <Frame>
+      <rect width={1080} height={1920} fill="#e9dfd1" />
+      {/* wallpaper stripes */}
+      {Array.from({ length: 14 }, (_, i) => (
+        <rect key={i} x={i * 80} y={0} width={40} height={1170} fill="#e2d6c5" />
+      ))}
+      <rect width={1080} height={110} fill="#d6c7b2" />
+      {/* night city window */}
+      <rect x={60} y={230} width={330} height={480} rx={8} fill="#1e293b" {...O} strokeWidth={8} />
+      {[
+        [90, 520, 70, 190],
+        [175, 460, 60, 250],
+        [250, 560, 110, 150],
+      ].map(([x, y, w, h]) => (
+        <g key={x}>
+          <rect x={x} y={y} width={w} height={h} fill="#334155" />
+          {Array.from({ length: 6 }, (_, k) => (
+            <rect key={k} x={x + 10 + (k % 2) * (w / 2 - 6)} y={y + 16 + Math.floor(k / 2) * 40} width={14} height={18} fill="#fde68a" />
+          ))}
+        </g>
+      ))}
+      <circle cx={330} cy={300} r={26} fill="#f8fafc" />
+      <line x1={225} y1={230} x2={225} y2={710} stroke="#2b2118" strokeWidth={6} />
+      {/* curtain */}
+      <path d="M30,210 L110,210 Q90,460 120,730 L30,730 Z" fill="#9f1239" {...O} strokeWidth={3} />
+      {/* wall TV playing a film */}
+      <g transform="translate(560,250)">
+        <rect width={440} height={260} rx={12} fill="#0f172a" {...O} strokeWidth={6} />
+        <rect x={18} y={18} width={404} height={224} rx={6} fill={`hsl(${hue},55%,45%)`} />
+        <circle cx={150} cy={130} r={46} fill={`hsl(${(hue + 120) % 360},70%,65%)`} />
+        <path d={`M240,210 L320,${110 + Math.round(tv * 40) % 40} L400,210 Z`} fill={`hsl(${(hue + 220) % 360},60%,35%)`} />
+        <rect x={190} y={260} width={60} height={30} fill="#334155" />
+      </g>
+      {/* headboard + bed */}
+      <rect x={420} y={640} width={640} height={300} rx={20} fill="#7c4a26" {...O} />
+      <rect x={440} y={660} width={600} height={260} rx={14} fill="#94633a" />
+      <rect x={400} y={900} width={680} height={180} rx={18} fill="#f8fafc" {...O} />
+      <rect x={400} y={960} width={680} height={120} rx={10} fill="#93c5fd" {...O} strokeWidth={3} />
+      <rect x={470} y={850} width={200} height={90} rx={30} fill="#ffffff" {...O} strokeWidth={3} />
+      <rect x={830} y={850} width={200} height={90} rx={30} fill="#ffffff" {...O} strokeWidth={3} />
+      {/* bedside table + lamp */}
+      <rect x={180} y={880} width={190} height={200} rx={8} fill="#8b5a2b" {...O} />
+      <rect x={250} y={800} width={14} height={80} fill="#475569" />
+      <path d="M200,800 L314,800 L290,730 L224,730 Z" fill="#fef3c7" {...O} strokeWidth={3} />
+      {/* carpet floor */}
+      <rect y={1170} width={1080} height={750} fill="#8f8577" />
+      <rect y={1080} width={1080} height={90} fill="#a49a8b" />
+      <rect y={1170} width={1080} height={8} fill="#6b6357" />
+    </Frame>
+  );
+};
+
+/**
+ * Emergency stairwell: concrete walls, zigzag flights with a handrail, a big
+ * floor number on the wall, a green exit sign and a fire extinguisher.
+ * `floor` is painted on the wall (counts down during an evacuation montage).
+ */
+export const StairwellBackground: React.FC<{ floor?: number }> = ({ floor = 12 }) => (
+  <Frame>
+    <rect width={1080} height={1920} fill="#d6d3cd" />
+    {/* concrete panel seams */}
+    {[0, 360, 720].map((x) => (
+      <line key={x} x1={x} y1={0} x2={x} y2={1170} stroke="#c4c0b8" strokeWidth={4} />
+    ))}
+    {[300, 640, 980].map((y) => (
+      <line key={y} x1={0} y1={y} x2={1080} y2={y} stroke="#c4c0b8" strokeWidth={4} />
+    ))}
+    {/* ceiling light */}
+    <rect x={420} y={40} width={240} height={36} rx={8} fill="#fefce8" stroke="#a8a29e" strokeWidth={4} />
+    {/* exit sign */}
+    <g transform="translate(70,150)">
+      <rect width={300} height={96} rx={10} fill="#15803d" {...O} strokeWidth={4} />
+      <text x={150} y={42} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={30} fill="#f0fdf4">LỐI THOÁT</text>
+      <text x={150} y={80} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={30} fill="#f0fdf4">HIỂM ➜</text>
+    </g>
+    {/* painted floor number */}
+    <text x={860} y={330} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={190} fill="#facc15" stroke="#2b2118" strokeWidth={6}>
+      {floor}
+    </text>
+    <text x={860} y={390} textAnchor="middle" fontFamily={FONT_FAMILY} fontWeight={800} fontSize={44} fill="#57534e">TẦNG</text>
+    {/* upper flight going up to the right (background) */}
+    <path d="M420,700 L1080,420 L1080,470 L420,750 Z" fill="#a8a29e" {...O} strokeWidth={3} />
+    {Array.from({ length: 9 }, (_, i) => (
+      <line key={i} x1={420 + i * 73} y1={700 - i * 31} x2={420 + i * 73} y2={750 - i * 31} stroke="#78716c" strokeWidth={3} />
+    ))}
+    <path d="M420,600 L1080,320" stroke="#f59e0b" strokeWidth={14} strokeLinecap="round" />
+    {[500, 700, 900].map((x) => (
+      <line key={x} x1={x} y1={600 - (x - 420) * 0.424} x2={x} y2={700 - (x - 420) * 0.424} stroke="#78716c" strokeWidth={6} />
+    ))}
+    {/* fire extinguisher */}
+    <g transform="translate(150,760)">
+      <rect x={0} y={20} width={70} height={170} rx={30} fill="#dc2626" {...O} />
+      <rect x={20} y={0} width={30} height={30} fill="#1f2937" />
+      <path d="M50,10 Q100,10 96,70" stroke="#1f2937" strokeWidth={8} fill="none" />
+      <rect x={12} y={80} width={46} height={40} rx={6} fill="#fef2f2" />
+    </g>
+    {/* landing floor */}
+    <rect y={1170} width={1080} height={750} fill="#a8a29e" />
+    <rect y={1170} width={1080} height={14} fill="#facc15" />
+    {Array.from({ length: 12 }, (_, i) => (
+      <rect key={i} x={i * 100} y={1170} width={50} height={14} fill="#1f2937" />
+    ))}
+    {/* lower flight going down to the left (foreground edge) */}
+    <path d="M0,1300 L300,1170 L300,1184 L0,1340 Z" fill="#78716c" />
+  </Frame>
+);
+
+/** A potted plant held in both arms, in rig units (400x800 box), drawn over the torso. */
+export const HeldPlant: React.FC<{ skin: string }> = ({ skin }) => (
+  <svg viewBox="0 0 400 800" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", overflow: "visible" }}>
+    <g transform="translate(200,520)">
+      <path d="M0,0 C-60,-40 -70,-120 -30,-170 C-20,-110 -10,-60 0,0 Z" fill="#16a34a" {...O} strokeWidth={3} />
+      <path d="M0,0 C50,-50 80,-130 40,-190 C20,-120 10,-70 0,0 Z" fill="#22c55e" {...O} strokeWidth={3} />
+      <path d="M0,0 C-10,-60 0,-150 10,-210 C20,-140 16,-60 0,0 Z" fill="#15803d" {...O} strokeWidth={3} />
+      <path d="M-62,0 L62,0 L48,104 L-48,104 Z" fill="#c2410c" {...O} />
+      {/* hands around the pot */}
+      <circle cx={-62} cy={52} r={16} fill={skin} stroke="#2b2118" strokeWidth={3} />
+      <circle cx={62} cy={52} r={16} fill={skin} stroke="#2b2118" strokeWidth={3} />
+    </g>
+  </svg>
+);
+
 // ---------------------------------------------------------------------------
 // Foreground pieces (drawn in front of characters).
 

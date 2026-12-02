@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-12-01T10:16:59.171Z",
+  "requestToken": "cc-ep024-mat-wifi-20261201",
+  "ideaSource": "user",
+  "title": "Mất wifi",
+  "idea": "Wifi cả tòa nhà sập. Kiên phát wifi từ điện thoại, tên mạng hiện ra: Kiên đẹp trai 5G. Đồng nghiệp xin mật khẩu, Kiên chỉ chịu viết ra giấy vì mật khẩu đặt từ ba năm trước lúc đang rất bực. Sếp sắp họp trực tuyến với khách thì mất mạng, bắt Kiên đọc to mật khẩu.",
+  "punchlineDirection": "Mật khẩu là \"mai em nghỉ việc\" (viết liền, không dấu), đặt từ ba năm trước; Kiên vẫn còn ở đây. Sếp: ba năm rồi mà mai vẫn chưa tới nhỉ; anh cũng có một mật khẩu như thế, mười năm rồi. Lời dẫn: ở công ty này ai cũng có một ngày mai chưa tới.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 1 (lần đề xuất EP024) nhưng muốn mật khẩu khác \"xin về sớm\" vì quá bình thường. Dùng lại bối cảnh có sẵn: văn phòng, pantry, phòng họp. Tên mạng và mật khẩu thể hiện bằng thẻ chữ.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

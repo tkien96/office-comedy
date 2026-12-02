@@ -1,0 +1,56 @@
+{
+  "id": "EP023",
+  "title": "Cây bút biến mất",
+  "contentVersion": 1,
+  "contentHash": "a597bf44966fb131d32f683814a675f69064773ab0dd40b9e0d214cb98b21825",
+  "createdAt": "2026-12-01T10:00:40.545Z",
+  "duration": {
+    "contentEndSec": 69.84,
+    "videoSec": 69.867,
+    "durationInFrames": 2096,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP023",
+    "episodeJson": "episodes/EP023/episode.json",
+    "episodeLock": "episodes/EP023/.lock",
+    "scriptDir": "episodes/EP023/script",
+    "script": "episodes/EP023/script/script.json",
+    "scriptMd": "episodes/EP023/script/script.md",
+    "timeline": "episodes/EP023/script/timeline.json",
+    "audioDir": "episodes/EP023/audio",
+    "preview": "episodes/EP023/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP023/audio/lines",
+    "assetsDir": "episodes/EP023/assets",
+    "exportsDir": "episodes/EP023/exports",
+    "video": "episodes/EP023/exports/EP023.mp4",
+    "captions": "episodes/EP023/exports/EP023.srt",
+    "thumbnailsDir": "episodes/EP023/thumbnails",
+    "thumbnail9x16": "episodes/EP023/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP023/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP023/social",
+    "social": "episodes/EP023/social/social.json",
+    "reportsDir": "episodes/EP023/reports",
+    "qaReport": "episodes/EP023/reports/qa-report.md",
+    "captionsQc": "episodes/EP023/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP023/delivery",
+    "publicAudio": "public/audio/episodes/EP023/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "193b670b35f31f0ab3cd2f45ed51d2c24f3ea0ed47d31fdca3294c4ccec91d86",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep023-staging.ts",
+    "stagingHash": "b34c0f0965f53601a0dfe4985157d71d5fa2cef97e914ec1db3c0a78d0192230",
+    "thumbnailDesignHash": "eee5516d493b4596137c3a9dce9dd2b173bbc8e7ce5497af227467a30f2dadaa"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-12-01",
+      "tool": "npm run episode:verify -- EP023",
+      "result": "10/10 đạt",
+      "videoSha256": "2e2c8b8670db06adb0281326f3ec1b632be46a75d2b39794ed532f59723c5029"
+    }
+  }
+}

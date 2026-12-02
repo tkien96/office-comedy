@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-19T08:05:42.646Z",
+  "hash": "5e216f70269677ab79924e0403647ed91e96578891252d90b78b0afe02d6b236",
+  "source": "claude-code",
+  "note": "Bản nháp đầu viết bằng Claude Code",
+  "baseVersion": null,
+  "proposalId": "p-mwn97ght-b0e6do",
+  "script": {
+    "$comment": "Dữ liệu kịch bản EP006 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian.",
+    "id": "EP006",
+    "title": "Ngày Kiên nói không",
+    "logline": "Đọc xong sách \"Học cách từ chối\", Kiên quyết tâm hôm nay nói \"không\" với mọi đề nghị. Kiên làm được, làm rất tốt, cho tới khi Sếp đưa ra một đề nghị Kiên không nên từ chối.",
+    "creative": {
+      "premise": "Kiên cả nể quyết tâm học cách nói \"không\".",
+      "punchline": "Sếp hỏi Kiên có muốn nghỉ phép thứ Sáu không; Kiên buột miệng \"Dạ không!\" theo quán tính, và Trinh giành ngay suất nghỉ."
+    },
+    "fps": 30,
+    "timing": {
+      "turnGapSec": 0.22,
+      "sameTurnGapSec": 0.2,
+      "leadInSec": 0.25
+    },
+    "scenes": [
+      {
+        "id": "S1",
+        "title": "Quyết tâm",
+        "location": "office",
+        "speakers": [
+          "narrator"
+        ],
+        "note": "Câu móc trong 3 giây đầu."
+      },
+      {
+        "id": "S2",
+        "title": "Lời từ chối đầu tiên",
+        "location": "office",
+        "speakers": [
+          "trinh",
+          "kien"
+        ]
+      },
+      {
+        "id": "S3",
+        "title": "Pantry",
+        "location": "pantry",
+        "speakers": [
+          "trinh",
+          "kien"
+        ],
+        "note": "Kiên bắt đầu nói \"không\" theo quán tính."
+      },
+      {
+        "id": "S4",
+        "title": "Đề nghị của Sếp",
+        "location": "office",
+        "speakers": [
+          "sep",
+          "kien"
+        ],
+        "note": "Trinh ngồi bàn bên, nghe hết, không nói."
+      },
+      {
+        "id": "S5",
+        "title": "Suất nghỉ",
+        "location": "office",
+        "speakers": [
+          "sep",
+          "trinh"
+        ],
+        "note": "Kiên có mặt nhưng không nói."
+      },
+      {
+        "id": "S6",
+        "title": "Bài học",
+        "location": "office",
+        "speakers": [
+          "trinh",
+          "kien"
+        ],
+        "note": "Trinh nhờ trực thay; Kiên lần này nói \"có\". Lời dẫn chốt là của Kiên."
+      }
+    ],
+    "beats": [
+      {
+        "id": "n01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Hôm qua, tôi đọc xong cuốn \"Học cách từ chối\".",
+        "visual": "Kiên đặt cuốn sách lên bàn, vuốt bìa đầy trân trọng.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "n02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Hôm nay, tôi sẽ nói không với mọi thứ.",
+        "expression": {
+          "kien": "suspicious"
+        }
+      },
+      {
+        "id": "a01",
+        "scene": "S1",
+        "kind": "action",
+        "desc": "Kiên hít một hơi thật sâu, ưỡn ngực, gật đầu với chính mình.",
+        "sec": 1.1
+      },
+      {
+        "id": "t01",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh ơi, chiều đi trà sữa không? Em đặt luôn nha.",
+        "expression": {
+          "trinh": "happy",
+          "kien": "neutral"
+        },
+        "pose": {
+          "trinh": "phone"
+        }
+      },
+      {
+        "id": "k01",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Không.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "a02",
+        "scene": "S2",
+        "kind": "action",
+        "desc": "Trinh khựng lại, điện thoại vẫn giơ lưng chừng.",
+        "sec": 0.9
+      },
+      {
+        "id": "t02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Ủa? Trà sữa mà anh?",
+        "expression": {
+          "trinh": "surprised"
+        }
+      },
+      {
+        "id": "k02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Không là không.",
+        "expression": {
+          "kien": "suspicious"
+        }
+      },
+      {
+        "id": "n03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Lần đầu tiên trong đời, tôi từ chối trà sữa.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "t03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Vậy anh sửa giùm em cái máy in nha. Nó kẹt giấy.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "k03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Không. Em gọi bên kỹ thuật đi.",
+        "visual": "Kiên không thèm ngẩng lên khỏi laptop.",
+        "expression": {
+          "kien": "neutral",
+          "trinh": "surprised"
+        }
+      },
+      {
+        "id": "t04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Trời, hôm nay anh lạ ghê.",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "t04b",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Vậy chiều anh cho em đi nhờ xe về nha?",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "k03b",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Không. Nhà em ngược đường.",
+        "expression": {
+          "kien": "neutral",
+          "trinh": "surprised"
+        }
+      },
+      {
+        "id": "k04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Anh đang phát triển bản thân.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "n04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Cảm giác này… thật tuyệt.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "a03",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Pantry. Kiên rót cà phê. Trinh đi vào, tay cầm hộp bánh, mắt nheo lại thử thách.",
+        "sec": 1.2
+      },
+      {
+        "id": "t05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh cho em mượn cái sạc điện thoại nha?",
+        "expression": {
+          "trinh": "suspicious",
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "k05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Không.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "t06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh có muốn ăn bánh em làm không?",
+        "visual": "Trinh mở hộp bánh ngay trước mặt Kiên.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "k06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Không!",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "t07",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Bông lan trứng muối đó.",
+        "expression": {
+          "trinh": "happy",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a04",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Kiên nhìn hộp bánh, nuốt nước bọt, mặt đau khổ.",
+        "sec": 1.2
+      },
+      {
+        "id": "k07",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "…Không.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tới trưa, chữ \"không\" tự bật ra trước khi tôi kịp nghĩ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a05",
+        "scene": "S4",
+        "kind": "action",
+        "desc": "Văn phòng. Sếp đi tới bàn Kiên, tay cầm tờ giấy. Trinh ở bàn bên dỏng tai nghe.",
+        "sec": 1.2
+      },
+      {
+        "id": "s01",
+        "scene": "S4",
+        "kind": "line",
+        "role": "sep",
+        "text": "Kiên này. Quý này em làm việc tốt lắm.",
+        "expression": {
+          "sep": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "s01b",
+        "scene": "S4",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Anh xem số liệu rồi, em tăng ca nhiều quá.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "k08b",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ, dạo này việc hơi nhiều ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s02",
+        "scene": "S4",
+        "kind": "line",
+        "role": "sep",
+        "text": "Thứ Sáu này em có muốn nghỉ phép một hôm không?",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "k09",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ không!",
+        "visual": "Kiên đáp ngay, dõng dạc, ưỡn ngực đầy tự hào.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "a06",
+        "scene": "S4",
+        "kind": "action",
+        "desc": "Một giây im lặng. Nụ cười của Kiên tắt dần. Kiên tái mặt.",
+        "sec": 1.3
+      },
+      {
+        "id": "s03",
+        "scene": "S4",
+        "kind": "line",
+        "role": "sep",
+        "text": "Thế à? Anh thích tinh thần đấy.",
+        "expression": {
+          "sep": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k10",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ khoan, ý em là…",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s04",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Trinh này. Thế còn em?",
+        "visual": "Sếp quay sang bàn Trinh.",
+        "expression": {
+          "sep": "neutral",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "t08",
+        "scene": "S5",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Dạ có! Em có muốn ạ!",
+        "visual": "Trinh giơ tay nhanh như chớp.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "s05",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Được. Thứ Sáu em nghỉ nhé.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "a07",
+        "scene": "S5",
+        "kind": "action",
+        "desc": "Sếp đi khỏi. Trinh quay sang Kiên, nháy mắt, làm động tác cảm ơn.",
+        "sec": 1.3
+      },
+      {
+        "id": "t09",
+        "scene": "S6",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh ơi, thứ Sáu anh trực giùm em nha?",
+        "expression": {
+          "trinh": "happy",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k11",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Ừ… được.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n06",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Hôm đó, tôi đã học được cách nói không.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n07",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Nhưng tôi chưa học được lúc nào nên nói có.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a08",
+        "scene": "S6",
+        "kind": "action",
+        "desc": "Kiên lặng lẽ cất cuốn sách vào ngăn kéo. Giữ khung hình; kết thúc.",
+        "sec": 1.2
+      }
+    ],
+    "duration": {
+      "minSec": 60,
+      "targetRangeSec": [
+        60,
+        90
+      ]
+    }
+  }
+}

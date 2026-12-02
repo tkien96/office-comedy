@@ -1,0 +1,23 @@
+{
+  "createdAt": "2026-11-20T09:23:37.858Z",
+  "requestToken": "cc-ep016-khach-hang-kho-tinh-20261120",
+  "ideaSource": "user",
+  "title": "Khách hàng khó tính",
+  "idea": "Sếp giao Kiên và Trinh làm mẫu quảng cáo cho chị Hạnh, khách hàng khó tính. Ở quán cà phê, chị Hạnh góp ý mâu thuẫn: logo to hơn mà nhìn nhỏ lại, màu nổi hơn mà nhẹ nhàng. Kiên sửa tới bản bảy, tới 11 giờ đêm. Trinh nhận gửi bản tiếp theo; chị Hạnh khen đúng cái chị cần từ đầu.",
+  "punchlineDirection": "Trinh chỉ gửi lại bản một, đổi tên thành ban-cuoi-that-su-final-2.pdf. Sếp: tuần sau em dạy cả phòng cách đặt tên file nhé.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep",
+    "hanh"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 2 cho EP016. Nhân vật mới chị Hạnh (khách hàng, ~40, miền Nam) và bối cảnh mới quán cà phê. Giọng chị Hạnh chưa duyệt.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

@@ -67,6 +67,7 @@ pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 8px; ov
 .badge-warn { background: var(--warn-bg); color: var(--warn); }
 .badge-bad { background: var(--bad-bg); color: var(--bad); }
 .badge-none { background: var(--none-bg); color: var(--none); }
+.badge-info { background: var(--info-bg); color: var(--info); }
 
 .state { padding: 10px 14px; border-radius: 8px; margin: 8px 0; }
 .state-loading { color: var(--muted); }
@@ -79,17 +80,37 @@ pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 8px; ov
 .f-warn { color: var(--warn); }
 .f-info { color: var(--muted); }
 
-.ep-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 14px; }
-.ep-card { display: flex; gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px; text-decoration: none; color: inherit; }
+/* Episode list: 9:16 cards, video plays in place. */
+.ep-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; align-items: start; }
+.ep-card { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; color: inherit; }
 .ep-card:hover { border-color: #93c5fd; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06); }
 .ep-card-error { border-color: #fca5a5; }
-.ep-thumb { flex: 0 0 96px; height: 170px; background: var(--none-bg); border-radius: 8px; display: flex; align-items: center; justify-content: center; overflow: hidden; text-align: center; font-size: 0.75rem; }
-.ep-thumb img { width: 100%; height: 100%; object-fit: cover; }
-.ep-body { min-width: 0; flex: 1; }
-.ep-body h2 { margin: 0 0 4px; font-size: 1.05rem; }
-.ep-id { font-weight: 700; color: var(--brand); font-size: 0.85rem; }
-.ep-meta { font-size: 0.85rem; margin-bottom: 6px; }
-.ep-line { margin: 4px 0; font-size: 0.85rem; }
+.ep-media { position: relative; aspect-ratio: 9 / 16; background: #0f172a; }
+.ep-media video, .ep-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.ep-media video { object-fit: contain; background: #000; }
+.ep-play, .ep-noplay { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: var(--none-bg); cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--muted); text-decoration: none; }
+.ep-play:focus-visible, .ep-noplay:focus-visible { outline: 3px solid var(--brand); outline-offset: -3px; }
+.ep-play-icon { position: relative; width: 64px; height: 64px; border-radius: 50%; background: rgba(15, 23, 42, 0.72); color: #fff; font-size: 26px; line-height: 64px; text-align: center; padding-left: 5px; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35); }
+.ep-play:hover .ep-play-icon { background: var(--brand); }
+.ep-dur { position: absolute; right: 8px; bottom: 8px; background: rgba(15, 23, 42, 0.8); color: #fff; font-size: 0.78rem; font-weight: 600; padding: 1px 7px; border-radius: 6px; }
+.ep-novideo { position: relative; background: rgba(255, 255, 255, 0.9); color: var(--none); font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
+.ep-body { min-width: 0; padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; }
+.ep-body h2 { margin: 0; font-size: 1rem; line-height: 1.3; }
+.ep-body h2 a { color: inherit; text-decoration: none; }
+.ep-body h2 a:hover { color: var(--brand); text-decoration: underline; }
+.ep-id { font-weight: 700; color: var(--brand); font-size: 0.8rem; }
+.ep-line { font-size: 0.85rem; }
+.ep-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 4px; }
+.ep-foot .btn { white-space: nowrap; flex: none; }
+.ep-pub-pill { position: absolute; z-index: 1; right: 8px; top: 8px; background: var(--ok); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); pointer-events: none; }
+.ep-card.is-published { border-color: #86efac; }
+
+/* "Đã đăng" checkbox (user's own record; posting is manual). */
+.pub-toggle { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); font-size: 0.85rem; cursor: pointer; user-select: none; white-space: nowrap; }
+.pub-toggle input { width: 16px; height: 16px; margin: 0; accent-color: var(--ok); cursor: pointer; }
+.pub-toggle.is-on { background: var(--ok-bg); border-color: #86efac; color: var(--ok); font-weight: 600; }
+.pub-toggle.compact { padding: 3px 8px; font-size: 0.8rem; }
+.pub-toggle:focus-within { outline: 2px solid var(--brand); outline-offset: 1px; }
 .badges, .platforms { display: flex; gap: 6px; flex-wrap: wrap; }
 .problems { color: var(--bad); font-size: 0.85rem; margin: 6px 0 0; padding-left: 18px; }
 
@@ -121,6 +142,8 @@ audio { width: 100%; max-width: 420px; }
 
 .post-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 12px; }
 .post-card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.post-card-shared { border-color: #7dd3fc; box-shadow: inset 4px 0 0 #38bdf8; }
+.post-card-empty { background: #f8fafc; border-style: dashed; }
 .post-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
 .field-view { margin: 8px 0; }
 .field-label { font-size: 0.8rem; color: var(--muted); display: flex; gap: 8px; align-items: center; }
@@ -164,8 +187,8 @@ audio { width: 100%; max-width: 420px; }
   .brand { padding: 4px 10px; }
   .sidebar-note { display: none; }
   .content { padding: 16px; }
-  .ep-grid, .post-grid { grid-template-columns: 1fr; }
-  .ep-thumb { flex-basis: 72px; height: 128px; }
+  .post-grid { grid-template-columns: 1fr; }
+  .ep-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
   .reports { grid-template-columns: 1fr; }
 }
 

@@ -2,6 +2,12 @@ import React from "react";
 import { AbsoluteFill, Html5Audio, Sequence, staticFile, useCurrentFrame } from "remotion";
 import {
   DeskMug,
+  ElevatorBackground,
+  LobbyBackground,
+  CafeBackground,
+  HotelBackground,
+  StairwellBackground,
+  HeldPlant,
   MeetingRoomBackground,
   OfficeBackground,
   OfficeDeskRow,
@@ -49,7 +55,7 @@ export type EpisodeVideoProps = {
   audioSrc: string;
 };
 
-const SPEAKER_COLORS: Record<string, string> = { kien: "#93c5fd", trinh: "#fdba74", sep: "#e2e8f0" };
+const SPEAKER_COLORS: Record<string, string> = { kien: "#93c5fd", trinh: "#fdba74", sep: "#e2e8f0", hanh: "#f9a8d4" };
 
 type Times = { start: number; end: number; speechStart: number; speechEnd: number };
 
@@ -140,9 +146,47 @@ const castKeys = (sc: SceneStaging, from: number, script: EpScript, times: Map<s
   return out;
 };
 
-const Background: React.FC<{ sc: SceneStaging; progress: number }> = ({ sc, progress }) => {
+/** Elevator state at a frame: indicator floor, direction, cabin dimming, lit button. */
+const elevatorAt = (sc: SceneStaging, frame: number, times: Map<string, Times>) => {
+  const e = sc.elevator;
+  if (!e) return { floor: 1, dir: null as "up" | "down" | null, dim: 0, lit: null as number | null };
+  let floor = e.startFloor;
+  let dir: "up" | "down" | null = null;
+  let lastMoveStart = -1;
+  for (const m of e.moves ?? []) {
+    const at = times.get(m.atBeat)!.start;
+    if (frame < at) break;
+    lastMoveStart = at;
+    const t = Math.min(1, (frame - at) / Math.max(1, m.frames));
+    const from = floor;
+    floor = Math.round(lerp(from, m.toFloor, t));
+    dir = t < 1 && m.toFloor !== from ? (m.toFloor > from ? "up" : "down") : null;
+  }
+  let dim = 0;
+  if (e.flicker) {
+    const at = times.get(e.flicker.atBeat)!.start;
+    if (frame >= at && at > lastMoveStart) {
+      const k = frame - at;
+      // Deterministic flicker: on/off pattern of uneven lengths, then a steady emergency dim.
+      dim = k < e.flicker.frames ? ([0.7, 0.7, 0.1, 0.65, 0.65, 0.65, 0.05, 0.6][k % 8] ?? 0) : (e.flicker.afterDim ?? 0.2);
+    }
+  }
+  let lit: number | null = null;
+  for (const l of e.lit ?? []) if (frame >= times.get(l.atBeat)!.start) lit = l.floor;
+  return { floor, dir, dim, lit };
+};
+
+const Background: React.FC<{ sc: SceneStaging; progress: number; elevator: ReturnType<typeof elevatorAt> }> = ({ sc, progress, elevator }) => {
   if (sc.location === "meeting") return <MeetingRoomBackground />;
   if (sc.location === "pantry") return <PantryBackground steam={1} />;
+  if (sc.location === "lobby") return <LobbyBackground />;
+  if (sc.location === "cafe") return <CafeBackground />;
+  if (sc.location === "hotel") return <HotelBackground tv={progress * 6} />;
+  if (sc.location === "stairwell") {
+    const f = sc.stairs ? Math.round(lerp(sc.stairs.fromFloor, sc.stairs.toFloor, Math.min(1, progress))) : 12;
+    return <StairwellBackground floor={f} />;
+  }
+  if (sc.location === "elevator") return <ElevatorBackground floor={elevator.floor} dir={elevator.dir} lit={elevator.lit} />;
   if (sc.clock) {
     const h = lerp(sc.clock.fromHour, sc.clock.toHour, progress);
     return <OfficeBackground clockHour={Math.floor(h) % 12} clockMinute={(h % 1) * 60} />;
@@ -175,11 +219,12 @@ const SceneView: React.FC<{
   }
   const world = `translate(${fx}px, ${fy}px) scale(${zoom}) translate(${-fx}px, ${-fy}px)`;
 
+  const elevator = elevatorAt(sc, frame, times);
   const visibleMugs = sc.mugs ? Math.min(sc.mugs.xs.length, Math.floor(progress * (sc.mugs.xs.length + 1))) : 0;
 
   return (
     <AbsoluteFill style={{ transform: world, transformOrigin: "0 0" }}>
-      <Background sc={sc} progress={progress} />
+      <Background sc={sc} progress={progress} elevator={elevator} />
       {sc.cast.map((c) => {
         const k = keys.get(c.character)!;
         const tr = resolveTrack(k.base, k.keys, frame);
@@ -188,9 +233,14 @@ const SceneView: React.FC<{
           const at = times.get(c.exit.atBeat)!.start;
           x = lerp(c.x, c.exit.toX, smooth((frame - at) / c.exit.frames));
         }
+        const carrying =
+          c.carry !== undefined &&
+          (c.carry.fromBeat === undefined || frame >= times.get(c.carry.fromBeat)!.start) &&
+          (c.carry.toBeat === undefined || frame < times.get(c.carry.toBeat)!.end);
         return (
           <div key={c.character} style={{ position: "absolute", left: x, top: c.y, width: 400 * c.scale, height: 800 * c.scale }}>
             <Character design={CHARACTERS[c.character]} state={tr.current} previous={tr.previous} changedAt={tr.changedAt} style={{ width: "100%", height: "100%" }} />
+            {carrying ? <HeldPlant skin={CHARACTERS[c.character].skin} /> : null}
           </div>
         );
       })}
@@ -199,6 +249,8 @@ const SceneView: React.FC<{
           {sc.mugs?.xs.slice(0, visibleMugs).map((mx) => <DeskMug key={mx} x={mx} y={sc.deskTop as number} color={sc.mugs!.color} />)}
         </OfficeDeskRow>
       ) : null}
+      {/* Cabin lights dimming covers characters too (elevator flicker). */}
+      {elevator.dim > 0 ? <AbsoluteFill style={{ backgroundColor: "#0b1220", opacity: Math.min(0.75, elevator.dim) }} /> : null}
     </AbsoluteFill>
   );
 };

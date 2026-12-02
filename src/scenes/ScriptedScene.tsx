@@ -26,6 +26,7 @@ const SPEAKER_COLORS: Record<string, string> = {
   kien: "#93c5fd",
   trinh: "#fdba74",
   sep: "#e2e8f0",
+  hanh: "#f9a8d4",
 };
 
 const Background: React.FC<{ id: SceneScript["background"] }> = ({ id }) => {

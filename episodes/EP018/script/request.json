@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-20T10:03:24.124Z",
+  "requestToken": "cc-ep018-tro-ly-ao-tra-loi-thay-20261120",
+  "ideaSource": "user",
+  "title": "Trợ lý ảo trả lời thay",
+  "idea": "Kiên ngập tin nhắn nên cài trợ lý ảo trả lời thay, dạy nó giống mình: lịch sự, dễ thương. Kiên đi pha cà phê năm phút, trợ lý nhận thêm 12 việc, kể cả trực Chủ nhật. Sửa cho nó biết từ chối thì nó từ chối được ba chữ. Sếp khen Kiên nhận việc nhiệt tình; Kiên thú nhận là trợ lý ảo.",
+  "punchlineDirection": "Sếp: anh cũng dùng trợ lý ảo giao việc cho em; hai trợ lý nhắn qua lại với nhau cả tuần. Lời dẫn: hai cái máy làm việc với nhau rất hiệu quả, chỉ có tôi phải làm thật.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 1 cho EP018. Dùng lại bối cảnh có sẵn: văn phòng, pantry, phòng họp. Tin nhắn của trợ lý thể hiện bằng thẻ chữ.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$comment": "Nội dung social EP010, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP010). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP010",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Người đứng đầu bảng là Sếp với mười hai nghìn bước, toàn là đi tìm Kiên; Sếp được giải một ngày nghỉ phép.",
+    "keepSecret": ["ai đứng đầu bảng", "Sếp đi tìm Kiên", "giải thưởng là ngày nghỉ phép"],
+    "allowedPremise": "Công ty mở thử thách mười nghìn bước. Kiên muốn lên top mà không phải đi, nên nghĩ đủ mẹo cho điện thoại tự đếm bước.",
+    "punchlineMustNotAppear": ["12.000", "mười hai nghìn", "đi tìm em", "đi tìm Kiên", "nghỉ phép", "về nhì", "Sếp thắng"],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Thử thách 10.000 bước… không cần đi 📱🚶 | Hài công sở",
+      "body": "Công ty mở thử thách mười nghìn bước một ngày. Trinh chăm chỉ đi cầu thang. Còn Kiên có cách khác: buộc điện thoại vào ghế xoay, vừa nghe máy vừa lắc… Bảng xếp hạng cứ thế mà tăng.\n\nCông ty bạn có thử thách đi bộ không? Ai là người “đi” nhiều nhất?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": ["#haicongso", "#congso", "#vanphong", "#hoathinh"]
+    },
+    "teaser": {
+      "body": "Thử thách mười nghìn bước một ngày.\nKiên: “Anh có cách khác. Không cần đi bước nào.” 📱\n\nBạn đoán mẹo này có ổn không?",
+      "hashtags": ["#haicongso", "#congso"]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": ["#Shorts"],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP010.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP010.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 27000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

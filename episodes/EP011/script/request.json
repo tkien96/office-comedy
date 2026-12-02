@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-20T03:05:55.110Z",
+  "requestToken": "cc-ep011-muoi-hai-ban-in-20261120",
+  "ideaSource": "user",
+  "title": "Mười hai bản in",
+  "idea": "Máy in đứng im nên Kiên bấm In thêm 11 lần. Trinh vỗ hông máy theo bí kíp, máy chạy và nhả liên tục. Kiên cuống cuồng giấu đống giấy trước khi Sếp đến. Bối cảnh chưa có máy in nên kể qua thẻ và lời thoại.",
+  "punchlineDirection": "Sếp đếm rồi khen: \"Mười hai bản. Đúng số người họp. Em chuẩn bị chu đáo đấy.\"",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 2 cho EP011. Máy in ngoài khung hình (góc pantry), thể hiện bằng thẻ. Sếp không phải người xấu.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

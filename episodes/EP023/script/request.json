@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-12-01T10:00:40.602Z",
+  "requestToken": "cc-ep023-cay-but-bien-mat-20261201",
+  "ideaSource": "user",
+  "title": "Cây bút biến mất",
+  "idea": "Bút của Kiên lần lượt biến mất. Kiên nghi Trinh (Trinh chỉ mượn bút đỏ để chấm lỗi báo cáo của Kiên). Kiên mua năm chục cây mới, ghi tên KIÊN lên từng cây và rình cả tuần. Trong buổi họp, Sếp rút ra ba cây bút ghi KIÊN; trong cặp Sếp có 47 cây.",
+  "punchlineDirection": "Hiểu lầm vô hại: Sếp tưởng ống bút là bút chung và tưởng KIÊN là tên hãng bút, viết trơn, tìm mua mãi không thấy bán. Lời dẫn: từ hôm đó tôi có thêm một việc, nhập bút cho sếp.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 3 (lần đề xuất EP021) cho EP023. Dùng lại bối cảnh có sẵn: văn phòng, pantry, phòng họp. Bút và số đếm thể hiện bằng thẻ chữ.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

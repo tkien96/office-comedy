@@ -46,6 +46,7 @@ export type EpisodeSummary = {
   durationInFrames?: number | null;
   hasVideo?: boolean;
   hasThumbnail?: boolean;
+  publishedAt?: string | null;
   updatedAt?: string;
   parts?: PartState[];
   problems?: string[];
@@ -65,7 +66,10 @@ export type Post = {
   note?: string;
 };
 
-export type SocialPost = { key: string; platform: string; name: string; post: Post; paste: string; token: string; editable: string[] };
+/** A platform post as published (shared text filled in); `inherited` lists text fields taken from shared. */
+export type SocialPost = { key: string; platform: string; name: string; post: Post; paste: string; token: string; editable: string[]; inherited: string[]; hasShared: boolean };
+/** Shared text `shared.<name>` used by every platform post without its own text. */
+export type SharedPost = { name: string; text: { title?: string; body?: string; hashtags?: string[] }; paste: string; token: string; users: string[] };
 
 export type Task = {
   id: string;
@@ -110,7 +114,7 @@ export type EpisodeDetail = {
   script?: { title: string; logline: string; scenes: { id: string; title: string; location: string; speakers: string[]; note?: string }[]; beats: Beat[] } | null;
   captions?: { index: number; start: number; end: number; lines: string[] }[] | null;
   media?: Record<string, { exists: boolean; size: number; path: string }>;
-  social?: { posts: SocialPost[]; findings: { level: string; post: string; msg: string }[]; guard: { punchline?: string; keepSecret?: string[]; note?: string } | null };
+  social?: { posts: SocialPost[]; shared: SharedPost[]; findings: { level: string; post: string; msg: string }[]; guard: { punchline?: string; keepSecret?: string[]; note?: string } | null };
   reports?: { key: string; label: string; kind: "md" | "json"; exists: boolean }[];
   delivery?: DeliveryCheck;
   tasks?: Task[];

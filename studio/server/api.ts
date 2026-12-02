@@ -3,7 +3,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import { parseSrt } from "../../tools/episode/captions.ts";
 import { checkDelivery, deliveryZipEntries } from "../../tools/episode/delivery.ts";
 import { LockBusyError } from "../../tools/episode/fsutil.ts";
-import { readManifest, readSocial, socialPostKeys } from "../../tools/episode/manifest.ts";
+import { inheritedFields, readManifest, readSocial, resolvePost, sharedOf, socialPostKeys, TITLE_POSTS } from "../../tools/episode/manifest.ts";
 import { episodePaths, rel, type EpisodePaths } from "../../tools/episode/paths.ts";
 import {
   ConflictError,
@@ -13,9 +13,13 @@ import {
   listEpisodeIds,
   listEpisodes,
   partStates,
-  postToken,
   REPORTS,
+  resolvedToken,
+  setPublished,
+  shareFromPost,
+  sharedToken,
   socialFindings,
+  updateSharedPost,
   updateSocialPost,
   ValidationError,
   type SocialPatch,
@@ -64,17 +68,29 @@ const detail = (P: EpisodePaths) => {
   })();
   const posts = socialPostKeys(social).map((key) => {
     const [pl, name] = key.split(".");
-    const post = social!.platforms[pl][name] as Post;
+    const post = resolvePost(social!, key) as Post;
     return {
       key,
       platform: pl,
       name,
       post,
       paste: pasteText(post),
-      token: postToken(post),
-      editable: EDITABLE_FIELDS.filter((f) => post[f] !== undefined),
+      token: resolvedToken(social!, key),
+      editable: EDITABLE_FIELDS.filter((f) => post[f] !== undefined || (f === "title" && TITLE_POSTS.has(key))),
+      inherited: inheritedFields(social!, key),
+      hasShared: sharedOf(social!, name) !== null,
     };
   });
+  const shared = [...new Set(posts.map((p) => p.name))]
+    .map((name) => ({ name, text: sharedOf(social!, name) }))
+    .filter((s) => s.text)
+    .map((s) => ({
+      name: s.name,
+      text: s.text,
+      paste: pasteText(s.text as Post),
+      token: sharedToken(social!, s.name),
+      users: posts.filter((p) => p.name === s.name && p.inherited.length).map((p) => p.key),
+    }));
   return {
     summary,
     manifest: { id: m.id, title: m.title, contentVersion: m.contentVersion, contentHash: m.contentHash, createdAt: m.createdAt, duration: m.duration, versions: m.versions, checks: m.checks },
@@ -90,7 +106,7 @@ const detail = (P: EpisodePaths) => {
       : null,
     captions: existsSync(P.captions) ? parseSrt(readFileSync(P.captions, "utf8")) : null,
     media: Object.fromEntries(Object.entries(MEDIA).map(([k, f]) => [k, fileInfo(f(P))])),
-    social: { posts, findings: socialFindings(P), guard: social?.spoilerGuard ?? null },
+    social: { posts, shared, findings: socialFindings(P), guard: social?.spoilerGuard ?? null },
     reports: Object.entries(REPORTS).map(([key, r]) => ({ key, label: r.label, kind: r.kind, exists: existsSync(r.file(P)) })),
     delivery: checkDelivery(P),
     tasks: listTasks({ episode: P.id }),
@@ -135,6 +151,37 @@ export const ROUTES: Route[] = [
       if (!patch || typeof patch !== "object" || Array.isArray(patch)) throw new HttpError(400, 'Thiếu "patch".');
       const r = updateSocialPost(P, m[2], patch as SocialPatch, baseToken);
       sendJson(res, 200, { ok: true, ...r });
+    },
+  },
+  {
+    method: "PUT",
+    re: /^\/api\/episodes\/(EP\d{3,})\/published$/,
+    handler: async (req, res, m) => {
+      const P = episode(m[1]);
+      const body = await readJsonBody(req);
+      if (typeof body.published !== "boolean") throw new HttpError(400, 'Thiếu "published" (true/false).');
+      sendJson(res, 200, { ok: true, ...setPublished(P, body.published, "studio") });
+    },
+  },
+  {
+    method: "PUT",
+    re: /^\/api\/episodes\/(EP\d{3,})\/social-shared\/(video|teaser)$/,
+    handler: async (req, res, m) => {
+      const P = episode(m[1]);
+      const body = await readJsonBody(req);
+      const baseToken = str(body.baseToken, "baseToken", 64);
+      const patch = body.patch;
+      if (!patch || typeof patch !== "object" || Array.isArray(patch)) throw new HttpError(400, 'Thiếu "patch".');
+      sendJson(res, 200, { ok: true, ...updateSharedPost(P, m[2], patch as SocialPatch, baseToken) });
+    },
+  },
+  {
+    method: "POST",
+    re: /^\/api\/episodes\/(EP\d{3,})\/social\/([a-z]+\.(?:video|teaser))\/share$/,
+    handler: async (req, res, m) => {
+      const P = episode(m[1]);
+      const body = await readJsonBody(req);
+      sendJson(res, 200, { ok: true, ...shareFromPost(P, m[2], str(body.baseToken, "baseToken", 64)) });
     },
   },
   { method: "GET", re: /^\/api\/episodes\/(EP\d{3,})\/delivery\/check$/, handler: (_q, res, m) => sendJson(res, 200, checkDelivery(episode(m[1]))) },

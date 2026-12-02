@@ -2,9 +2,9 @@
 // keep working), server-side validation and a beat-level diff. No I/O here.
 import { lintScript, type LintResult } from "../tts/scriptlint.ts";
 
-export const ROLES = ["narrator", "kien", "trinh", "sep"] as const;
-export const CHARACTERS = ["kien", "trinh", "sep"] as const;
-export const LOCATIONS = ["office", "meeting", "pantry"] as const;
+export const ROLES = ["narrator", "kien", "trinh", "sep", "hanh"] as const;
+export const CHARACTERS = ["kien", "trinh", "sep", "hanh"] as const;
+export const LOCATIONS = ["office", "meeting", "pantry", "lobby", "elevator", "cafe", "hotel", "stairwell"] as const;
 export const EXPRESSIONS = ["neutral", "happy", "suspicious", "surprised", "annoyed", "embarrassed"] as const;
 export const POSES = ["standing", "computer", "phone", "pointing"] as const;
 export const DEFAULT_TIMING = { turnGapSec: 0.22, sameTurnGapSec: 0.2, leadInSec: 0.25 };

@@ -41,7 +41,7 @@ type RefEntry = {
   usableReason: string;
   rights: { confirmed: boolean; note: string };
 };
-const EXPECTED_GENDER: Record<string, string> = { kien: "male", trinh: "female", sep: "male", narrator: "male" };
+const EXPECTED_GENDER: Record<string, string> = { kien: "male", trinh: "female", sep: "male", narrator: "male", hanh: "female" };
 const roleRegion = (role: string): string => {
   const casting = JSON.parse(readFileSync("config/casting.json", "utf8")) as { roles: Record<string, { region?: string }> };
   const r = casting.roles[role]?.region;

@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-20T02:00:36.941Z",
+  "requestToken": "cc-ep010-thu-thach-10000-buoc-20261120",
+  "ideaSource": "user",
+  "title": "Thử thách 10.000 bước",
+  "idea": "Công ty mở thử thách đi bộ, có bảng xếp hạng. Kiên muốn lên top mà không phải đi, nên nghĩ ra đủ mẹo cho điện thoại tự đi bộ: buộc vào ghế xoay, lắc điện thoại khi giả vờ nghe máy. Trinh dẫn đầu nhờ đi cầu thang. Mỗi lần Sếp cần Kiên thì Kiên lại không có ở chỗ ngồi.",
+  "punchlineDirection": "Cuối ngày người đứng đầu bảng là Sếp: \"Hôm nay anh đi mười hai nghìn bước. Toàn là đi tìm em.\"",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 1 cho EP010. Dùng văn phòng, pantry, phòng họp. Sếp thắng một cách dễ thương, không phải người xấu.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

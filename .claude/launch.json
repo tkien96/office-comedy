@@ -3,9 +3,7 @@
   "configurations": [
     {
       "name": "studio",
-      "runtimeExecutable": "node",
-      "runtimeArgs": ["--env-file-if-exists=.env", "studio/start.mjs"],
-      "port": 5178
+      "url": "http://localhost:5178"
     }
   ]
 }

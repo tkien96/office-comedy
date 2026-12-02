@@ -38,7 +38,16 @@ type Episode = {
   timing: { turnGapSec: number; sameTurnGapSec: number; leadInSec: number };
   beats: Beat[];
 };
-type Approved = { voiceId: string; referenceFile: string; referenceSha256: string; model: string; settings: VoiceSettings; ref: string };
+/** Approved voice: a cloned reference (type "reference", default) or an official VieNeu preset (type "preset"). */
+type Approved = {
+  voiceId: string;
+  type?: "reference" | "preset";
+  referenceFile?: string;
+  referenceSha256?: string;
+  model: string;
+  settings: VoiceSettings;
+  ref?: string;
+};
 
 const args = process.argv.slice(2);
 const dryRun = args.includes("--dry-run");
@@ -46,7 +55,7 @@ const P = resolveEpisode(args.find((a) => !a.startsWith("--")) ?? "EP001");
 const file = P.script;
 const ep = JSON.parse(readFileSync(file, "utf8")) as Episode;
 const epDir = P.root;
-const MIX = { targetLufs: -18, maxTruePeakDb: -1.5 };
+const MIX = { targetLufs: -18, maxTruePeakDb: -1.5, /** Below this a line is treated as a failed (silent) take. */ minLineLufs: -45 };
 const r3 = (x: number) => Math.round(x * 1000) / 1000;
 
 const main = async () => {
@@ -58,6 +67,13 @@ const main = async () => {
   for (const r of roles) {
     const a = casting.roles[r]?.approved;
     if (!a) throw new Error(`Vai ${r} chưa có giọng đã duyệt trong config/casting.json.`);
+    if (a.type === "preset") {
+      // Official preset of the installed package: no cloning, no reference file.
+      if (a.voiceId.startsWith("ref:")) throw new Error(`Vai ${r}: giọng preset không được có voiceId dạng ref:.`);
+      voices[r] = a;
+      continue;
+    }
+    if (!a.ref || !a.referenceFile || !a.referenceSha256) throw new Error(`Vai ${r}: giọng clone thiếu ref/referenceFile/referenceSha256.`);
     if (!refs[a.ref]?.rights.confirmed) throw new Error(`Tham chiếu ${a.ref} chưa xác nhận quyền.`);
     if (refs[a.ref].extracted.sha256 !== a.referenceSha256) throw new Error(`Tham chiếu ${a.ref} khác bản đã duyệt.`);
     voices[r] = a;
@@ -68,10 +84,15 @@ const main = async () => {
   // 1) Generate (or reuse exact cache) per line.
   const provider = new VieneuProvider();
   const ids = new Map<string, string>();
-  for (const r of roles) ids.set(r, provider.registerReference(voices[r].referenceFile, voices[r].referenceSha256));
+  for (const r of roles) {
+    const v = voices[r];
+    ids.set(r, v.type === "preset" ? v.voiceId : provider.registerReference(v.referenceFile!, v.referenceSha256!));
+  }
   const info = await provider.start();
   const modelId = provider.modelId();
   for (const r of roles) if (voices[r].model !== modelId) throw new Error(`Model đang chạy khác model đã duyệt cho vai ${r}.`);
+  const missingPresets = roles.filter((r) => voices[r].type === "preset" && !info.preset_voice_ids.includes(voices[r].voiceId));
+  if (missingPresets.length) throw new Error(`Model đang chạy không có giọng preset: ${missingPresets.map((r) => voices[r].voiceId).join(", ")}`);
 
   const linesDir = P.linesDir;
   mkdirSync(join(linesDir, "raw"), { recursive: true });
@@ -106,6 +127,15 @@ const main = async () => {
     encodeWav(p.samples, tmp);
     return loudness(tmp);
   });
+  // A take with (almost) no speech is a failed generation, not a quiet line: it
+  // would also drag the shared loudness target down and make the whole episode
+  // inaudible (seen on EP006, a one-word line). Stop and name the cache entry.
+  const silent = before.map((m, i) => ({ m, p: proc[i] })).filter(({ m }) => !(m.lufs > MIX.minLineLufs));
+  if (silent.length) {
+    for (const { m, p } of silent)
+      console.error(`DỪNG: ${p.beat.id} "${p.beat.text}" gần như không có tiếng (${m.lufs} LUFS). Chuyển cache/tts/entries/${p.cacheKey} sang cache/tts/rejected/ rồi chạy lại để tạo lại câu này.`);
+    process.exit(1);
+  }
   let target = MIX.targetLufs;
   for (const m of before) {
     const tp = m.truePeakDb + (target - m.lufs);

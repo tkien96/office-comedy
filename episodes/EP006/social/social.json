@@ -1,0 +1,65 @@
+{
+  "$comment": "Nội dung social EP006. Đăng thủ công: bản dán và các bước đăng nằm trong bộ delivery (npm run episode:delivery -- EP006). social.md là bản đọc, tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP006",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Sếp hỏi Kiên có muốn nghỉ phép thứ Sáu không, Kiên buột miệng \"Dạ không!\" theo quán tính; Trinh giành suất nghỉ, rồi nhờ Kiên trực thay và Kiên đồng ý.",
+    "keepSecret": ["Sếp cho nghỉ phép", "Kiên từ chối nghỉ phép", "Trinh giành suất nghỉ", "Kiên trực thay Trinh"],
+    "allowedPremise": "Đọc xong sách \"Học cách từ chối\", Kiên quyết tâm hôm nay nói \"không\" với mọi đề nghị: trà sữa, sửa máy in, cho đi nhờ xe, cả bánh bông lan trứng muối.",
+    "punchlineMustNotAppear": ["nghỉ phép", "thứ sáu", "suất nghỉ", "trực thay", "trực giùm", "dạ không"],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "title": "Hôm nay tôi chỉ nói \"KHÔNG\" 🙅 | Hài công sở",
+        "body": "Đọc xong sách \"Học cách từ chối\", Kiên quyết tâm hôm nay nói \"không\" với mọi đề nghị. Trà sữa? Không. Sửa máy in? Không. Bông lan trứng muối? …Không. Càng từ chối, Kiên càng tự tin.\n\nBạn có phải người khó nói \"không\" ở công ty?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+        "hashtags": ["#haicongso", "#congso", "#tuchoi", "#Shorts"],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP006.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "body": "Một ngày chỉ nói \"không\" với mọi thứ. Bạn có làm được không? 🙅\nKiên thì làm được… quá tốt.",
+        "hashtags": [],
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "body": "Trà sữa? Không. Sửa máy in? Không. Bông lan trứng muối? …Không. 🙅\nKiên quyết học cách từ chối, và học hơi nhanh.\n\nTag ngay đồng nghiệp \"cả nể\" nhất phòng 👇",
+        "hashtags": ["#haicongso", "#congso", "#vanphong", "#hoathinh"],
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP006.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png",
+        "body": "Hôm nay Kiên nói \"không\" với tất cả.\nTrinh thì không tin vào tai mình. 👀\n\nBạn đoán Kiên giữ được tới lúc nào?",
+        "hashtags": ["#haicongso", "#congso"]
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "body": "Ngày tôi nói \"KHÔNG\" với mọi thứ 🙅",
+        "hashtags": ["#haicongso", "#congso", "#tuchoi", "#hoathinh"],
+        "coverTimestampMs": 12000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png",
+        "body": "Ngày nói \"không\". Kiên giữ được tới lúc nào? 👀",
+        "hashtags": ["#haicongso", "#congso"]
+      }
+    }
+  }
+}

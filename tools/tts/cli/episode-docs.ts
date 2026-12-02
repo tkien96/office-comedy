@@ -34,8 +34,8 @@ const tl = existsSync(tlFile)
   : null;
 const at = new Map((tl?.items ?? []).map((i) => [i.id, i]));
 
-const NAMES: Record<string, string> = { narrator: "KIÊN (lời dẫn)", kien: "KIÊN", trinh: "TRINH", sep: "SẾP" };
-const LOC: Record<string, string> = { office: "Văn phòng", meeting: "Phòng họp", pantry: "Pantry" };
+const NAMES: Record<string, string> = { narrator: "KIÊN (lời dẫn)", kien: "KIÊN", trinh: "TRINH", sep: "SẾP", hanh: "CHỊ HẠNH" };
+const LOC: Record<string, string> = { office: "Văn phòng", meeting: "Phòng họp", pantry: "Pantry", lobby: "Sảnh tòa nhà", elevator: "Thang máy", cafe: "Quán cà phê", hotel: "Phòng khách sạn", stairwell: "Cầu thang bộ" };
 const EXPR: Record<string, string> = { neutral: "bình thường", happy: "vui", suspicious: "nghi ngờ", surprised: "bất ngờ", annoyed: "bực", embarrassed: "ngượng" };
 const POSE: Record<string, string> = { standing: "đứng", computer: "ngồi máy tính", phone: "cầm điện thoại", pointing: "chỉ tay" };
 const t = (s?: number) => (s === undefined ? "—" : s.toFixed(2).padStart(5, "0"));

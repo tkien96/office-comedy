@@ -123,6 +123,7 @@ Nguồn dữ liệu chính: `src/characters/designs.ts` (thiết kế + `CHARACT
 | Kiên | `kien` | Nhân viên nam ~30 tuổi, áo xanh. Cả nể, muốn làm việc hiệu quả nhưng hay tự đưa mình vào thế khó. |
 | Trinh | `trinh` | Đồng nghiệp nữ ~28 tuổi, áo cam. Nhanh trí, thực tế, lúc giúp Kiên lúc vì lợi ích riêng. |
 | Sếp | `sep` | Đàn ông trên 50 tuổi, sơ mi sáng, nói giọng miền Bắc. Điềm tĩnh, chắc lời, mê số liệu và quy trình, không mặc định là người xấu. |
+| Chị Hạnh | `hanh` | Nhân vật khách (thêm 2026-11-20, EP016). Khách hàng nữ ~40 tuổi, áo đỏ mận, tóc bob, miền Nam. Lịch sự, nói chậm, góp ý liên tục và hay mâu thuẫn. Xưng "chị", gọi Kiên/Trinh là "em"; Kiên/Trinh gọi "chị", xưng "em". Giọng **đã duyệt 2026-11-20**: preset chính thức **Thục Đoan** (nữ, miền Nam theo metadata gói; `config/casting.json` → `hanh.approved`, `type: "preset"`, cùng model và thiết lập như mẫu nghe). |
 
 - Kiên và Trinh trước đây tên Nam và Linh (đổi ngày 2026-11-11). Không dùng lại tên cũ.
 - Mã giọng `vi-VN-NamMinhNeural` của Microsoft là tên giọng TTS, không liên quan tên nhân vật.
@@ -232,15 +233,20 @@ Khi sửa xưng hô, sửa theo từng câu và từng quan hệ. **Không tìm�
   - Cue ngắn được giữ tối thiểu 0,8 s trong khoảng lặng phía sau, không chồng câu sau.
   - Báo cáo `reports/captions-qc.md` tách phần máy kiểm với phần cần người xem/nghe.
 - **Social** (đăng thủ công): `npm run episode:social -- EPxxx` kiểm từ khóa lộ câu chốt (`spoilerGuard`), hứa ngày giờ, giới hạn nền tảng; ghi `social/social.md`. Bộ lọc từ khóa không chứng minh bài không spoil. Không hứa ngày giờ trong bài.
+  - **Nội dung dùng chung** (2026-11-20): `shared.video` / `shared.teaser` trong `social.json` là một nội dung cho mọi nền tảng; bài của nền tảng chỉ ghi chữ riêng khi thật sự cần (ghi đè), `extraHashtags` cho hashtag riêng (ví dụ `#Shorts`). Tập mới viết social theo dạng dùng chung. Chi tiết: `docs/studio.md` → Sửa social.
 - **Ảnh bìa:** `npm run episode:thumbnails -- EPxxx` render 9:16 (2160x3840) và 1:1 (1080x1080) từ Still `<ID>-thumb-9x16` / `<ID>-teaser-1x1`. Mỗi tỷ lệ có bố cục riêng (camera, vị trí, khối chữ) trong `src/episodes/<id>-thumbnails.ts`. Không vẽ lại nhân vật, không đổi phong cách.
 - **Bộ đăng thủ công:** `npm run episode:delivery -- EPxxx` xoá và tạo lại `delivery/` (video, SRT, 2 ảnh, youtube/facebook/tiktok.md có bản dán + các bước đăng, README, manifest.json có hash). Kiểm tra: `--check`. Người dùng tự đăng; ghi chú khả năng từng nền tảng: `docs/publishing-platforms.md` (chỉ tham khảo).
 - **Trạng thái:** `npm run episode:status -- EPxxx`. Những gì chưa tạo thì ghi "chưa có", không ghi là hoàn thành.
+- **Đã đăng** (2026-11-20): người dùng tự tích trong Studio hoặc `npm run episode:published -- EPxxx [--off]`; ghi `published` trong `episode.json`. Chỉ là ghi nhận, không phải bước duyệt; mình không tự đánh dấu khi người dùng chưa nói đã đăng.
 - **Tài nguyên dùng chung** (rig, nền, UI, model TTS, cấu hình giọng) để ngoài thư mục tập. `episode.json` ghi hash phiên bản (`voiceConfigHash`, `sharedAssetsHash`, commit, `stagingFile`/`stagingHash`, `checks.verify`) lúc sản xuất.
 
 ## Office Comedy Studio (`studio/`, `docs/studio.md`)
 
 - **Chỉ để quản lý tập** (đổi 2026-11-16): danh sách tập, tạo tập, kịch bản (phiên bản, đề xuất, sửa tay), xem âm thanh/video/phụ đề/ảnh, sửa nội dung social, tạo và tải bộ đăng thủ công, báo cáo. Không có duyệt, kết nối mạng xã hội, job đăng hay dry-run.
 - Chạy: `npm run studio` hoặc `Studio.cmd` → http://127.0.0.1:5178. Chỉ nghe 127.0.0.1.
+  - HTTPS https://office-comedy.ai (2026-11-20): chứng chỉ cục bộ bằng `npm run studio:cert` (`runtime/certs/`, CA giới hạn đúng tên, khoá CA đã xoá). File hosts và tin cậy CA là việc người dùng tự làm; mình không sửa cài đặt Windows.
+  - Tự khởi động khi mở phiên Claude Code: hook SessionStart (`.claude/settings.local.json` → `.claude/hooks/start-studio.ps1` → `studio/supervise.mjs`, tự dựng lại khi Studio sập).
+  - Không chạy Studio bằng `preview_start` có lệnh (ứng dụng Claude sẽ dừng nó); `.claude/launch.json` chỉ gắn preview vào Studio đang chạy.
 - **Một nguồn dữ liệu:** Studio đọc/ghi đúng các file của tập (`episode.json`, `script/`, `social.json`) qua service dùng chung `tools/episode/service.ts`, `delivery.ts`, `scriptstore.ts`. CLI dùng cùng service. `runtime/studio/tasks.json` chỉ là dữ liệu vận hành.
 - Logic mới: viết vào service dùng chung trước, rồi gọi từ CLI và Studio. Không viết lại nghiệp vụ trong `studio/server`.
 - Ghi file: `writeFileAtomic` + khoá `episodes/EPxxx/.lock` (`withFileLockSync`) cho mọi sửa `episode.json`/`social.json`/delivery.

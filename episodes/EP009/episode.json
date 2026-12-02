@@ -1,0 +1,56 @@
+{
+  "id": "EP009",
+  "title": "Khảo sát ẩn danh",
+  "contentVersion": 1,
+  "contentHash": "d04cd9a9c4a940d3d9d1c5e338eeaf27940b7f539349b22b0ec2df3a4ad754c0",
+  "createdAt": "2026-11-19T10:08:30.652Z",
+  "duration": {
+    "contentEndSec": 85.44,
+    "videoSec": 85.483,
+    "durationInFrames": 2564,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP009",
+    "episodeJson": "episodes/EP009/episode.json",
+    "episodeLock": "episodes/EP009/.lock",
+    "scriptDir": "episodes/EP009/script",
+    "script": "episodes/EP009/script/script.json",
+    "scriptMd": "episodes/EP009/script/script.md",
+    "timeline": "episodes/EP009/script/timeline.json",
+    "audioDir": "episodes/EP009/audio",
+    "preview": "episodes/EP009/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP009/audio/lines",
+    "assetsDir": "episodes/EP009/assets",
+    "exportsDir": "episodes/EP009/exports",
+    "video": "episodes/EP009/exports/EP009.mp4",
+    "captions": "episodes/EP009/exports/EP009.srt",
+    "thumbnailsDir": "episodes/EP009/thumbnails",
+    "thumbnail9x16": "episodes/EP009/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP009/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP009/social",
+    "social": "episodes/EP009/social/social.json",
+    "reportsDir": "episodes/EP009/reports",
+    "qaReport": "episodes/EP009/reports/qa-report.md",
+    "captionsQc": "episodes/EP009/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP009/delivery",
+    "publicAudio": "public/audio/episodes/EP009/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "79a5e10c01239a3f242835721c3564a0bef10c5ae134a821bf818bc163ef707f",
+    "sharedAssetsHash": "dbbb624b920fe35d8106e314e87e6d9fce53ae35c75de1838dfa7a7ac68b2524",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep009-staging.ts",
+    "stagingHash": "35e0865c316c6ee2f36bfb7f158baaa340236841027aea962b0911775f301d4b",
+    "thumbnailDesignHash": "77526b49c0bc7987d47de6a724d697d3069a135abf2bada5146f58ba842c071d"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-19",
+      "tool": "npm run episode:verify -- EP009",
+      "result": "10/10 đạt",
+      "videoSha256": "ae832dde15ae97fd7144dccb13f64a2c940a8b5c670e6e2b0e0e4d0ec9485e04"
+    }
+  }
+}
