@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-20T09:05:14.525Z",
+  "requestToken": "cc-ep015-anh-the-nhan-vien-20261120",
+  "ideaSource": "user",
+  "title": "Ảnh thẻ nhân viên",
+  "idea": "Công ty chụp lại ảnh thẻ. Kiên muốn có một tấm thật đẹp: tập cười trước cửa kính tủ lạnh, Trinh chấm điểm. Lúc chụp, Kiên nhắm mắt hai lần rồi hắt hơi đúng lúc bấm máy. Sáng hôm sau, cổng ra vào chào Kiên bằng ảnh đang hắt hơi. Kiên xin Sếp chụp lại; Sếp xem rất lâu: \"Ảnh này… có hồn đấy.\"",
+  "punchlineDirection": "Màn hình thang máy chiếu bản tin \"Gương mặt nhân viên chăm chỉ của tháng\" với ảnh Kiên đang hắt hơi. Sếp: \"Anh chọn đấy. Ảnh duy nhất trông như đang làm việc hết sức.\"",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 3 cho EP015. Dùng lại bối cảnh có sẵn: văn phòng, pantry, phòng họp (làm phòng chụp), sảnh, thang máy. Ảnh thẻ thể hiện bằng thẻ chữ, không vẽ ảnh.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

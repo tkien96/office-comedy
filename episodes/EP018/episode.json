@@ -1,0 +1,56 @@
+{
+  "id": "EP018",
+  "title": "Trợ lý ảo trả lời thay",
+  "contentVersion": 1,
+  "contentHash": "bc527bae0b5de526fcab9b5e868df7c8d8239cb5df692934d65d57efb62593dc",
+  "createdAt": "2026-11-20T10:03:24.082Z",
+  "duration": {
+    "contentEndSec": 73.25,
+    "videoSec": 73.28,
+    "durationInFrames": 2198,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP018",
+    "episodeJson": "episodes/EP018/episode.json",
+    "episodeLock": "episodes/EP018/.lock",
+    "scriptDir": "episodes/EP018/script",
+    "script": "episodes/EP018/script/script.json",
+    "scriptMd": "episodes/EP018/script/script.md",
+    "timeline": "episodes/EP018/script/timeline.json",
+    "audioDir": "episodes/EP018/audio",
+    "preview": "episodes/EP018/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP018/audio/lines",
+    "assetsDir": "episodes/EP018/assets",
+    "exportsDir": "episodes/EP018/exports",
+    "video": "episodes/EP018/exports/EP018.mp4",
+    "captions": "episodes/EP018/exports/EP018.srt",
+    "thumbnailsDir": "episodes/EP018/thumbnails",
+    "thumbnail9x16": "episodes/EP018/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP018/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP018/social",
+    "social": "episodes/EP018/social/social.json",
+    "reportsDir": "episodes/EP018/reports",
+    "qaReport": "episodes/EP018/reports/qa-report.md",
+    "captionsQc": "episodes/EP018/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP018/delivery",
+    "publicAudio": "public/audio/episodes/EP018/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "6415fb6d03ce4e1c3afc3496060e0e95f9c5cbb643013297c43ea6c1ef2dd854",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep018-staging.ts",
+    "stagingHash": "8ef9f9cb1d9d6cc0dadbd495483027d3a3ccf41e83ac0bd15153e8189c03ee96",
+    "thumbnailDesignHash": "7b7ea5bbeaa70dd7730ae9bc81ea525a162f34a5e9c1c48d8d508e3e118ffb4a"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-20",
+      "tool": "npm run episode:verify -- EP018",
+      "result": "10/10 đạt",
+      "videoSha256": "7e6d1196472282761cf2eba508f201b8519242a8e7bfdfd8bbcc664c9a62954e"
+    }
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-19T10:12:35.566Z",
+  "hash": "d04cd9a9c4a940d3d9d1c5e338eeaf27940b7f539349b22b0ec2df3a4ad754c0",
+  "source": "claude-code",
+  "note": "Kịch bản EP009 viết bằng Claude Code: Kiên chấm 5 sao cho tăng ca, Sếp muốn tuyên dương; manh mối 23:40.",
+  "baseVersion": null,
+  "proposalId": "p-mwne25wo-y2b9ix",
+  "script": {
+    "$comment": "Dữ liệu kịch bản EP009 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian. Hài từ tính cả nể của Kiên; Sếp không phải người xấu, đọc số liệu tỉnh táo và chốt bằng một quyết định đáng mến.",
+    "id": "EP009",
+    "title": "Khảo sát ẩn danh",
+    "logline": "Công ty gửi phiếu khảo sát ẩn danh. Kiên vì cả nể mà chấm năm sao cho việc tăng ca, trong khi cả phòng chấm thấp. Sếp muốn tìm người đó để tuyên dương, còn Kiên phải giấu kẻo đồng nghiệp giận.",
+    "creative": {
+      "premise": "Phiếu khảo sát ẩn danh có đúng một người chấm năm sao cho việc tăng ca, và Sếp muốn tuyên dương người đó.",
+      "punchline": "Phiếu nộp lúc 23 giờ 40 nên Sếp hiểu ngay: ở lại đến gần nửa đêm thì chẳng ai thích tăng ca. Sếp bỏ tăng ca buổi tối, và vẫn tuyên dương Kiên là người tăng ca cuối cùng của phòng."
+    },
+    "fps": 30,
+    "timing": {
+      "turnGapSec": 0.22,
+      "sameTurnGapSec": 0.2,
+      "leadInSec": 0.25
+    },
+    "scenes": [
+      {
+        "id": "S1",
+        "title": "Gần nửa đêm",
+        "location": "office",
+        "speakers": [
+          "narrator"
+        ],
+        "note": "Đồng hồ treo tường chỉ 23:40 (gài manh mối cho câu chốt). Kiên ngồi một mình."
+      },
+      {
+        "id": "S2",
+        "title": "Một sao",
+        "location": "pantry",
+        "speakers": [
+          "trinh",
+          "kien"
+        ],
+        "note": "Sáng hôm sau."
+      },
+      {
+        "id": "S3",
+        "title": "Kết quả khảo sát",
+        "location": "meeting",
+        "speakers": [
+          "sep",
+          "kien"
+        ],
+        "note": "Trinh ngồi nghe, không nói."
+      },
+      {
+        "id": "S4",
+        "title": "Ai ở lại muộn nhất",
+        "location": "office",
+        "speakers": [
+          "trinh",
+          "kien"
+        ]
+      },
+      {
+        "id": "S5",
+        "title": "Hỏi riêng",
+        "location": "office",
+        "speakers": [
+          "sep",
+          "kien"
+        ],
+        "note": "Trinh ngồi bàn bên, nghe hết."
+      },
+      {
+        "id": "S6",
+        "title": "Trà sữa",
+        "location": "office",
+        "speakers": [
+          "trinh",
+          "kien"
+        ],
+        "note": "Lời dẫn chốt là của Kiên."
+      }
+    ],
+    "beats": [
+      {
+        "id": "n01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Công ty gửi phiếu khảo sát ẩn danh cho cả phòng.",
+        "visual": "Văn phòng vắng, đồng hồ chỉ 23 giờ 40. Kiên ngồi một mình trước laptop.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "n02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Tôi điền nó lúc gần nửa đêm. Vẫn đang tăng ca.",
+        "expression": {
+          "kien": "annoyed"
+        }
+      },
+      {
+        "id": "a01",
+        "scene": "S1",
+        "kind": "action",
+        "desc": "Thẻ khảo sát: \"Câu 7: Bạn hài lòng với việc tăng ca?\" Kiên rê chuột qua một sao, ngập ngừng.",
+        "sec": 1.6
+      },
+      {
+        "id": "n03",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Ẩn danh mà. Cứ chấm thật.",
+        "expression": {
+          "kien": "suspicious"
+        }
+      },
+      {
+        "id": "n04",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Nhưng lỡ sếp buồn thì sao?",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a02",
+        "scene": "S1",
+        "kind": "action",
+        "desc": "Kiên bấm năm sao rồi gửi đi thật nhanh.",
+        "sec": 1.2
+      },
+      {
+        "id": "n05",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Năm sao. Chắc cũng chẳng ai đọc kỹ đâu.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "t01",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh điền khảo sát chưa? Em chấm tăng ca một sao.",
+        "visual": "Sáng hôm sau ở pantry, Trinh pha cà phê.",
+        "expression": {
+          "trinh": "happy",
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "k01",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Ờ… anh cũng chấm… thấp lắm.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Phải vậy chứ. Điểm thấp thì sếp mới bớt tăng ca.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "t03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "sameTurn": true,
+        "text": "Chỉ sợ có ai chấm năm sao, cả phòng tăng ca dài dài.",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "k02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Ai mà chấm vậy chứ em.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a03",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Phòng họp. Sếp chiếu biểu đồ kết quả khảo sát.",
+        "sec": 1.2
+      },
+      {
+        "id": "s01",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "text": "Kết quả khảo sát đây. Tăng ca: một phẩy hai sao.",
+        "expression": {
+          "sep": "neutral",
+          "kien": "neutral"
+        },
+        "pose": {
+          "sep": "pointing"
+        }
+      },
+      {
+        "id": "s02",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Nhưng có đúng một phiếu chấm năm sao.",
+        "expression": {
+          "sep": "surprised",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s03",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Anh rất bất ngờ. Anh muốn tuyên dương người này.",
+        "expression": {
+          "sep": "happy"
+        },
+        "pose": {
+          "sep": "standing"
+        }
+      },
+      {
+        "id": "k03",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… nhưng phiếu ẩn danh mà.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s04",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "text": "Đúng thế. Anh không biết là ai.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "s05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Anh chỉ biết phiếu nộp lúc hai mươi ba giờ bốn mươi.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "a04",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Kiên đứng hình.",
+        "sec": 1
+      },
+      {
+        "id": "n06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Hai mươi ba giờ bốn mươi.",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "n07",
+        "scene": "S3",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Lúc đó công ty chỉ còn đúng một người.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t04",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh Kiên. Tối qua ai ở lại muộn nhất nhỉ?",
+        "visual": "Về chỗ ngồi, Trinh quay sang nhìn Kiên.",
+        "expression": {
+          "trinh": "suspicious",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k04",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Em nghe anh giải thích đã.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t05",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Chấm thấp lắm hả anh? Năm sao là thấp hả?",
+        "expression": {
+          "trinh": "annoyed"
+        },
+        "pose": {
+          "trinh": "pointing"
+        }
+      },
+      {
+        "id": "k05",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Anh sợ sếp buồn thôi mà.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t06",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Giờ sếp vui rồi. Còn cả phòng thì sao?",
+        "expression": {
+          "trinh": "annoyed"
+        },
+        "pose": {
+          "trinh": "computer"
+        }
+      },
+      {
+        "id": "k06",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Em giữ bí mật giùm anh nha. Anh bao trà sữa.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t07",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Hai ly nha.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "a05",
+        "scene": "S5",
+        "kind": "action",
+        "desc": "Sếp đi tới bàn Kiên. Trinh cúi mặt vào laptop, tai vẫn nghe.",
+        "sec": 1.1
+      },
+      {
+        "id": "s06",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Kiên, anh hỏi riêng nhé. Phiếu năm sao là của em à?",
+        "expression": {
+          "sep": "neutral",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k07",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… em xin lỗi sếp. Em chấm không thật lòng.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s07",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Anh biết mà.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "s08",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Ở lại đến gần nửa đêm thì chẳng ai thích tăng ca cả.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "s09",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Từ tháng sau, phòng mình bỏ tăng ca buổi tối nhé.",
+        "expression": {
+          "sep": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k08",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ? Vậy… em không được tuyên dương nữa ạ?",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "s10",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Vẫn có chứ. Em là người tăng ca cuối cùng của phòng.",
+        "expression": {
+          "sep": "happy",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a06",
+        "scene": "S6",
+        "kind": "action",
+        "desc": "Sếp đi khỏi. Trinh quay sang Kiên, cười tươi.",
+        "sec": 1
+      },
+      {
+        "id": "t08",
+        "scene": "S6",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh chấm năm sao mà cả phòng được bỏ tăng ca?",
+        "expression": {
+          "trinh": "surprised",
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "k09",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Anh nói rồi mà. Anh có tính hết.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "t09",
+        "scene": "S6",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Vậy trà sữa vẫn hai ly nha.",
+        "expression": {
+          "trinh": "happy",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n08",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Lần đầu tiên, sự cả nể của tôi giúp được cả phòng.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "n09",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Lần sau tôi sẽ chấm thật. Chắc vậy.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a07",
+        "scene": "S6",
+        "kind": "action",
+        "desc": "Kiên cười gượng, Trinh giơ hai ngón tay ra hiệu \"hai ly\"; kết thúc.",
+        "sec": 1.1
+      }
+    ],
+    "duration": {
+      "minSec": 60,
+      "targetRangeSec": [
+        60,
+        90
+      ]
+    }
+  }
+}

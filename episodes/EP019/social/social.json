@@ -1,0 +1,86 @@
+{
+  "$comment": "Nội dung social EP019, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP019). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP019",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Sếp cảm động: lần đầu có người cứu cái cây chứ không phải giết nó; phòng Kiên bị chấm điểm thấp nhất vì đội trưởng mang vật cản lối thoát hiểm; cái cây lên bản tin công ty.",
+    "keepSecret": [
+      "Sếp cảm động",
+      "điểm thấp nhất",
+      "vật cản lối thoát hiểm",
+      "cây lên bản tin"
+    ],
+    "allowedPremise": "Công ty diễn tập phòng cháy. Kiên làm đội trưởng thoát hiểm, dặn cả phòng không đi thang máy, không mang theo đồ. Chuông vừa reo, Kiên ôm luôn chậu cây của Sếp chạy xuống mười hai tầng.",
+    "punchlineMustNotAppear": [
+      "điểm thấp",
+      "vật cản",
+      "cảm động",
+      "giết nó",
+      "bản tin",
+      "tình cảm"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Diễn tập phòng cháy 🧯 | Hài công sở",
+      "body": "Kiên được giao làm đội trưởng thoát hiểm. Tập dượt rất kỹ: đi theo mũi tên xanh, không đi thang máy, không mang theo đồ. Chuông vừa reo, Kiên ôm luôn… chậu cây của Sếp, chạy xuống mười hai tầng. “Đây không phải đồ. Đây là đồng nghiệp.”\n\nDiễn tập ở công ty bạn có ai mang theo gì không?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Đội trưởng thoát hiểm Kiên: “Không mang theo đồ đạc!” 🧯\nChuông reo. Kiên mang theo… một thứ.\n\nBạn đoán Kiên mang gì?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP019.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP019.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 40000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

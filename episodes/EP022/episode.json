@@ -1,0 +1,56 @@
+{
+  "id": "EP022",
+  "title": "Máy chấm công nhận diện khuôn mặt",
+  "contentVersion": 1,
+  "contentHash": "f68660e295e2b87a8d2b2b750099043fd8c4fd0b43c2ed599f8a13741abd01b7",
+  "createdAt": "2026-11-25T07:13:49.803Z",
+  "duration": {
+    "contentEndSec": 74.67,
+    "videoSec": 74.709,
+    "durationInFrames": 2241,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP022",
+    "episodeJson": "episodes/EP022/episode.json",
+    "episodeLock": "episodes/EP022/.lock",
+    "scriptDir": "episodes/EP022/script",
+    "script": "episodes/EP022/script/script.json",
+    "scriptMd": "episodes/EP022/script/script.md",
+    "timeline": "episodes/EP022/script/timeline.json",
+    "audioDir": "episodes/EP022/audio",
+    "preview": "episodes/EP022/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP022/audio/lines",
+    "assetsDir": "episodes/EP022/assets",
+    "exportsDir": "episodes/EP022/exports",
+    "video": "episodes/EP022/exports/EP022.mp4",
+    "captions": "episodes/EP022/exports/EP022.srt",
+    "thumbnailsDir": "episodes/EP022/thumbnails",
+    "thumbnail9x16": "episodes/EP022/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP022/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP022/social",
+    "social": "episodes/EP022/social/social.json",
+    "reportsDir": "episodes/EP022/reports",
+    "qaReport": "episodes/EP022/reports/qa-report.md",
+    "captionsQc": "episodes/EP022/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP022/delivery",
+    "publicAudio": "public/audio/episodes/EP022/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "193b670b35f31f0ab3cd2f45ed51d2c24f3ea0ed47d31fdca3294c4ccec91d86",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep022-staging.ts",
+    "stagingHash": "58ad9c91d202175378185848b8ba656e8f7dc7bd3a4852e25704d4cdcdd97e0f",
+    "thumbnailDesignHash": "7aef776979f6420ef58bd4b16713b7997e073315ffd01401350b7c25b3b185d7"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-25",
+      "tool": "npm run episode:verify -- EP022",
+      "result": "10/10 đạt",
+      "videoSha256": "6b6872f4ef854cf1cd3112b403fc0e65ce323b5be2f364418023782bf0e6c2fe"
+    }
+  }
+}

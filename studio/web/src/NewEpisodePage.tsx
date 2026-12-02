@@ -8,8 +8,8 @@ import { ErrorBox, Modal, useToast } from "./ui";
 // proposal (npm run script:propose). The request token makes a double submit
 // return the same EP.
 
-const NAME: Record<string, string> = { kien: "Kiên", trinh: "Trinh", sep: "Sếp" };
-const PLACE: Record<string, string> = { office: "Văn phòng", meeting: "Phòng họp", pantry: "Pantry" };
+const NAME: Record<string, string> = { kien: "Kiên", trinh: "Trinh", sep: "Sếp", hanh: "Chị Hạnh" };
+const PLACE: Record<string, string> = { office: "Văn phòng", meeting: "Phòng họp", pantry: "Pantry", lobby: "Sảnh tòa nhà", elevator: "Thang máy", cafe: "Quán cà phê", hotel: "Phòng khách sạn", stairwell: "Cầu thang bộ" };
 const TOKEN_KEY = "oc-create-token";
 
 const newToken = () => (crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`);
@@ -114,7 +114,7 @@ export const NewEpisodePage: React.FC = () => {
         <fieldset className="field">
           <legend>Nhân vật (từ cấu hình hiện có; lời dẫn là giọng Kiên)</legend>
           <div className="row">
-            {["kien", "trinh", "sep"].map((c) => (
+            {["kien", "trinh", "sep", "hanh"].map((c) => (
               <label key={c} className="check">
                 <input type="checkbox" checked={cast.includes(c)} onChange={() => toggle(c)} /> {NAME[c]}
               </label>

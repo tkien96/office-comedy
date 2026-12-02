@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-19T07:52:40.781Z",
+  "requestToken": "cc-3625c5cb-bd42-4c74-be4f-2fc8d23ac907",
+  "ideaSource": "user",
+  "title": "Ngày Kiên nói không",
+  "idea": "Kiên đọc xong sách \"Học cách từ chối\", quyết tâm hôm nay nói \"không\" với mọi đề nghị. Kiên từ chối Trinh rủ uống trà sữa, từ chối sửa máy in, từ chối cả bánh Trinh làm, càng lúc càng tự tin và nói \"không\" theo quán tính.",
+  "punchlineDirection": "Sếp hỏi \"Thứ Sáu em có muốn nghỉ phép một hôm không?\". Kiên buột miệng \"Dạ không!\" theo quán tính. Trinh giành ngay suất nghỉ.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Có tiến triển nhân vật: Kiên cả nể học cách từ chối nhưng lố đà. Kết khác các tập trước: Kiên tự làm hại mình, không bị giao việc.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

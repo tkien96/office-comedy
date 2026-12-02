@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-25T07:13:49.898Z",
+  "requestToken": "cc-ep022-may-cham-cong-20261125",
+  "ideaSource": "user",
+  "title": "Máy chấm công nhận diện khuôn mặt",
+  "idea": "Công ty lắp cổng chấm công nhận diện khuôn mặt, học từ ảnh thẻ nhân viên. Máy nhận Trinh ngay nhưng không nhận Kiên: ảnh thẻ của Kiên là tấm đang hắt hơi (EP015). Kiên phải hắt hơi mỗi sáng để qua cổng; đồng nghiệp tưởng Kiên bị cúm.",
+  "punchlineDirection": "Sếp cũng không qua được cổng: ảnh thẻ của Sếp chụp lúc đang ăn bánh mì (chuyến công tác EP017). Sếp lẳng lặng lấy ổ bánh mì ra cắn một miếng; Kiên và Sếp nhìn nhau, không ai nói gì.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "lobby",
+  "notes": "Người dùng chọn ý tưởng 2 (lần đề xuất EP021) cho EP022. Dùng lại bối cảnh có sẵn: sảnh, pantry, văn phòng. Cổng chấm công thể hiện bằng thẻ chữ.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

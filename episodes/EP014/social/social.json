@@ -1,0 +1,86 @@
+{
+  "$comment": "Nội dung social EP014, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP014). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP014",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Kiên ghé lấy sạc rồi làm đủ tám tiếng; Sếp ghi ngày đó là ngày công và giữ lại phép cho Kiên. Tháng sau Kiên lại xin nghỉ và lại ghé lấy sạc.",
+    "keepSecret": [
+      "Sếp ghi ngày công",
+      "phép được giữ lại",
+      "Kiên làm đủ tám tiếng",
+      "tháng sau lại ghé lấy sạc"
+    ],
+    "allowedPremise": "Ba năm chưa nghỉ phép, Kiên xin nghỉ một ngày và được Sếp duyệt ngay. Kiên bàn giao hai mươi mục cho Trinh, rồi sáng hôm nghỉ lại tiện đường ghé công ty lấy cái sạc.",
+    "punchlineMustNotAppear": [
+      "ngày công",
+      "giữ phép",
+      "phép giữ lại",
+      "tám tiếng",
+      "8 tiếng",
+      "chấm công"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Nghỉ phép một ngày 🔌 | Hài công sở",
+      "body": "Ba năm chưa nghỉ phép ngày nào, Kiên xin nghỉ đúng một ngày. Sếp duyệt ngay, nhanh tới mức Kiên thấy lo. Bàn giao hai mươi mục cho Trinh xong, sáng hôm nghỉ Kiên chỉ… tiện đường ghé lấy cái sạc. Năm phút thôi.\n\nBạn nghỉ phép có tắt được điện thoại không?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Kiên: “Sếp ơi, em xin nghỉ phép một ngày ạ.”\nSếp: “Ừ, em cứ nghỉ đi.” 🔌\n\nNghỉ phép kiểu Kiên sẽ thế nào?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP014.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP014.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 30000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

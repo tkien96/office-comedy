@@ -8,6 +8,11 @@ export const HairBack: React.FC<{ design: CharacterDesign; sway: number }> = ({
   design,
   sway,
 }) => {
+  if (design.hairStyle === "hanhBob") {
+    // Chin-length bob: volume behind the head, ends just below the jaw.
+    const b = sway * 3;
+    return <path d={`M-108,-20 C-116,-122 116,-122 108,-20 L${114 + b},70 Q100,96 70,92 L-70,92 Q-100,96 ${-114 + b},70 Z`} fill={design.hair} />;
+  }
   if (design.hairStyle !== "trinhLong") return null;
   const s = sway * 6;
   return (
@@ -77,6 +82,31 @@ export const HairFront: React.FC<{ design: CharacterDesign; sway: number }> = ({
               strokeWidth={2.5}
             />
           ) : null}
+        </g>
+      );
+    }
+    case "hanhBob": {
+      const b = sway * 3;
+      return (
+        <g>
+          {/* side-parted top, deeper sweep to the right */}
+          <path
+            d="M-100,0 C-108,-94 -44,-126 8,-120 C70,-118 110,-76 100,0 C96,-30 84,-54 64,-64 C30,-60 -6,-72 -30,-96 C-46,-62 -72,-34 -100,0 Z"
+            fill={design.hair}
+          />
+          {/* bob sides framing the face down to the jaw */}
+          <path d={`M-100,-6 C-108,30 -104,64 ${-92 + b},88 C-84,60 -84,24 -82,-10 Z`} fill={design.hair} />
+          <path d={`M100,-6 C108,30 104,64 ${92 + b},88 C84,60 84,24 82,-10 Z`} fill={design.hair} />
+          <path
+            d="M-20,-104 C10,-112 46,-104 72,-84"
+            stroke={design.hairShade}
+            strokeWidth={6}
+            fill="none"
+            strokeLinecap="round"
+          />
+          {/* small pearl earrings */}
+          <circle cx={-96} cy={30} r={7} fill="#f8fafc" stroke="#94a3b8" strokeWidth={2} />
+          <circle cx={96} cy={30} r={7} fill="#f8fafc" stroke="#94a3b8" strokeWidth={2} />
         </g>
       );
     }

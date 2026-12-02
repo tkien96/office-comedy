@@ -1,0 +1,453 @@
+{
+  "id": "p-mwoee9v6-20ezyf",
+  "createdAt": "2026-11-20T03:06:53.682Z",
+  "hash": "8911b7b5113ddd1d4222aa4ba217f6f0560a4cb0519a8f962428b895e8b7f184",
+  "source": "claude-code",
+  "kind": "draft",
+  "instruction": "Kịch bản EP011 viết bằng Claude Code: mười hai bản in, Sếp khen đúng số người họp.",
+  "scope": [],
+  "baseVersion": null,
+  "baseHash": null,
+  "status": "accepted",
+  "check": {
+    "errors": [],
+    "warnings": [
+      "n03: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Mỗi bản hợp đồng dày ba mươi trang.\"",
+      "n03b: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Tổng cộng ba trăm sáu mươi trang.\"",
+      "Số câu Kiên/Trinh có từ \"sếp\": 3"
+    ],
+    "lint": {
+      "problems": [],
+      "notes": [
+        "n03: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Mỗi bản hợp đồng dày ba mươi trang.\"",
+        "n03b: lời dẫn không có \"tôi\" (ngôi thứ nhất vẫn có thể ngầm hiểu): \"Tổng cộng ba trăm sáu mươi trang.\"",
+        "Số câu Kiên/Trinh có từ \"sếp\": 3"
+      ],
+      "estimateSec": 71.7
+    },
+    "estimateSec": 71.7
+  },
+  "script": {
+    "$comment": "Dữ liệu kịch bản EP011 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian. Máy in nằm ở góc pantry, ngoài khung hình: thể hiện bằng thẻ trạng thái và lời thoại. Sếp không phải người xấu; Kiên được khen nhờ một tai nạn.",
+    "id": "EP011",
+    "title": "Mười hai bản in",
+    "logline": "Máy in đứng im, Kiên bấm In thêm mười một lần. Nhờ bí kíp của Trinh, máy chạy lại và nhả liền mười hai bản. Kiên chưa kịp giấu thì Sếp đã tới.",
+    "creative": {
+      "premise": "Kiên lỡ in một bản hợp đồng thành mười hai bản ngay trước giờ họp.",
+      "punchline": "Sếp đếm rồi khen: mười hai bản, đúng số người họp, em chuẩn bị chu đáo đấy. Kiên không hề biết cuộc họp có mười hai người."
+    },
+    "fps": 30,
+    "timing": {
+      "turnGapSec": 0.22,
+      "sameTurnGapSec": 0.2,
+      "leadInSec": 0.25
+    },
+    "scenes": [
+      {
+        "id": "S1",
+        "title": "Tám giờ năm mươi",
+        "location": "office",
+        "speakers": [
+          "narrator",
+          "trinh",
+          "kien"
+        ],
+        "note": "Lời dẫn là của Kiên; trong cảnh chỉ Trinh và Kiên nói."
+      },
+      {
+        "id": "S2",
+        "title": "Bí kíp",
+        "location": "pantry",
+        "speakers": [
+          "trinh",
+          "kien"
+        ],
+        "note": "Máy in ở góc pantry, ngoài khung hình."
+      },
+      {
+        "id": "S3",
+        "title": "Mười hai bản",
+        "location": "pantry",
+        "speakers": [
+          "sep",
+          "kien"
+        ]
+      },
+      {
+        "id": "S4",
+        "title": "Người phụ trách máy in",
+        "location": "meeting",
+        "speakers": [
+          "sep",
+          "kien"
+        ],
+        "note": "Lời dẫn chốt là của Kiên."
+      }
+    ],
+    "beats": [
+      {
+        "id": "n01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Chín giờ họp. Tám giờ năm mươi, tôi mới in hợp đồng.",
+        "visual": "Cận mặt Kiên trước laptop, đồng hồ chỉ 8 giờ 50.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "a01",
+        "scene": "S1",
+        "kind": "action",
+        "desc": "Kiên bấm In. Thẻ: \"Gửi tới máy in…\" rồi \"Máy in không phản hồi\".",
+        "sec": 1.4
+      },
+      {
+        "id": "n02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tôi bấm In. Rồi bấm thêm. Rồi bấm thêm nữa.",
+        "visual": "Kiên gõ chuột liên tục, mặt mỗi lúc một căng.",
+        "expression": {
+          "kien": "annoyed"
+        }
+      },
+      {
+        "id": "t01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh bấm mấy lần rồi vậy?",
+        "expression": {
+          "trinh": "suspicious",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "kien",
+        "text": "Chắc… vài lần thôi. Máy không chạy em ơi.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t01b",
+        "scene": "S1",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Máy in báo gì?",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "k01b",
+        "scene": "S1",
+        "kind": "line",
+        "role": "kien",
+        "text": "Báo là đang chờ. Chờ gì thì nó không nói.",
+        "expression": {
+          "kien": "annoyed"
+        }
+      },
+      {
+        "id": "t02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Máy đó phải có bí kíp. Ra đây em chỉ.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "a02",
+        "scene": "S2",
+        "kind": "action",
+        "desc": "Góc pantry, cạnh máy in. Trinh vỗ nhẹ hông máy ba cái.",
+        "sec": 1.4
+      },
+      {
+        "id": "t03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Vỗ nhẹ bên hông ba cái. Nghe nó kêu chưa?",
+        "expression": {
+          "trinh": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Chạy rồi! Em đúng là thần tượng.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "a03",
+        "scene": "S2",
+        "kind": "action",
+        "desc": "Thẻ máy in: \"Đang in bản 2/12… 3/12… 4/12\". Giấy nhả ra liên tục.",
+        "sec": 1.6
+      },
+      {
+        "id": "k03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Ủa? Sao nó không chịu dừng?",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "t04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Vì anh bấm mười hai lần đó anh.",
+        "expression": {
+          "trinh": "suspicious"
+        },
+        "pose": {
+          "trinh": "pointing"
+        }
+      },
+      {
+        "id": "n03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Mỗi bản hợp đồng dày ba mươi trang.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n03b",
+        "scene": "S2",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Tổng cộng ba trăm sáu mươi trang.",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Trời ơi, giấu đi em! Sếp mà thấy là xong.",
+        "expression": {
+          "kien": "surprised",
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "t05",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Nhanh lên anh, em nghe tiếng sếp ngoài hành lang.",
+        "expression": {
+          "trinh": "surprised",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "a04",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Trinh đã về chỗ. Kiên ôm chồng giấy cao ngang cằm, xoay người tìm chỗ giấu thì Sếp bước vào pantry.",
+        "sec": 1.6
+      },
+      {
+        "id": "s01",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "text": "Kiên, hợp đồng in xong chưa em?",
+        "expression": {
+          "sep": "neutral",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… xong rồi ạ. Hơi… nhiều ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s02",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "text": "Bao nhiêu bản?",
+        "expression": {
+          "sep": "suspicious"
+        }
+      },
+      {
+        "id": "k06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… mười hai bản ạ. Em xin lỗi sếp.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a05",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Sếp lật từng bản, đếm thầm.",
+        "sec": 1.5
+      },
+      {
+        "id": "s03",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "text": "Mười hai bản. Đúng số người họp.",
+        "expression": {
+          "sep": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "s04",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Em chuẩn bị chu đáo đấy.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "s04b",
+        "scene": "S3",
+        "kind": "line",
+        "role": "sep",
+        "sameTurn": true,
+        "text": "Lần trước thiếu bản, cả phòng phải chụm đầu đọc chung.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "n04",
+        "scene": "S3",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tôi không hề biết cuộc họp có mười hai người.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "a06",
+        "scene": "S4",
+        "kind": "action",
+        "desc": "Phòng họp. Sếp phát tài liệu, mỗi người một bản. Kiên đứng cạnh, cười gượng.",
+        "sec": 1.4
+      },
+      {
+        "id": "s05",
+        "scene": "S4",
+        "kind": "line",
+        "role": "sep",
+        "text": "Từ nay họp gì, em lo in tài liệu giúp anh nhé.",
+        "expression": {
+          "sep": "happy",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k07",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… vâng ạ. Em sẽ cố gắng ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s06",
+        "scene": "S4",
+        "kind": "line",
+        "role": "sep",
+        "text": "Lần sau nhớ hỏi trước có bao nhiêu người nhé.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "k08",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ, lần sau em bấm đúng số người ạ.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "n05",
+        "scene": "S4",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Thế là tôi thành người phụ trách máy in.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n06",
+        "scene": "S4",
+        "kind": "line",
+        "role": "narrator",
+        "sameTurn": true,
+        "text": "Lần nào in, tôi cũng vỗ hông máy ba cái trước.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "a07",
+        "scene": "S4",
+        "kind": "action",
+        "desc": "Sếp gật đầu hài lòng; Kiên thở phào; kết thúc.",
+        "sec": 1.1
+      }
+    ],
+    "duration": {
+      "minSec": 60,
+      "targetRangeSec": [
+        60,
+        90
+      ]
+    }
+  },
+  "statusNote": "Thành phiên bản 1"
+}

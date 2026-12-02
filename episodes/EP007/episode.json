@@ -1,0 +1,60 @@
+{
+  "id": "EP007",
+  "title": "Sinh nhật bất ngờ",
+  "contentVersion": 1,
+  "contentHash": "609b1d616a4158fc5720172dc0541072531701d153094b5db0806658b01bbff5",
+  "createdAt": "2026-11-19T08:25:57.685Z",
+  "duration": {
+    "contentEndSec": 72.69,
+    "videoSec": 72.704,
+    "durationInFrames": 2181,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP007",
+    "episodeJson": "episodes/EP007/episode.json",
+    "episodeLock": "episodes/EP007/.lock",
+    "scriptDir": "episodes/EP007/script",
+    "script": "episodes/EP007/script/script.json",
+    "scriptMd": "episodes/EP007/script/script.md",
+    "timeline": "episodes/EP007/script/timeline.json",
+    "audioDir": "episodes/EP007/audio",
+    "preview": "episodes/EP007/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP007/audio/lines",
+    "assetsDir": "episodes/EP007/assets",
+    "exportsDir": "episodes/EP007/exports",
+    "video": "episodes/EP007/exports/EP007.mp4",
+    "captions": "episodes/EP007/exports/EP007.srt",
+    "thumbnailsDir": "episodes/EP007/thumbnails",
+    "thumbnail9x16": "episodes/EP007/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP007/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP007/social",
+    "social": "episodes/EP007/social/social.json",
+    "reportsDir": "episodes/EP007/reports",
+    "qaReport": "episodes/EP007/reports/qa-report.md",
+    "captionsQc": "episodes/EP007/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP007/delivery",
+    "publicAudio": "public/audio/episodes/EP007/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "79a5e10c01239a3f242835721c3564a0bef10c5ae134a821bf818bc163ef707f",
+    "sharedAssetsHash": "dbbb624b920fe35d8106e314e87e6d9fce53ae35c75de1838dfa7a7ac68b2524",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep007-staging.ts",
+    "stagingHash": "9d39868deda63f31f5f9235cf57d107d4262f90f4ff465e6d67439c6209e38ad",
+    "thumbnailDesignHash": "b615d5fb1f8fb6ad87124f454be9ca5777bd8082e43d6b316da2a3d94f202f4a"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-19",
+      "tool": "npm run episode:verify -- EP007",
+      "result": "10/10 đạt",
+      "videoSha256": "151922fc83a17311571b98127f325d1fe0ba2c61d291cda4241c0ba0b5fb8b14"
+    }
+  },
+  "published": {
+    "at": "2026-12-01T09:57:22.384Z",
+    "by": "studio"
+  }
+}

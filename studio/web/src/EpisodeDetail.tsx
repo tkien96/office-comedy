@@ -1,6 +1,7 @@
 import React from "react";
 import { get, type EpisodeDetail as Detail, type PartState } from "./api";
 import { DeliveryTab } from "./DeliveryTab";
+import { PublishedToggle } from "./PublishedToggle";
 import { SocialTab } from "./SocialTab";
 import { ScriptWorkspace } from "./ScriptWorkspace";
 import { CaptionsTab, ImagesTab, MediaTab, ReportsTab } from "./tabs";
@@ -33,9 +34,12 @@ export const EpisodeDetail: React.FC<{ id: string; tab: string }> = ({ id, tab }
             {data?.manifest ? `: ${data.manifest.title}` : ""}
           </h1>
         </div>
-        <button type="button" className="btn" onClick={reload} disabled={loading}>
-          {loading ? "Đang tải…" : "Tải lại"}
-        </button>
+        <div className="row">
+          {data?.summary.ok ? <PublishedToggle episode={id} publishedAt={data.summary.publishedAt} onChanged={reload} /> : null}
+          <button type="button" className="btn" onClick={reload} disabled={loading}>
+            {loading ? "Đang tải…" : "Tải lại"}
+          </button>
+        </div>
       </header>
       <nav className="tabs" aria-label="Các phần của tập">
         {TABS.map(([k, label]) => (

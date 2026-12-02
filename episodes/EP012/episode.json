@@ -1,0 +1,56 @@
+{
+  "id": "EP012",
+  "title": "Kẹt thang máy với sếp",
+  "contentVersion": 1,
+  "contentHash": "6b7aec16c71ec4f9d1b824ee322a88a453ca3a92abb856d44f5ff47603866a7a",
+  "createdAt": "2026-11-20T04:43:06.973Z",
+  "duration": {
+    "contentEndSec": 64.92,
+    "videoSec": 64.939,
+    "durationInFrames": 1948,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP012",
+    "episodeJson": "episodes/EP012/episode.json",
+    "episodeLock": "episodes/EP012/.lock",
+    "scriptDir": "episodes/EP012/script",
+    "script": "episodes/EP012/script/script.json",
+    "scriptMd": "episodes/EP012/script/script.md",
+    "timeline": "episodes/EP012/script/timeline.json",
+    "audioDir": "episodes/EP012/audio",
+    "preview": "episodes/EP012/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP012/audio/lines",
+    "assetsDir": "episodes/EP012/assets",
+    "exportsDir": "episodes/EP012/exports",
+    "video": "episodes/EP012/exports/EP012.mp4",
+    "captions": "episodes/EP012/exports/EP012.srt",
+    "thumbnailsDir": "episodes/EP012/thumbnails",
+    "thumbnail9x16": "episodes/EP012/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP012/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP012/social",
+    "social": "episodes/EP012/social/social.json",
+    "reportsDir": "episodes/EP012/reports",
+    "qaReport": "episodes/EP012/reports/qa-report.md",
+    "captionsQc": "episodes/EP012/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP012/delivery",
+    "publicAudio": "public/audio/episodes/EP012/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "79a5e10c01239a3f242835721c3564a0bef10c5ae134a821bf818bc163ef707f",
+    "sharedAssetsHash": "738474e3b0de0c722f1153982251e10e5d73ef5cc2f0f3560f42a53a2cfb6641",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep012-staging.ts",
+    "stagingHash": "e5866a7190bb7161b7ed1eec118ee9cb9d0e911cbde47653ef64bc11337b7674",
+    "thumbnailDesignHash": "e012e96239e9b11f4fd555817350bd69efba7a1ce1338a9e77c9f2eb591e73ce"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-20",
+      "tool": "npm run episode:verify -- EP012",
+      "result": "10/10 đạt",
+      "videoSha256": "fa93d86ee96d8f778ca1a487e2ca369359c9ad3e0d3b420a3a7d2fdd6a4b5859"
+    }
+  }
+}

@@ -153,7 +153,7 @@ if (!checkOnly) {
   writeFileSync(P.captions, srt, "utf8");
 }
 const after = hashText(P.captions);
-const role = (r: string) => ({ narrator: "Kiên (lời dẫn)", kien: "Kiên", trinh: "Trinh", sep: "Sếp" })[r] ?? r;
+const role = (r: string) => ({ narrator: "Kiên (lời dẫn)", kien: "Kiên", trinh: "Trinh", sep: "Sếp", hanh: "Chị Hạnh" })[r] ?? r;
 
 const md = `# Phụ đề ${P.id}: kiểm tra
 

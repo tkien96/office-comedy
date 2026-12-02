@@ -1,0 +1,86 @@
+{
+  "$comment": "Nội dung social EP016, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP016). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP016",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Trinh không sửa gì: chỉ gửi lại bản một, đổi tên thành ban-cuoi-that-su-final-2.pdf; chị Hạnh khen đúng ý; Sếp giao Trinh dạy cả phòng cách đặt tên file.",
+    "keepSecret": [
+      "Trinh gửi lại bản một",
+      "đổi tên file",
+      "chữ final",
+      "dạy cả phòng đặt tên file"
+    ],
+    "allowedPremise": "Khách hàng chị Hạnh góp ý mâu thuẫn: logo to hơn mà nhìn nhỏ lại, màu nổi hơn mà nhẹ nhàng. Kiên sửa tới bản bảy, tới 11 giờ đêm. Trinh nói để em gửi bản tiếp theo.",
+    "punchlineMustNotAppear": [
+      "bản một",
+      "bản 1",
+      "final",
+      "tên file",
+      "đổi tên",
+      "đặt tên"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Khách hàng khó tính ☕ | Hài công sở",
+      "body": "Chị Hạnh chỉ góp ý chút xíu thôi: logo to hơn, mà nhìn nhỏ lại. Màu nổi hơn, mà nhẹ nhàng. Chữ ít thôi, mà phải đủ ý. Kiên sửa tới bản bảy, tới 11 giờ đêm. Rồi Trinh nói: “Anh để em gửi bản tiếp theo.” Trinh sửa đúng hai phút.\n\nBạn từng gặp khách hàng “góp ý chút xíu” chưa?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "“Logo em làm to hơn chút, mà nhìn nhỏ lại giùm chị nha.” ☕\nKiên: đang sửa bản 7.\n\nBạn sẽ sửa thế nào?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP016.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP016.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 15000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

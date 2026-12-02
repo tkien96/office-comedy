@@ -1,0 +1,23 @@
+{
+  "createdAt": "2026-11-25T07:00:03.950Z",
+  "requestToken": "cc-ep021-khong-noi-da-20261125",
+  "ideaSource": "user",
+  "title": "Một ngày không nói dạ",
+  "idea": "Trinh thách Kiên nhịn chữ \"dạ\" cả ngày, cược trà sữa một tuần. Kiên né bằng đủ cách (chắc chắn rồi ạ, em xin nhận, gật đầu, giơ ngón cái) nên nhận liền chín việc; gặp chị Hạnh trong thang máy thì đứng hình.",
+  "punchlineDirection": "Năm giờ năm mươi lăm, Sếp hỏi: Kiên, em có muốn về sớm không? Kiên buột miệng: Dạ có! Lời dẫn: tôi nhịn được chín việc, không nhịn được một lần về sớm.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep",
+    "hanh"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 1 (lần đề xuất EP021). Dùng lại bối cảnh có sẵn: pantry, văn phòng, phòng họp, thang máy; chị Hạnh là nhân vật khách.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

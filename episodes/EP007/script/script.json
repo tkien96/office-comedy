@@ -1,0 +1,489 @@
+{
+  "$comment": "Dữ liệu kịch bản EP007 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian. Không hát bài hát có thật.",
+  "id": "EP007",
+  "title": "Sinh nhật bất ngờ",
+  "logline": "Trinh rủ Kiên lén tổ chức sinh nhật bất ngờ cho Sếp. Kiên giấu bánh, giấu thiệp, bịa cả một cuộc họp khẩn, và đến giờ thổi nến thì mới biết ai mới là người được bất ngờ.",
+  "creative": {
+    "premise": "Kế hoạch sinh nhật bất ngờ cho Sếp, với Kiên là người phải giữ bí mật.",
+    "punchline": "Hôm nay là sinh nhật Kiên; vụ \"sinh nhật Sếp\" là trò Trinh và Sếp bày ra, và Kiên đã tự chuẩn bị bánh cho chính mình."
+  },
+  "fps": 30,
+  "timing": {
+    "turnGapSec": 0.22,
+    "sameTurnGapSec": 0.2,
+    "leadInSec": 0.25
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "title": "Nhiệm vụ bí mật",
+      "location": "office",
+      "speakers": [
+        "narrator"
+      ],
+      "note": "Câu móc trong 3 giây đầu."
+    },
+    {
+      "id": "S2",
+      "title": "Kế hoạch",
+      "location": "office",
+      "speakers": [
+        "trinh",
+        "kien"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Quy trình bánh kem",
+      "location": "pantry",
+      "speakers": [
+        "sep",
+        "kien"
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Tấm thiệp",
+      "location": "office",
+      "speakers": [
+        "trinh",
+        "kien"
+      ],
+      "note": "Sếp đi ngang nhưng không nói."
+    },
+    {
+      "id": "S5",
+      "title": "Họp khẩn",
+      "location": "meeting",
+      "speakers": [
+        "kien",
+        "sep"
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Năm giờ",
+      "location": "pantry",
+      "speakers": [
+        "kien",
+        "sep"
+      ],
+      "note": "Trinh đứng chờ sẵn, chưa nói."
+    },
+    {
+      "id": "S7",
+      "title": "Bất ngờ thật",
+      "location": "pantry",
+      "speakers": [
+        "trinh",
+        "kien"
+      ],
+      "note": "Lời dẫn chốt là của Kiên."
+    }
+  ],
+  "beats": [
+    {
+      "id": "n01",
+      "scene": "S1",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Sáng nay, Trinh giao cho tôi một nhiệm vụ tuyệt mật.",
+      "visual": "Cận mặt Kiên, Trinh ghé tai thì thầm.",
+      "expression": {
+        "kien": "suspicious"
+      }
+    },
+    {
+      "id": "a01",
+      "scene": "S1",
+      "kind": "action",
+      "desc": "Trinh liếc quanh văn phòng, kéo ghế sát bàn Kiên.",
+      "sec": 1.1
+    },
+    {
+      "id": "t01",
+      "scene": "S2",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Anh ơi, hôm nay sinh nhật sếp đó.",
+      "expression": {
+        "trinh": "happy",
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "t02",
+      "scene": "S2",
+      "kind": "line",
+      "role": "trinh",
+      "sameTurn": true,
+      "text": "Mình làm bất ngờ nha. Anh lo bánh kem.",
+      "expression": {
+        "trinh": "happy"
+      }
+    },
+    {
+      "id": "k01",
+      "scene": "S2",
+      "kind": "line",
+      "role": "kien",
+      "text": "Sao lại là anh lo bánh?",
+      "expression": {
+        "kien": "suspicious"
+      }
+    },
+    {
+      "id": "t03",
+      "scene": "S2",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Tại anh hiền. Anh làm gì sếp cũng không nghi.",
+      "expression": {
+        "trinh": "happy"
+      }
+    },
+    {
+      "id": "k02",
+      "scene": "S2",
+      "kind": "line",
+      "role": "kien",
+      "text": "Ờ… nghe cũng có lý.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "a02",
+      "scene": "S3",
+      "kind": "action",
+      "desc": "Pantry. Kiên đặt bánh kem lên bàn, đang cắm nến thì Sếp bước vào. Kiên giấu vội bánh ra sau lưng.",
+      "sec": 1.4
+    },
+    {
+      "id": "s01",
+      "scene": "S3",
+      "kind": "line",
+      "role": "sep",
+      "text": "Kiên đấy à? Em giấu gì sau lưng thế?",
+      "expression": {
+        "sep": "suspicious",
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "k03",
+      "scene": "S3",
+      "kind": "line",
+      "role": "kien",
+      "text": "Dạ… em đang nghiên cứu quy trình bánh kem ạ.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "s02",
+      "scene": "S3",
+      "kind": "line",
+      "role": "sep",
+      "text": "Quy trình à? Tốt. Nhớ ghi lại số liệu nhé.",
+      "visual": "Sếp gật gù, rót trà rồi đi ra.",
+      "expression": {
+        "sep": "happy"
+      }
+    },
+    {
+      "id": "a03",
+      "scene": "S3",
+      "kind": "action",
+      "desc": "Kiên thở phào, đưa bánh ra trước. Kem dính đầy lưng áo.",
+      "sec": 1.2
+    },
+    {
+      "id": "t04",
+      "scene": "S4",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Thiệp nè anh. Cả phòng ký rồi, còn mỗi anh.",
+      "visual": "Trinh chìa tấm thiệp to.",
+      "expression": {
+        "trinh": "happy",
+        "kien": "neutral"
+      }
+    },
+    {
+      "id": "a04",
+      "scene": "S4",
+      "kind": "action",
+      "desc": "Sếp đi ngang qua. Kiên nhét vội tấm thiệp vào trong áo, ngồi thẳng lưng.",
+      "sec": 1.3
+    },
+    {
+      "id": "n02",
+      "scene": "S4",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Tôi chưa bao giờ nhanh tay như vậy trong đời.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "t05",
+      "scene": "S4",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Năm giờ thổi nến. Anh giữ sếp ở phòng họp tới lúc đó nha.",
+      "expression": {
+        "trinh": "happy"
+      }
+    },
+    {
+      "id": "k04",
+      "scene": "S4",
+      "kind": "line",
+      "role": "kien",
+      "text": "Giữ bằng cách nào em?",
+      "expression": {
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "t06",
+      "scene": "S4",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Anh tự nghĩ đi. Anh giỏi mà.",
+      "visual": "Trinh nháy mắt, quay về bàn.",
+      "expression": {
+        "trinh": "happy",
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "k05",
+      "scene": "S5",
+      "kind": "line",
+      "role": "kien",
+      "text": "Dạ sếp, em xin mở một cuộc họp khẩn ạ.",
+      "visual": "Phòng họp. Kiên đứng cạnh màn hình, Sếp ngồi khoanh tay.",
+      "expression": {
+        "kien": "embarrassed",
+        "sep": "neutral"
+      }
+    },
+    {
+      "id": "s03",
+      "scene": "S5",
+      "kind": "line",
+      "role": "sep",
+      "text": "Khẩn à? Chủ đề gì thế?",
+      "expression": {
+        "sep": "suspicious"
+      }
+    },
+    {
+      "id": "k06",
+      "scene": "S5",
+      "kind": "line",
+      "role": "kien",
+      "text": "Dạ… về quy trình tổ chức họp khẩn ạ.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "s04",
+      "scene": "S5",
+      "kind": "line",
+      "role": "sep",
+      "text": "Hay đấy. Em trình bày đi, anh nghe.",
+      "expression": {
+        "sep": "happy"
+      }
+    },
+    {
+      "id": "a05",
+      "scene": "S5",
+      "kind": "action",
+      "desc": "Kiên nói huyên thuyên, chỉ lung tung lên màn hình trống. Đồng hồ nhích dần tới năm giờ.",
+      "sec": 1.5
+    },
+    {
+      "id": "n03",
+      "scene": "S5",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Tôi nói liền mười lăm phút.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "n03b",
+      "scene": "S5",
+      "kind": "line",
+      "role": "narrator",
+      "sameTurn": true,
+      "text": "Chính tôi cũng không biết mình nói gì.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "s05",
+      "scene": "S5",
+      "kind": "line",
+      "role": "sep",
+      "text": "Năm giờ rồi đấy. Mình ra pantry đi em.",
+      "visual": "Sếp đứng dậy, khẽ mỉm cười.",
+      "expression": {
+        "sep": "happy",
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "a06",
+      "scene": "S6",
+      "kind": "action",
+      "desc": "Pantry. Kiên bưng bánh kem nến đã thắp, bước ra trước mặt Sếp. Trinh đứng chờ sẵn ở góc.",
+      "sec": 1.3
+    },
+    {
+      "id": "k07",
+      "scene": "S6",
+      "kind": "line",
+      "role": "kien",
+      "text": "Mừng sinh nhật sếp ạ!",
+      "expression": {
+        "kien": "happy",
+        "sep": "neutral"
+      }
+    },
+    {
+      "id": "s06",
+      "scene": "S6",
+      "kind": "line",
+      "role": "sep",
+      "text": "Sinh nhật anh tháng Ba cơ mà.",
+      "expression": {
+        "sep": "happy",
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "s07",
+      "scene": "S6",
+      "kind": "line",
+      "role": "sep",
+      "sameTurn": true,
+      "text": "Hôm nay là sinh nhật em đấy, Kiên.",
+      "expression": {
+        "sep": "happy"
+      }
+    },
+    {
+      "id": "a07",
+      "scene": "S6",
+      "kind": "action",
+      "desc": "Kiên đứng sững, bánh kem trên tay. Ánh nến chập chờn trên mặt.",
+      "sec": 1.3
+    },
+    {
+      "id": "t07",
+      "scene": "S7",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Chúc mừng sinh nhật anh!",
+      "visual": "Trinh tung giấy kim tuyến, cười rạng rỡ.",
+      "expression": {
+        "trinh": "happy",
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "t08",
+      "scene": "S7",
+      "kind": "line",
+      "role": "trinh",
+      "sameTurn": true,
+      "text": "Tấm thiệp trong áo anh là cả phòng viết cho anh đó.",
+      "expression": {
+        "trinh": "happy"
+      }
+    },
+    {
+      "id": "k08",
+      "scene": "S7",
+      "kind": "line",
+      "role": "kien",
+      "text": "Vậy… cái bánh này…",
+      "expression": {
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "t09",
+      "scene": "S7",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Anh tự mua, tự cắm nến, tự bưng ra luôn.",
+      "expression": {
+        "trinh": "happy"
+      }
+    },
+    {
+      "id": "t10",
+      "scene": "S7",
+      "kind": "line",
+      "role": "trinh",
+      "sameTurn": true,
+      "text": "Tiết kiệm cho tụi em quá trời.",
+      "expression": {
+        "trinh": "happy",
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "a08",
+      "scene": "S7",
+      "kind": "action",
+      "desc": "Kiên lấy tấm thiệp nhàu nát trong áo ra, mở đọc, rồi bật cười.",
+      "sec": 1.4
+    },
+    {
+      "id": "n04",
+      "scene": "S7",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Năm nay tôi tự tổ chức sinh nhật cho chính mình.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "n05",
+      "scene": "S7",
+      "kind": "line",
+      "role": "narrator",
+      "sameTurn": true,
+      "text": "Và đó là lần sinh nhật vui nhất của tôi.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "a09",
+      "scene": "S7",
+      "kind": "action",
+      "desc": "Kiên thổi nến. Giữ khung hình; kết thúc.",
+      "sec": 1.2
+    }
+  ],
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

@@ -7,7 +7,7 @@ import { Badge, Empty, ErrorBox, fmtSec, fmtVN, Loading, Modal, TechDetails, use
 // (restore = new version). Scripts are written in a Claude Code session and
 // arrive here as proposals (npm run script:propose); the Studio calls no model.
 
-const ROLE: Record<string, string> = { narrator: "Kiên (lời dẫn)", kien: "Kiên", trinh: "Trinh", sep: "Sếp" };
+const ROLE: Record<string, string> = { narrator: "Kiên (lời dẫn)", kien: "Kiên", trinh: "Trinh", sep: "Sếp", hanh: "Chị Hạnh" };
 const SOURCE: Record<string, string> = { user: "bạn sửa", claude: "Claude API (cũ)", "claude-code": "Claude Code", restore: "phục hồi", import: "bản có sẵn" };
 const PSTATUS: Record<string, { label: string; tone: string }> = {
   pending: { label: "Chờ xem", tone: "wait" },
@@ -273,6 +273,11 @@ const ManualEditor: React.FC<{ episode: string; script: ScriptDocT; baseHash: st
                   <option value="office">Văn phòng</option>
                   <option value="meeting">Phòng họp</option>
                   <option value="pantry">Pantry</option>
+                  <option value="lobby">Sảnh tòa nhà</option>
+                  <option value="elevator">Thang máy</option>
+                  <option value="cafe">Quán cà phê</option>
+                  <option value="hotel">Phòng khách sạn</option>
+                  <option value="stairwell">Cầu thang bộ</option>
                 </select>
               </div>
               <div className="table-wrap">

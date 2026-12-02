@@ -65,14 +65,38 @@ export const SEP: CharacterDesign = {
   hairClip: null,
 };
 
+/** Guest character (client), added 2026-11-20 for EP016. */
+export const HANH: CharacterDesign = {
+  id: "hanh",
+  displayName: "Chị Hạnh",
+  skin: "#f3c7a2",
+  skinShade: "#dda57c",
+  hair: "#2a1a14",
+  hairShade: "#6b4433",
+  hairStyle: "hanhBob",
+  shirt: "#9d174d",
+  shirtShade: "#831843",
+  collar: "#fce7f3",
+  pants: "#1f2937",
+  shoes: "#111827",
+  bodyWidth: 0.98,
+  scale: 0.97,
+  glasses: false,
+  tie: null,
+  lanyard: null,
+  hairClip: null,
+};
+
 export const CHARACTERS: Record<CharacterId, CharacterDesign> = {
   kien: KIEN,
   trinh: TRINH,
   sep: SEP,
+  hanh: HANH,
 };
 
 export const CHARACTER_BIOS: Record<CharacterId, string> = {
   kien: "~30 tuổi · áo xanh · cả nể, muốn làm hiệu quả nhưng hay tự đưa mình vào thế khó",
   trinh: "~28 tuổi · áo cam · nhanh trí, thực tế, lúc giúp Kiên lúc vì lợi ích riêng",
   sep: "Trên 50 tuổi · sơ mi sáng · giọng Bắc, điềm tĩnh, chắc lời · mê số liệu và quy trình, không mặc định là người xấu",
+  hanh: "Khách hàng ~40 tuổi · áo đỏ mận, tóc bob · miền Nam, lịch sự, nói chậm, góp ý liên tục và hay mâu thuẫn",
 };

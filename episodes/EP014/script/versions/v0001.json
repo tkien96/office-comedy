@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-20T08:30:26.818Z",
+  "hash": "84f195025901cf76450e95e871767a7a76243ee7cb188792ed4a600ad69f9682",
+  "source": "claude-code",
+  "note": "Bản đầu: Kiên nghỉ phép một ngày nhưng ghé lấy sạc rồi làm đủ tám tiếng; Sếp ghi ngày công, giữ phép; tháng sau Kiên lại ghé lấy sạc.",
+  "baseVersion": null,
+  "proposalId": "p-mwop45yt-rhauyc",
+  "script": {
+    "$comment": "Dữ liệu kịch bản EP014 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian. Sếp duyệt phép thật lòng, không gài bẫy; Kiên tự quay lại làm việc vì cả nể và lo. Dùng lại bối cảnh có sẵn.",
+    "id": "EP014",
+    "title": "Một ngày nghỉ phép",
+    "logline": "Ba năm chưa nghỉ phép ngày nào, Kiên xin nghỉ một ngày. Sếp duyệt ngay. Kiên chỉ tiện đường ghé lấy cái sạc… và ở lại tới năm giờ chiều.",
+    "creative": {
+      "premise": "Kiên xin nghỉ phép một ngày nhưng lo tới mức quay lại công ty, trả lời nhóm chat, sửa báo cáo và vào họp.",
+      "punchline": "Sếp tính ngày đó là ngày công và giữ lại phép cho Kiên; tháng sau Kiên lại xin nghỉ, và lại ghé lấy cái sạc."
+    },
+    "fps": 30,
+    "timing": {
+      "turnGapSec": 0.22,
+      "sameTurnGapSec": 0.2,
+      "leadInSec": 0.25
+    },
+    "scenes": [
+      {
+        "id": "S1",
+        "title": "Xin nghỉ",
+        "location": "office",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Văn phòng."
+      },
+      {
+        "id": "S2",
+        "title": "Hai mươi mục",
+        "location": "office",
+        "speakers": [
+          "kien",
+          "trinh"
+        ]
+      },
+      {
+        "id": "S3",
+        "title": "Cái sạc",
+        "location": "lobby",
+        "speakers": [
+          "kien",
+          "trinh"
+        ],
+        "note": "Sáng thứ Sáu, sảnh tòa nhà."
+      },
+      {
+        "id": "S4",
+        "title": "Năm phút",
+        "location": "pantry",
+        "speakers": [
+          "kien",
+          "trinh"
+        ]
+      },
+      {
+        "id": "S5",
+        "title": "Chỉ ngồi nghe",
+        "location": "meeting",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Ba giờ chiều."
+      },
+      {
+        "id": "S6",
+        "title": "Ngày công",
+        "location": "office",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Lời dẫn chốt là của Kiên."
+      }
+    ],
+    "beats": [
+      {
+        "id": "n01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Ba năm làm ở đây, tôi chưa nghỉ phép ngày nào.",
+        "visual": "Văn phòng. Kiên ngồi ở bàn, Sếp đứng phía sau.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "k01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "kien",
+        "text": "Sếp ơi, thứ Sáu này em xin nghỉ phép một ngày ạ.",
+        "expression": {
+          "kien": "embarrassed",
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "s01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "sep",
+        "text": "Ừ, em cứ nghỉ đi.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "k02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… sếp không hỏi em nghỉ làm gì ạ?",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "s02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "sep",
+        "text": "Nghỉ thì cứ nghỉ thôi. Việc có người lo mà.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "n02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Được duyệt dễ quá. Tôi bắt đầu thấy lo.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a01",
+        "scene": "S2",
+        "kind": "action",
+        "desc": "Kiên đặt lên bàn Trinh một tờ bàn giao dài. Thẻ checklist: hai mươi mục.",
+        "sec": 1.6
+      },
+      {
+        "id": "k03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Em ơi, bàn giao cho ngày mai nè. Hai mươi mục thôi.",
+        "expression": {
+          "kien": "happy",
+          "trinh": "neutral"
+        }
+      },
+      {
+        "id": "t01",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh nghỉ một ngày hay đi xuất khẩu lao động?",
+        "expression": {
+          "trinh": "surprised"
+        }
+      },
+      {
+        "id": "k04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Mục mười bảy quan trọng nhất: tưới cây, đừng tưới nhiều.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "t02",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh yên tâm. Em không tưới là được chứ gì.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "k05",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Có gì gấp em cứ gọi anh nha. Không gấp cũng gọi.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh ơi, nghỉ phép là phải tắt điện thoại đó.",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "n03",
+        "scene": "S3",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Sáng thứ Sáu. Tôi chỉ tiện đường ghé lấy cái sạc.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "a02",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Sảnh tòa nhà. Kiên đi vào, vai đeo ba lô. Trinh từ thang máy bước ra.",
+        "sec": 1.5
+      },
+      {
+        "id": "t04",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh Kiên? Hôm nay anh nghỉ phép mà?",
+        "expression": {
+          "trinh": "surprised",
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "k06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Anh ghé lấy cái sạc thôi. Năm phút là đi liền.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "t05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Nhà anh ở hướng ngược lại mà anh.",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "k07",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Thì… anh đi đường vòng cho mát.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a03",
+        "scene": "S4",
+        "kind": "action",
+        "desc": "Pantry. Kiên pha cà phê. Thẻ tin nhắn: Kiên trả lời nhóm chat lúc 10:15, 11:40, 14:05.",
+        "sec": 1.8
+      },
+      {
+        "id": "n04",
+        "scene": "S4",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Năm phút lấy sạc của tôi kéo dài tới hai giờ chiều.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t06",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh trả lời nhóm chat còn nhanh hơn ngày đi làm.",
+        "expression": {
+          "trinh": "suspicious",
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "k08",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Anh chỉ thả cảm xúc thôi. Đâu phải làm việc.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "t07",
+        "scene": "S4",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh thả kèm ba trang góp ý cho báo cáo của em.",
+        "expression": {
+          "trinh": "annoyed"
+        }
+      },
+      {
+        "id": "k09",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Thì… tiện tay anh sửa luôn.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a04",
+        "scene": "S5",
+        "kind": "action",
+        "desc": "Ba giờ chiều. Phòng họp. Kiên đứng ở góc, ôm laptop. Sếp bước vào.",
+        "sec": 1.4
+      },
+      {
+        "id": "s03",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Kiên? Hôm nay em nghỉ phép cơ mà.",
+        "expression": {
+          "sep": "suspicious",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k10",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ, em chỉ ngồi nghe thôi ạ. Em không nói gì đâu ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s04",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Thế à. Vậy mình bắt đầu nhé.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "n05",
+        "scene": "S5",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tôi không nói gì thật. Trong năm phút đầu.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "k11",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ sếp, số liệu ở slide ba em nghĩ nên sửa lại ạ…",
+        "expression": {
+          "kien": "happy"
+        },
+        "pose": {
+          "kien": "pointing"
+        }
+      },
+      {
+        "id": "s05",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Ừ. Em nói tiếp đi.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "n06",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Năm giờ chiều. Ngày nghỉ phép đầu tiên của tôi kết thúc.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "s06",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "text": "Kiên này, anh xem rồi. Hôm nay em làm đủ tám tiếng.",
+        "expression": {
+          "sep": "neutral",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k12",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… em chỉ ghé lấy cái sạc thôi ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s07",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "text": "Nên anh ghi ngày công nhé. Phép giữ lại cho em.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "k13",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ thật ạ? Em cảm ơn sếp!",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "n07",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tháng sau, tôi lại xin nghỉ phép. Sếp vẫn duyệt ngay.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "n08",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Và tôi lại tiện đường ghé lấy cái sạc.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a05",
+        "scene": "S6",
+        "kind": "action",
+        "desc": "Kiên cắm sạc vào ổ dưới bàn, mở laptop. Sếp mỉm cười đi ngang; kết thúc.",
+        "sec": 1.2
+      }
+    ],
+    "duration": {
+      "minSec": 60,
+      "targetRangeSec": [
+        60,
+        90
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-20T09:48:56.411Z",
+  "requestToken": "cc-ep017-sep-di-cong-tac-20261120",
+  "ideaSource": "user",
+  "title": "Sếp đi công tác",
+  "idea": "Sếp đi công tác ba ngày, dặn có gì sẽ gọi video. Kiên và Trinh thư giãn ở pantry. Sếp bất ngờ gọi video, hai người dựng cảnh bận rộn; nhưng Sếp tưởng camera mình chưa bật, nên cả phòng thấy Sếp ngồi trong khách sạn, TV chiếu phim, tay cầm bánh mì. Im lặng ba giây; Sếp: mạng chỗ anh hơi lag.",
+  "punchlineDirection": "Sếp: hôm nay các em về sớm, cuộc gọi này không ai thấy gì cả. Kiên: tụi em cũng chưa từng ra pantry ạ. Hai bên giữ bí mật cho nhau.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 2 cho EP017. Bối cảnh mới: phòng khách sạn (hotel). Sếp bị lộ lần đầu; không đổi trang phục nhân vật, chỉ thể hiện qua bối cảnh và thẻ chữ.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

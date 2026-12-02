@@ -1,0 +1,65 @@
+{
+  "$comment": "Nội dung social EP008. Đăng thủ công: bản dán và các bước đăng nằm trong bộ delivery (npm run episode:delivery -- EP008). social.md là bản đọc, tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ. Không chế giễu tuổi tác.",
+  "episode": "EP008",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Tin xin lỗi chỉn chu của Sếp kết thúc bằng một mặt cười; hóa ra Sếp cố ý để cả phòng bật cười.",
+    "keepSecret": ["tin xin lỗi của Sếp", "mặt cười cuối tin xin lỗi", "Sếp cố ý"],
+    "allowedPremise": "Sếp nhờ Kiên dạy cách thả cảm xúc trong nhóm chat. Sếp học rất nhanh, thả rất nhiều, và không phải lúc nào cũng đúng chỗ.",
+    "punchlineMustNotAppear": ["xin lỗi", "cố ý", "cười một cái", "cả phòng cười", "dạy lại"],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "title": "Sếp lần đầu học thả cảm xúc 💬❤️ | Hài công sở",
+        "body": "Sếp nhờ Kiên dạy cách thả cảm xúc trong nhóm chat công ty. Sếp học rất nhanh và thả rất nhiều: tim cho tin làm vỡ cốc, mặt cười cho tin báo cáo lỗi… Cả phòng thì cứ thế mà rung điện thoại.\n\nNhóm chat công ty bạn ai \"thả cảm xúc\" vui nhất?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+        "hashtags": ["#haicongso", "#congso", "#nhomchat", "#Shorts"],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP008.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "body": "Trái tim là \"thích\". Mặt cười là \"vui\". Đơn giản mà, đúng không? 💬\nTập mới: sếp học thả cảm xúc.",
+        "hashtags": [],
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "body": "Trinh làm vỡ cốc: sếp thả tim. Báo cáo bị lỗi: sếp thả mặt cười. 💬😶\nKiên chỉ dạy sếp cách thả cảm xúc thôi mà.\n\nTag ngay người hay thả cảm xúc nhất nhóm chat 👇",
+        "hashtags": ["#haicongso", "#congso", "#vanphong", "#hoathinh"],
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP008.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png",
+        "body": "Sếp vừa học xong cách thả cảm xúc.\nĐiện thoại cả phòng bắt đầu rung. 👀\n\nBạn đoán sếp thả tim vào tin nào?",
+        "hashtags": ["#haicongso", "#congso"]
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "body": "Sếp học thả cảm xúc trong nhóm chat 💬❤️",
+        "hashtags": ["#haicongso", "#congso", "#nhomchat", "#hoathinh"],
+        "coverTimestampMs": 14000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png",
+        "body": "Sếp vừa thả tim. Vào tin nhắn nào vậy? 👀",
+        "hashtags": ["#haicongso", "#congso"]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-20T04:43:07.032Z",
+  "requestToken": "cc-ep012-ket-thang-may-voi-sep-20261120",
+  "ideaSource": "user",
+  "title": "Kẹt thang máy với sếp",
+  "idea": "Kiên đi muộn, chạy vội vào thang máy thì Sếp bước vào. Im lặng ngượng ngùng, Kiên cố bắt chuyện. Thang dừng, đèn chớp, Kiên tưởng kẹt nên tranh thủ báo cáo mọi việc trễ hạn, ý tưởng dự án mới, rồi kể sang chuyện nhà. Trinh ở văn phòng nhận tin nhắn \"Anh kẹt thang máy với sếp\".",
+  "punchlineDirection": "Sếp bấm nút tầng 12, thang chạy bình thường: \"Thang không kẹt. Chỉ là chưa ai bấm tầng. Anh đứng nghe vì báo cáo của em hay hơn mọi cuộc họp.\"",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "elevator",
+  "notes": "Người dùng chọn ý tưởng 1 cho EP012. Bối cảnh mới: sảnh tòa nhà (lobby) và trong thang máy (elevator), vẽ cùng phong cách SVG phẳng.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

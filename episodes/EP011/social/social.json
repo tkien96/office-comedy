@@ -1,0 +1,64 @@
+{
+  "$comment": "Nội dung social EP011, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP011). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP011",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Sếp đếm mười hai bản rồi khen Kiên chuẩn bị chu đáo vì cuộc họp đúng mười hai người; Kiên thành người phụ trách máy in.",
+    "keepSecret": ["Sếp khen", "cuộc họp có mười hai người", "Kiên phụ trách máy in"],
+    "allowedPremise": "Máy in đứng im, Kiên bấm In mười hai lần. Nhờ bí kíp của Trinh, máy chạy lại và in liền mười hai bản ngay trước giờ họp.",
+    "punchlineMustNotAppear": ["đúng số người", "chu đáo", "khen", "phụ trách máy in", "mười hai người", "12 người"],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Bấm In 12 lần ngay trước giờ họp 🖨️ | Hài công sở",
+      "body": "Chín giờ họp, tám giờ năm mươi Kiên mới in hợp đồng. Máy in đứng im, Kiên bấm In… mười hai lần. Trinh có bí kíp làm máy chạy lại, và máy chạy thật. Chạy luôn mười hai bản.\n\nMáy in công ty bạn có “bí kíp” riêng không?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": ["#haicongso", "#congso", "#vanphong", "#hoathinh"]
+    },
+    "teaser": {
+      "body": "Máy in không chạy. Kiên bấm In thêm… mười một lần. 🖨️\nVà sếp đang tới.\n\nBạn đoán chuyện gì xảy ra?",
+      "hashtags": ["#haicongso", "#congso"]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": ["#Shorts"],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP011.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP011.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 38000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-19T08:48:37.371Z",
+  "requestToken": "cc-9c604d57-f328-4288-a4e1-730fa8dd0004",
+  "ideaSource": "user",
+  "title": "Sếp học thả cảm xúc",
+  "idea": "Sếp nhờ Kiên dạy cách thả cảm xúc trong nhóm chat công ty. Kiên dạy tận tình. Sếp hào hứng thả tim, thả mặt cười vào mọi tin nhắn, kể cả tin Trinh lỡ làm vỡ cốc và tin báo cáo bị lỗi của Kiên. Kiên và Trinh hốt hoảng.",
+  "punchlineDirection": "Sếp hiểu ra, gửi tin xin lỗi cả nhóm rất chỉn chu, kèm mặt cười ở cuối. Hóa ra Sếp cố ý, để cả phòng bật cười.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Hài nhẹ về khoảng cách công nghệ, không chế giễu tuổi tác. Sếp ham học, học nhanh, điềm tĩnh và đáng mến; câu chốt để Sếp thắng một cách dễ thương.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

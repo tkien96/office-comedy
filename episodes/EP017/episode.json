@@ -1,0 +1,56 @@
+{
+  "id": "EP017",
+  "title": "Sếp đi công tác",
+  "contentVersion": 1,
+  "contentHash": "6edb42bae7a5cf3a642c35de2e46d6a62101341e2cc8832c06051c2f115c855e",
+  "createdAt": "2026-11-20T09:48:56.369Z",
+  "duration": {
+    "contentEndSec": 68.9,
+    "videoSec": 68.907,
+    "durationInFrames": 2067,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP017",
+    "episodeJson": "episodes/EP017/episode.json",
+    "episodeLock": "episodes/EP017/.lock",
+    "scriptDir": "episodes/EP017/script",
+    "script": "episodes/EP017/script/script.json",
+    "scriptMd": "episodes/EP017/script/script.md",
+    "timeline": "episodes/EP017/script/timeline.json",
+    "audioDir": "episodes/EP017/audio",
+    "preview": "episodes/EP017/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP017/audio/lines",
+    "assetsDir": "episodes/EP017/assets",
+    "exportsDir": "episodes/EP017/exports",
+    "video": "episodes/EP017/exports/EP017.mp4",
+    "captions": "episodes/EP017/exports/EP017.srt",
+    "thumbnailsDir": "episodes/EP017/thumbnails",
+    "thumbnail9x16": "episodes/EP017/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP017/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP017/social",
+    "social": "episodes/EP017/social/social.json",
+    "reportsDir": "episodes/EP017/reports",
+    "qaReport": "episodes/EP017/reports/qa-report.md",
+    "captionsQc": "episodes/EP017/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP017/delivery",
+    "publicAudio": "public/audio/episodes/EP017/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "6415fb6d03ce4e1c3afc3496060e0e95f9c5cbb643013297c43ea6c1ef2dd854",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep017-staging.ts",
+    "stagingHash": "e9b5e4b9bd4402410b89849d696607dc6afacfcfb65074adcb77a5167e301842",
+    "thumbnailDesignHash": "ac5a253c015c47b08bdbcb23689efc2907a7739ff85dfc1f6f7f34a59007eb01"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-20",
+      "tool": "npm run episode:verify -- EP017",
+      "result": "10/10 đạt",
+      "videoSha256": "c61289a07d864047d0e8792d6e529150234eb127c8fdff963b88582afeb19d8c"
+    }
+  }
+}

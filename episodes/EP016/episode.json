@@ -1,0 +1,56 @@
+{
+  "id": "EP016",
+  "title": "Khách hàng khó tính",
+  "contentVersion": 1,
+  "contentHash": "fb5c3792c7ee3bf834f3d1aa7147b30e23046064d97b9dd3a655cdbddad37d29",
+  "createdAt": "2026-11-20T09:23:37.816Z",
+  "duration": {
+    "contentEndSec": 83.36,
+    "videoSec": 83.371,
+    "durationInFrames": 2501,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP016",
+    "episodeJson": "episodes/EP016/episode.json",
+    "episodeLock": "episodes/EP016/.lock",
+    "scriptDir": "episodes/EP016/script",
+    "script": "episodes/EP016/script/script.json",
+    "scriptMd": "episodes/EP016/script/script.md",
+    "timeline": "episodes/EP016/script/timeline.json",
+    "audioDir": "episodes/EP016/audio",
+    "preview": "episodes/EP016/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP016/audio/lines",
+    "assetsDir": "episodes/EP016/assets",
+    "exportsDir": "episodes/EP016/exports",
+    "video": "episodes/EP016/exports/EP016.mp4",
+    "captions": "episodes/EP016/exports/EP016.srt",
+    "thumbnailsDir": "episodes/EP016/thumbnails",
+    "thumbnail9x16": "episodes/EP016/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP016/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP016/social",
+    "social": "episodes/EP016/social/social.json",
+    "reportsDir": "episodes/EP016/reports",
+    "qaReport": "episodes/EP016/reports/qa-report.md",
+    "captionsQc": "episodes/EP016/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP016/delivery",
+    "publicAudio": "public/audio/episodes/EP016/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "76c1b3bc4306c43734a3980dd5dfeee7f381f030c012a63a504b32690e3b3605",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep016-staging.ts",
+    "stagingHash": "55dfec7440b817f4df41033b33710e5b92d1c7c00ef320532bad24ffdcf775ea",
+    "thumbnailDesignHash": "44c0aaa163ebb3624989b197d445888bd9d117b0fe31f1a012fb3f5c28651100"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-20",
+      "tool": "npm run episode:verify -- EP016",
+      "result": "10/10 đạt",
+      "videoSha256": "3160601a36f73eb1635c5a8f87f1507f598287352584a1af7b4bf356c2e3836c"
+    }
+  }
+}

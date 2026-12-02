@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-25T04:36:48.913Z",
+  "requestToken": "cc-ep020-o-cam-cuoi-cung-20261125",
+  "ideaSource": "user",
+  "title": "Ổ cắm cuối cùng",
+  "idea": "Phòng sửa điện, chỉ còn một ổ cắm dưới bàn Kiên. Trinh mang bánh xin cắm sạc; Kiên lần đầu thấy mình có quyền lực, lập lịch sạc 15 phút một lượt. Laptop Sếp hết pin giữa buổi thuyết trình; Sếp đứng xếp hàng sau Trinh đúng theo lịch, Kiên toát mồ hôi.",
+  "punchlineDirection": "Sếp: lịch này hay đấy, từ mai em lập lịch họp cho cả phòng nhé. Lời dẫn: tôi có quyền lực đúng một buổi chiều, phần thưởng là thêm một việc.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 3 (lần đề xuất EP018) cho EP020. Dùng lại bối cảnh có sẵn: văn phòng, pantry, phòng họp.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-25T04:22:14.029Z",
+  "requestToken": "cc-ep019-dien-tap-phong-chay-20261125",
+  "ideaSource": "user",
+  "title": "Diễn tập phòng cháy",
+  "idea": "Công ty diễn tập phòng cháy, Sếp giao Kiên làm đội trưởng thoát hiểm. Kiên tập dượt rất nghiêm túc: không đi thang máy, không mang đồ. Chuông vang, Kiên theo phản xạ ôm chậu cây của Sếp (EP013) chạy xuống 12 tầng thang bộ (EP012). Ban an toàn đếm: đủ người, dư một cái cây.",
+  "punchlineDirection": "Sếp cảm động: lần đầu có người cứu cái cây chứ không phải giết nó. Ban an toàn chấm phòng Kiên điểm thấp nhất vì đội trưởng mang vật cản lối thoát hiểm.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 2 (lần đề xuất EP018) cho EP019. Bối cảnh mới: cầu thang bộ (stairwell). Đạo cụ mới dùng chung: ôm chậu cây (carry plant).",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

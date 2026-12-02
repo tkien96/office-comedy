@@ -32,7 +32,7 @@ const SETTINGS: VoiceSettings = {
   crossfade_p: 0.0,
   apply_watermark: false,
 };
-const EXPECTED_GENDER: Record<string, string> = { narrator: "male", kien: "male", trinh: "female", sep: "male" };
+const EXPECTED_GENDER: Record<string, string> = { narrator: "male", kien: "male", trinh: "female", sep: "male", hanh: "female" };
 
 const dryRun = process.argv.includes("--dry-run");
 const casting = JSON.parse(readFileSync("config/casting.json", "utf8")) as Casting;

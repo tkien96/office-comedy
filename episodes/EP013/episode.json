@@ -1,0 +1,56 @@
+{
+  "id": "EP013",
+  "title": "Cây cảnh của phòng",
+  "contentVersion": 1,
+  "contentHash": "3f4c18e35aa0a3563b0fc8ec3774b488c7ef8287d4f6f1c290c6374af86d8f7c",
+  "createdAt": "2026-11-20T07:48:44.612Z",
+  "duration": {
+    "contentEndSec": 87.89,
+    "videoSec": 87.915,
+    "durationInFrames": 2637,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP013",
+    "episodeJson": "episodes/EP013/episode.json",
+    "episodeLock": "episodes/EP013/.lock",
+    "scriptDir": "episodes/EP013/script",
+    "script": "episodes/EP013/script/script.json",
+    "scriptMd": "episodes/EP013/script/script.md",
+    "timeline": "episodes/EP013/script/timeline.json",
+    "audioDir": "episodes/EP013/audio",
+    "preview": "episodes/EP013/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP013/audio/lines",
+    "assetsDir": "episodes/EP013/assets",
+    "exportsDir": "episodes/EP013/exports",
+    "video": "episodes/EP013/exports/EP013.mp4",
+    "captions": "episodes/EP013/exports/EP013.srt",
+    "thumbnailsDir": "episodes/EP013/thumbnails",
+    "thumbnail9x16": "episodes/EP013/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP013/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP013/social",
+    "social": "episodes/EP013/social/social.json",
+    "reportsDir": "episodes/EP013/reports",
+    "qaReport": "episodes/EP013/reports/qa-report.md",
+    "captionsQc": "episodes/EP013/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP013/delivery",
+    "publicAudio": "public/audio/episodes/EP013/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "79a5e10c01239a3f242835721c3564a0bef10c5ae134a821bf818bc163ef707f",
+    "sharedAssetsHash": "738474e3b0de0c722f1153982251e10e5d73ef5cc2f0f3560f42a53a2cfb6641",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep013-staging.ts",
+    "stagingHash": "2be2c3ae3902be18da6e9731116f7d316c59340df2d4dc90126d927030b8e71d",
+    "thumbnailDesignHash": "f7bd6d2bcb6cc1f67c51ca034ab04f190387dfbad43dd99e55a67d96e45f19c6"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-20",
+      "tool": "npm run episode:verify -- EP013",
+      "result": "10/10 đạt",
+      "videoSha256": "4c6a67138c769d858dc51e7fe7fdda330b86853f267203c24527cf6d9f955846"
+    }
+  }
+}

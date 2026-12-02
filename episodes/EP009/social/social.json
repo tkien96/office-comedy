@@ -1,0 +1,65 @@
+{
+  "$comment": "Nội dung social EP009. Đăng thủ công: bản dán và các bước đăng nằm trong bộ delivery (npm run episode:delivery -- EP009). social.md là bản đọc, tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP009",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Phiếu 5 sao nộp lúc 23 giờ 40 nên Sếp hiểu ra không ai thích tăng ca; Sếp bỏ tăng ca buổi tối và tuyên dương Kiên là người tăng ca cuối cùng.",
+    "keepSecret": ["giờ nộp phiếu 23:40", "bỏ tăng ca buổi tối", "người tăng ca cuối cùng", "Sếp đã biết"],
+    "allowedPremise": "Phiếu khảo sát ẩn danh có đúng một người chấm 5 sao cho việc tăng ca. Sếp muốn tìm người đó để tuyên dương, còn người đó thì chỉ mong không ai biết.",
+    "punchlineMustNotAppear": ["23:40", "23 giờ", "nửa đêm", "bỏ tăng ca", "cuối cùng", "trà sữa"],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "title": "Ai chấm 5 sao cho tăng ca? 🤫 | Hài công sở",
+        "body": "Công ty gửi phiếu khảo sát ẩn danh. Cả phòng chấm tăng ca thấp tè, riêng một phiếu chấm hẳn 5 sao. Sếp rất bất ngờ và muốn tìm người đó để tuyên dương. Còn Kiên thì chỉ mong đừng ai biết.\n\nNếu là bạn, bạn có dám chấm thật trong phiếu khảo sát ẩn danh không?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+        "hashtags": ["#haicongso", "#congso", "#tangca", "#Shorts"],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP009.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "body": "Khảo sát ẩn danh, câu 7: \"Bạn hài lòng với việc tăng ca?\" 🤔\nCó đúng một người chấm 5 sao. Tập mới: ai đây?",
+        "hashtags": [],
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "body": "Khảo sát ẩn danh. Tăng ca: cả phòng chấm 1 sao. Riêng một phiếu chấm 5 sao. 😶\nSếp muốn tuyên dương. Người chấm thì muốn biến mất.\n\nTag ngay đồng nghiệp hay \"cả nể\" nhất phòng 👇",
+        "hashtags": ["#haicongso", "#congso", "#vanphong", "#hoathinh"],
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP009.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png",
+        "body": "Có một người chấm 5 sao cho việc tăng ca.\nSếp đang đi tìm để tuyên dương. 👀\n\nBạn đoán là ai?",
+        "hashtags": ["#haicongso", "#congso"]
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "body": "Ai chấm 5 sao cho tăng ca vậy? 🤫",
+        "hashtags": ["#haicongso", "#congso", "#tangca", "#hoathinh"],
+        "coverTimestampMs": 30000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png",
+        "body": "Tăng ca: 5 sao? Sếp muốn tuyên dương người này. 👀",
+        "hashtags": ["#haicongso", "#congso"]
+      }
+    }
+  }
+}

@@ -26,6 +26,8 @@ export type Manifest = {
     thumbnailDesignHash?: string | null;
   };
   checks: Record<string, unknown>;
+  /** Set by hand when the user has posted the episode (posting itself is manual). */
+  published?: { at: string; by: string };
 };
 
 const stable = (v: unknown): unknown =>
@@ -100,6 +102,49 @@ export const socialPostKeys = (social: SocialDoc | null) =>
       .map(([k]) => `${p}.${k}`),
   );
 
+// Shared social copy (2026-11-20). social.json may hold one text for all
+// platforms in `shared.<post>` (video / teaser): { title?, body?, hashtags? }.
+// A platform post that leaves out a text field takes it from `shared`; a post
+// that sets the field keeps its own text (override). `extraHashtags` on a post
+// is appended to the shared hashtags (e.g. #Shorts on YouTube). Only YouTube's
+// video post has a title slot. Files without `shared` resolve unchanged.
+
+export const TEXT_FIELDS = ["title", "body", "hashtags"] as const;
+export type TextField = (typeof TEXT_FIELDS)[number];
+/** Posts whose platform has a separate title field. */
+export const TITLE_POSTS = new Set(["youtube.video"]);
+
+export type SharedText = { title?: string; body?: string; hashtags?: string[] };
+
+export const sharedOf = (social: SocialDoc | null, name: string): SharedText | null => {
+  const s = (social?.shared as Record<string, unknown> | undefined)?.[name];
+  return s && typeof s === "object" && !Array.isArray(s) ? (s as SharedText) : null;
+};
+
+/** Text fields of a post that come from `shared` (not set on the post itself). */
+export const inheritedFields = (social: SocialDoc, key: string): TextField[] => {
+  const [p, name] = key.split(".");
+  const post = social.platforms[p]?.[name] as Record<string, unknown> | undefined;
+  const sh = sharedOf(social, name);
+  if (!post || !sh) return [];
+  return TEXT_FIELDS.filter((f) => post[f] === undefined && sh[f] !== undefined && (f !== "title" || TITLE_POSTS.has(key)));
+};
+
+/** The post as it is published: own fields, plus shared text where the post has none. */
+export const resolvePost = (social: SocialDoc, key: string): Record<string, unknown> => {
+  const [p, name] = key.split(".");
+  const post = social.platforms[p][name] as Record<string, unknown>;
+  const sh = sharedOf(social, name);
+  if (!sh) return post;
+  const out: Record<string, unknown> = { ...post };
+  const inh = inheritedFields(social, key);
+  if (inh.includes("title")) out.title = sh.title;
+  if (inh.includes("body")) out.body = sh.body;
+  if (inh.includes("hashtags")) out.hashtags = [...(sh.hashtags ?? []), ...((post.extraHashtags as string[] | undefined) ?? [])].filter((h, i, a) => a.indexOf(h) === i);
+  delete out.extraHashtags;
+  return out;
+};
+
 /** Current hashes of every product of an episode. */
 export const currentHashes = (P: EpisodePaths) => {
   const social = readSocial(P);
@@ -111,10 +156,7 @@ export const currentHashes = (P: EpisodePaths) => {
     thumbnail9x16: hashFile(P.thumbnail9x16),
     teaser1x1: hashFile(P.teaser1x1),
     social: Object.fromEntries(
-      socialPostKeys(social).map((k) => {
-        const [p, post] = k.split(".");
-        return [k, hashJson(social!.platforms[p][post])];
-      }),
+      socialPostKeys(social).map((k) => [k, hashJson(resolvePost(social!, k))]),
     ) as Record<string, string>,
   };
 };

@@ -1,0 +1,84 @@
+{
+  "$comment": "Nội dung social EP021, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP021). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP021",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Năm giờ năm mươi lăm, Sếp hỏi Kiên có muốn về sớm không; Kiên buột miệng \"Dạ có!\" và thua cược: nhịn được chín việc, không nhịn được một lần về sớm.",
+    "keepSecret": [
+      "Sếp cho về sớm",
+      "Kiên buột miệng nói dạ",
+      "Kiên thua cược"
+    ],
+    "allowedPremise": "Trinh thách Kiên nhịn chữ \"dạ\" cả ngày, cược trà sữa một tuần. Kiên né bằng đủ cách: chắc chắn rồi ạ, em xin nhận, gật đầu, giơ ngón cái. Và nhận liền chín việc.",
+    "punchlineMustNotAppear": [
+      "về sớm",
+      "dạ có",
+      "thua cược",
+      "Kiên bao",
+      "nhịn không được"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Một ngày không nói \"dạ\" 🤐 | Hài công sở",
+      "body": "Trinh thách Kiên nhịn chữ \"dạ\" tới sáu giờ chiều. Cược: trà sữa một tuần. Kiên tự tin lắm, và né được thật: \"Chắc chắn rồi ạ\", \"Em xin nhận ạ\", gật đầu, giơ ngón cái. Tới trưa, Kiên đã nhận chín việc. Không một chữ \"dạ\".\n\nBạn nói chữ \"dạ\" bao nhiêu lần một ngày?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Thử thách: cả ngày không nói chữ \"dạ\". 🤐\nKết quả buổi sáng: chín việc đã nhận, không chữ \"dạ\" nào.\n\nBạn trụ được tới mấy giờ?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP021.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP021.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 30000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

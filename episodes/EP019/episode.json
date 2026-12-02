@@ -1,0 +1,56 @@
+{
+  "id": "EP019",
+  "title": "Diễn tập phòng cháy",
+  "contentVersion": 1,
+  "contentHash": "5c4d02695b08f56fae41f310d0e039aac620370dd969afc004958572f5f0a00a",
+  "createdAt": "2026-11-25T04:22:13.984Z",
+  "duration": {
+    "contentEndSec": 71.02,
+    "videoSec": 71.04,
+    "durationInFrames": 2131,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP019",
+    "episodeJson": "episodes/EP019/episode.json",
+    "episodeLock": "episodes/EP019/.lock",
+    "scriptDir": "episodes/EP019/script",
+    "script": "episodes/EP019/script/script.json",
+    "scriptMd": "episodes/EP019/script/script.md",
+    "timeline": "episodes/EP019/script/timeline.json",
+    "audioDir": "episodes/EP019/audio",
+    "preview": "episodes/EP019/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP019/audio/lines",
+    "assetsDir": "episodes/EP019/assets",
+    "exportsDir": "episodes/EP019/exports",
+    "video": "episodes/EP019/exports/EP019.mp4",
+    "captions": "episodes/EP019/exports/EP019.srt",
+    "thumbnailsDir": "episodes/EP019/thumbnails",
+    "thumbnail9x16": "episodes/EP019/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP019/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP019/social",
+    "social": "episodes/EP019/social/social.json",
+    "reportsDir": "episodes/EP019/reports",
+    "qaReport": "episodes/EP019/reports/qa-report.md",
+    "captionsQc": "episodes/EP019/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP019/delivery",
+    "publicAudio": "public/audio/episodes/EP019/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "193b670b35f31f0ab3cd2f45ed51d2c24f3ea0ed47d31fdca3294c4ccec91d86",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep019-staging.ts",
+    "stagingHash": "8d6d694233e4250f8a05b3bdefeed69a4d9537d5f09e8d496119cb44689fd250",
+    "thumbnailDesignHash": "7e8491ac8c8f13567124e9af3568f6df863f5f7f154c861fa35161f7f2fef0c1"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-25",
+      "tool": "npm run episode:verify -- EP019",
+      "result": "10/10 đạt",
+      "videoSha256": "568ea1824cb09d9f3726cb978ad8fff80c37e97da0ea7080c37f5d569e68dff4"
+    }
+  }
+}

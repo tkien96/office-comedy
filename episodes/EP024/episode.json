@@ -1,0 +1,56 @@
+{
+  "id": "EP024",
+  "title": "Mất wifi",
+  "contentVersion": 1,
+  "contentHash": "5020c4ef90dd9068019dd3e0bf1a45d3513f00c78fd1342f1803a1974fc39b49",
+  "createdAt": "2026-12-01T10:16:59.130Z",
+  "duration": {
+    "contentEndSec": 74.16,
+    "videoSec": 74.176,
+    "durationInFrames": 2225,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP024",
+    "episodeJson": "episodes/EP024/episode.json",
+    "episodeLock": "episodes/EP024/.lock",
+    "scriptDir": "episodes/EP024/script",
+    "script": "episodes/EP024/script/script.json",
+    "scriptMd": "episodes/EP024/script/script.md",
+    "timeline": "episodes/EP024/script/timeline.json",
+    "audioDir": "episodes/EP024/audio",
+    "preview": "episodes/EP024/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP024/audio/lines",
+    "assetsDir": "episodes/EP024/assets",
+    "exportsDir": "episodes/EP024/exports",
+    "video": "episodes/EP024/exports/EP024.mp4",
+    "captions": "episodes/EP024/exports/EP024.srt",
+    "thumbnailsDir": "episodes/EP024/thumbnails",
+    "thumbnail9x16": "episodes/EP024/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP024/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP024/social",
+    "social": "episodes/EP024/social/social.json",
+    "reportsDir": "episodes/EP024/reports",
+    "qaReport": "episodes/EP024/reports/qa-report.md",
+    "captionsQc": "episodes/EP024/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP024/delivery",
+    "publicAudio": "public/audio/episodes/EP024/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "fc135e2669c1c7bd8e3027afe2a860f21d59f57e4a0a71e3c8447a4056844c2d",
+    "sharedAssetsHash": "193b670b35f31f0ab3cd2f45ed51d2c24f3ea0ed47d31fdca3294c4ccec91d86",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep024-staging.ts",
+    "stagingHash": "e9a40db5f38bd0a72989b35d78a198b3fc86c7101a4cd48b9b4817fdc505de92",
+    "thumbnailDesignHash": "95e96af4511b894066f99711849ee45826a85572e7b66dbd718f5a96298633a0"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-12-01",
+      "tool": "npm run episode:verify -- EP024",
+      "result": "10/10 đạt",
+      "videoSha256": "c3e7839a07468f8561e602bd7953bb5a97d4974686eaf32fce7dd18159f05278"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "$comment": "Nội dung social EP007. Đăng thủ công: bản dán và các bước đăng nằm trong bộ delivery (npm run episode:delivery -- EP007). social.md là bản đọc, tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP007",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Hôm nay là sinh nhật Kiên, không phải Sếp; Trinh và Sếp bày ra trò \"sinh nhật Sếp\" để Kiên tự mua bánh, cắm nến và bưng ra cho chính mình. Tấm thiệp là cả phòng viết cho Kiên.",
+    "keepSecret": ["sinh nhật Kiên", "Sếp sinh nhật tháng Ba", "Kiên tự chuẩn bị bánh cho mình", "thiệp viết cho Kiên"],
+    "allowedPremise": "Trinh rủ Kiên lén tổ chức sinh nhật bất ngờ cho Sếp. Kiên phải giấu bánh, giấu thiệp và bịa cả một cuộc họp khẩn để giữ bí mật.",
+    "punchlineMustNotAppear": ["sinh nhật kiên", "sinh nhật em", "tháng ba", "cho chính mình", "tự tổ chức", "viết cho anh"],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "title": "Tổ chức sinh nhật bất ngờ cho sếp 🎂🤫 | Hài công sở",
+        "body": "Trinh giao cho Kiên nhiệm vụ tuyệt mật: lo bánh kem cho sinh nhật bất ngờ của sếp. Giấu bánh, giấu thiệp, bịa cả một cuộc họp khẩn… Kiên làm hết, chỉ để giữ bí mật tới năm giờ.\n\nBạn đã bao giờ tổ chức sinh nhật bất ngờ ở công ty chưa?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+        "hashtags": ["#haicongso", "#congso", "#sinhnhat", "#Shorts"],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP007.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "body": "Kế hoạch sinh nhật bất ngờ ở văn phòng: khó nhất là giữ bí mật. 🎂🤫\nTập mới của Kiên kể chuyện đó.",
+        "hashtags": [],
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "body": "Giấu bánh sau lưng. Nhét thiệp vào áo. Bịa cả cuộc họp khẩn. 🎂🤫\nTất cả vì một bữa sinh nhật bất ngờ ở công ty.\n\nTag ngay đồng nghiệp hay lên kế hoạch \"bí mật\" 👇",
+        "hashtags": ["#haicongso", "#congso", "#vanphong", "#hoathinh"],
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP007.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png",
+        "body": "Kiên đang giấu bánh kem sau lưng.\nVà sếp vừa bước vào pantry. 👀\n\nBạn đoán kế hoạch có giữ được tới năm giờ không?",
+        "hashtags": ["#haicongso", "#congso"]
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "body": "Tổ chức sinh nhật bất ngờ ở công ty 🎂🤫 ai mới là người bất ngờ?",
+        "hashtags": ["#haicongso", "#congso", "#sinhnhat", "#hoathinh"],
+        "coverTimestampMs": 13000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png",
+        "body": "Kế hoạch bí mật. Ai mới là người bất ngờ? 👀",
+        "hashtags": ["#haicongso", "#congso"]
+      }
+    }
+  }
+}

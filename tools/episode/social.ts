@@ -1,5 +1,5 @@
 import { existsSync, readFileSync } from "node:fs";
-import { hashJson, readSocial, socialPostKeys, type SocialDoc } from "./manifest.ts";
+import { hashJson, inheritedFields, readSocial, resolvePost, sharedOf, socialPostKeys, type SocialDoc } from "./manifest.ts";
 import type { EpisodePaths } from "./paths.ts";
 
 // Social copy helpers. social.json is the source; social.md is a readable
@@ -43,8 +43,7 @@ export const checkSocial = (social: SocialDoc): SocialFinding[] => {
   const out: SocialFinding[] = [];
   const guard = ((social.spoilerGuard as { punchlineMustNotAppear?: string[] })?.punchlineMustNotAppear ?? []).map((s) => s.toLowerCase());
   for (const key of socialPostKeys(social)) {
-    const [pl, name] = key.split(".");
-    const p = social.platforms[pl][name] as Post;
+    const p = resolvePost(social, key) as Post;
     const text = [p.title ?? "", pasteText(p)].join("\n");
     const lim = LIMITS[key];
     const len = (s: string) => [...s].length;
@@ -67,9 +66,14 @@ const POST_LABEL: Record<string, string> = { video: "Video", teaser: "Bài nhá 
 /** Per-platform Markdown (also used for delivery/<platform>.md). */
 export const platformMd = (social: SocialDoc, platform: string, opts: { mapPath?: (p: string) => string } = {}) => {
   const mp = opts.mapPath ?? ((p: string) => p);
-  const posts = Object.entries(social.platforms[platform] ?? {}).filter(([, v]) => v && typeof v === "object" && !Array.isArray(v)) as [string, Post][];
-  const parts = posts.map(([name, p]) => {
+  const names = Object.entries(social.platforms[platform] ?? {})
+    .filter(([, v]) => v && typeof v === "object" && !Array.isArray(v))
+    .map(([name]) => name);
+  const parts = names.map((name) => {
     const key = `${platform}.${name}`;
+    const p = resolvePost(social, key) as Post;
+    const inh = inheritedFields(social, key);
+    const FIELD_VN: Record<string, string> = { title: "tiêu đề", body: "nội dung", hashtags: "hashtag" };
     const media = [p.thumbnail && `ảnh bìa \`${mp(p.thumbnail)}\``, p.coverImage && `ảnh bìa \`${mp(p.coverImage)}\``, p.image && `ảnh \`${mp(p.image)}\``, p.captionsFile && `phụ đề \`${mp(p.captionsFile)}\``]
       .filter(Boolean)
       .join(" · ");
@@ -80,6 +84,7 @@ export const platformMd = (social: SocialDoc, platform: string, opts: { mapPath?
       media ? `- Media: ${media}` : null,
       p.coverTimestampMs !== undefined ? `- Khung bìa gợi ý: ${(p.coverTimestampMs / 1000).toFixed(1)} s` : null,
       p.note ? `- Ghi chú: ${p.note}` : null,
+      inh.length ? `- Dùng chung (\`shared.${name}\`): ${inh.map((f) => FIELD_VN[f]).join(", ")}` : null,
       LIMITS[key] ? `- Giới hạn: ${LIMITS[key].note}` : null,
       `- Hash nội dung: \`${hashJson(p).slice(0, 16)}\``,
       "",
@@ -111,7 +116,33 @@ Tạo từ \`social/social.json\` bằng \`npm run episode:social -- ${P.id}\`. 
 - Được dùng: ${g?.allowedPremise ?? "—"}
 - ${g?.note ?? ""}
 
-${Object.keys(social.platforms).map((p) => platformMd(social, p)).join("\n")}`;
+${sharedMd(social)}${Object.keys(social.platforms).map((p) => platformMd(social, p)).join("\n")}`;
+};
+
+/** "Nội dung dùng chung" section (empty when social.json has no `shared`). */
+const sharedMd = (social: SocialDoc) => {
+  const names = Object.keys((social.shared as Record<string, unknown> | undefined) ?? {}).filter((n) => sharedOf(social, n));
+  if (!names.length) return "";
+  const blocks = names.map((n) => {
+    const s = sharedOf(social, n)!;
+    const users = socialPostKeys(social).filter((k) => k.endsWith(`.${n}`) && inheritedFields(social, k).length);
+    return [
+      `### ${POST_LABEL[n] ?? n} · \`shared.${n}\``,
+      "",
+      `- Dùng cho: ${users.length ? users.map((k) => `\`${k}\``).join(", ") : "(chưa bài nào)"}`,
+      "",
+      s.title !== undefined ? `**Tiêu đề** (chỉ YouTube có ô tiêu đề)\n\n\`\`\`text\n${s.title}\n\`\`\`\n` : null,
+      "**Nội dung**",
+      "",
+      "```text",
+      pasteText(s),
+      "```",
+      "",
+    ]
+      .filter((x) => x !== null)
+      .join("\n");
+  });
+  return `## Nội dung dùng chung\n\n${blocks.join("\n")}\n`;
 };
 
 export const socialMdPath = (P: EpisodePaths) => `${P.socialDir}/social.md`;

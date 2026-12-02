@@ -1,0 +1,446 @@
+{
+  "$comment": "Dữ liệu kịch bản EP020 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian. Ổ cắm, lịch sạc và pin thể hiện bằng thẻ chữ. Sếp tôn trọng lịch của Kiên, không lạm quyền; câu chốt thưởng thêm việc.",
+  "id": "EP020",
+  "title": "Ổ cắm cuối cùng",
+  "logline": "Phòng sửa điện, chỉ còn một ổ cắm dưới bàn Kiên. Kiên lần đầu có quyền lực: lập lịch sạc từng mười lăm phút. Rồi laptop của Sếp hết pin.",
+  "creative": {
+    "premise": "Kiên giữ ổ cắm duy nhất của phòng, lập lịch sạc ưu tiên mình; Sếp hết pin và đứng xếp hàng đúng theo lịch.",
+    "punchline": "Sếp khen lịch rõ ràng, công bằng và giao Kiên lập lịch họp cho cả phòng: quyền lực đúng một buổi chiều, phần thưởng là thêm một việc."
+  },
+  "fps": 30,
+  "timing": {
+    "turnGapSec": 0.22,
+    "sameTurnGapSec": 0.2,
+    "leadInSec": 0.25
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "title": "Một ổ cắm",
+      "location": "office",
+      "speakers": [
+        "kien",
+        "trinh"
+      ],
+      "note": "Văn phòng."
+    },
+    {
+      "id": "S2",
+      "title": "Thương lượng",
+      "location": "office",
+      "speakers": [
+        "kien",
+        "trinh"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Lịch sạc",
+      "location": "pantry",
+      "speakers": [
+        "kien",
+        "trinh"
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Pin 0%",
+      "location": "meeting",
+      "speakers": [
+        "kien",
+        "sep"
+      ],
+      "note": "Phòng họp."
+    },
+    {
+      "id": "S5",
+      "title": "Xếp hàng",
+      "location": "office",
+      "speakers": [
+        "kien",
+        "sep"
+      ],
+      "note": "Trinh có mặt, không thoại."
+    },
+    {
+      "id": "S6",
+      "title": "Phần thưởng",
+      "location": "office",
+      "speakers": [
+        "kien",
+        "sep"
+      ],
+      "note": "Lời dẫn chốt là của Kiên."
+    }
+  ],
+  "beats": [
+    {
+      "id": "n01",
+      "scene": "S1",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Chiều thứ Ba, phòng tôi sửa điện.",
+      "visual": "Văn phòng. Kiên và Trinh ngồi ở bàn.",
+      "expression": {
+        "kien": "neutral"
+      }
+    },
+    {
+      "id": "a01",
+      "scene": "S1",
+      "kind": "action",
+      "desc": "Thẻ thông báo: Phòng đang sửa điện. Ổ cắm còn hoạt động: 1. Vị trí: dưới bàn Kiên.",
+      "sec": 1.6
+    },
+    {
+      "id": "t01",
+      "scene": "S1",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Anh ơi, cả phòng chỉ còn đúng một ổ cắm thôi đó.",
+      "expression": {
+        "trinh": "surprised",
+        "kien": "neutral"
+      }
+    },
+    {
+      "id": "k01",
+      "scene": "S1",
+      "kind": "line",
+      "role": "kien",
+      "text": "Ở đâu vậy em?",
+      "expression": {
+        "kien": "neutral"
+      }
+    },
+    {
+      "id": "t02",
+      "scene": "S1",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Dưới bàn anh.",
+      "expression": {
+        "trinh": "neutral"
+      }
+    },
+    {
+      "id": "n02",
+      "scene": "S1",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Lần đầu tiên, tôi nắm giữ tài nguyên quý nhất phòng.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "a02",
+      "scene": "S2",
+      "kind": "action",
+      "desc": "Trinh đặt hộp bánh lên bàn Kiên, mỉm cười.",
+      "sec": 1.4
+    },
+    {
+      "id": "t03",
+      "scene": "S2",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Anh Kiên, bánh nè. Cho em cắm sạc chút nha.",
+      "expression": {
+        "trinh": "happy",
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "k02",
+      "scene": "S2",
+      "kind": "line",
+      "role": "kien",
+      "text": "Máy em còn bao nhiêu phần trăm?",
+      "expression": {
+        "kien": "suspicious"
+      }
+    },
+    {
+      "id": "t04",
+      "scene": "S2",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Ba phần trăm. Em đang cầu nguyện.",
+      "expression": {
+        "trinh": "embarrassed"
+      }
+    },
+    {
+      "id": "k03",
+      "scene": "S2",
+      "kind": "line",
+      "role": "kien",
+      "text": "Để anh xem lịch đã.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "n03",
+      "scene": "S2",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Tôi chưa có lịch. Nhưng nói câu đó thấy oai.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "a03",
+      "scene": "S3",
+      "kind": "action",
+      "desc": "Pantry. Thẻ Lịch sạc chia từng 15 phút: 14:00 Trinh, 14:15 Kiên, 14:30 Kiên, 14:45 Kiên.",
+      "sec": 1.8
+    },
+    {
+      "id": "t05",
+      "scene": "S3",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Sao lịch này anh có tới ba lượt vậy?",
+      "expression": {
+        "trinh": "suspicious",
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "k04",
+      "scene": "S3",
+      "kind": "line",
+      "role": "kien",
+      "text": "Chủ ổ cắm được ưu tiên. Quy định đó em.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "t06",
+      "scene": "S3",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Anh lập lịch giỏi vậy sao báo cáo tháng trễ hai ngày?",
+      "expression": {
+        "trinh": "annoyed"
+      }
+    },
+    {
+      "id": "k05",
+      "scene": "S3",
+      "kind": "line",
+      "role": "kien",
+      "text": "Báo cáo đâu có ai mang bánh tới cho anh.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "t07",
+      "scene": "S3",
+      "kind": "line",
+      "role": "trinh",
+      "text": "Vậy muốn thêm lượt thì đổi bằng gì anh?",
+      "expression": {
+        "trinh": "suspicious"
+      }
+    },
+    {
+      "id": "k05b",
+      "scene": "S3",
+      "kind": "line",
+      "role": "kien",
+      "text": "Bánh ngọt mười lăm phút. Bánh mặn ba mươi phút.",
+      "expression": {
+        "kien": "happy",
+        "trinh": "annoyed"
+      }
+    },
+    {
+      "id": "a04",
+      "scene": "S4",
+      "kind": "action",
+      "desc": "Phòng họp. Sếp đang thuyết trình thì laptop tắt phụt. Thẻ: Pin 0%.",
+      "sec": 1.6
+    },
+    {
+      "id": "s01",
+      "scene": "S4",
+      "kind": "line",
+      "role": "sep",
+      "text": "Ơ… máy anh hết pin rồi.",
+      "expression": {
+        "sep": "surprised",
+        "kien": "neutral"
+      }
+    },
+    {
+      "id": "s02",
+      "scene": "S4",
+      "kind": "line",
+      "role": "sep",
+      "text": "Kiên này, ổ cắm còn lại ở đâu nhỉ?",
+      "expression": {
+        "sep": "neutral"
+      }
+    },
+    {
+      "id": "k06",
+      "scene": "S4",
+      "kind": "line",
+      "role": "kien",
+      "text": "Dạ… dưới bàn em ạ.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "s03",
+      "scene": "S4",
+      "kind": "line",
+      "role": "sep",
+      "text": "Thế em xếp lịch cho anh nhé.",
+      "expression": {
+        "sep": "happy",
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "a05",
+      "scene": "S5",
+      "kind": "action",
+      "desc": "Văn phòng. Sếp đứng sau bàn, tay cầm sạc, chờ sau Trinh. Thẻ lịch sạc: 15:00 Trinh, 15:15 Sếp.",
+      "sec": 1.8
+    },
+    {
+      "id": "k07",
+      "scene": "S5",
+      "kind": "line",
+      "role": "kien",
+      "text": "Sếp ơi, sếp cứ cắm trước đi ạ.",
+      "expression": {
+        "kien": "embarrassed",
+        "sep": "neutral"
+      }
+    },
+    {
+      "id": "s04",
+      "scene": "S5",
+      "kind": "line",
+      "role": "sep",
+      "text": "Không được. Lịch là lịch. Anh đợi đến lượt.",
+      "expression": {
+        "sep": "neutral"
+      }
+    },
+    {
+      "id": "n04",
+      "scene": "S5",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Mười lăm phút đó là mười lăm phút dài nhất đời tôi.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "k08",
+      "scene": "S5",
+      "kind": "line",
+      "role": "kien",
+      "text": "Dạ… còn ba phút nữa là đến lượt sếp ạ.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "s05",
+      "scene": "S6",
+      "kind": "line",
+      "role": "sep",
+      "text": "Kiên này, lịch này hay đấy. Rõ ràng, công bằng.",
+      "expression": {
+        "sep": "happy",
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "k09",
+      "scene": "S6",
+      "kind": "line",
+      "role": "kien",
+      "text": "Dạ, em cảm ơn sếp ạ.",
+      "expression": {
+        "kien": "happy"
+      }
+    },
+    {
+      "id": "s06",
+      "scene": "S6",
+      "kind": "line",
+      "role": "sep",
+      "text": "Từ mai em lập lịch họp cho cả phòng nhé.",
+      "expression": {
+        "sep": "happy"
+      }
+    },
+    {
+      "id": "k10",
+      "scene": "S6",
+      "kind": "line",
+      "role": "kien",
+      "text": "Dạ… lịch họp ạ?",
+      "expression": {
+        "kien": "surprised"
+      }
+    },
+    {
+      "id": "s07",
+      "scene": "S6",
+      "kind": "line",
+      "role": "sep",
+      "text": "Ừ. Mười lăm phút một cuộc. Anh thấy hợp lý đấy.",
+      "expression": {
+        "sep": "happy"
+      }
+    },
+    {
+      "id": "n05",
+      "scene": "S6",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Tôi đã có quyền lực đúng một buổi chiều.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "n06",
+      "scene": "S6",
+      "kind": "line",
+      "role": "narrator",
+      "text": "Phần thưởng của tôi là thêm một việc.",
+      "expression": {
+        "kien": "embarrassed"
+      }
+    },
+    {
+      "id": "a06",
+      "scene": "S6",
+      "kind": "action",
+      "desc": "Thẻ: Điện đã có lại, mọi ổ cắm hoạt động. Kiên thở dài; kết thúc.",
+      "sec": 1.4
+    }
+  ],
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

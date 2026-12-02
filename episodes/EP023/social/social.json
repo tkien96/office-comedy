@@ -1,0 +1,86 @@
+{
+  "$comment": "Nội dung social EP023, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP023). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP023",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Sếp tưởng ống bút là bút chung và tưởng KIÊN là tên hãng bút, viết trơn, tìm mua mãi không thấy bán; Sếp nhờ Kiên mua giúp một hộp, Kiên có thêm việc nhập bút cho sếp.",
+    "keepSecret": [
+      "Sếp lấy bút",
+      "tưởng KIÊN là tên hãng bút",
+      "nhập bút cho sếp"
+    ],
+    "allowedPremise": "Bút của Kiên lần lượt biến mất: mười hai cây còn một. Kiên nghi Trinh, rồi mua năm chục cây mới, ghi tên KIÊN lên từng cây và rình cả tuần.",
+    "punchlineMustNotAppear": [
+      "hãng bút",
+      "túi áo",
+      "cặp",
+      "nhập bút",
+      "47",
+      "bốn mươi bảy",
+      "bút chung"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Cây bút biến mất 🖊️ | Hài công sở",
+      "body": "Đầu tháng Kiên mua một hộp mười hai cây bút. Giờ còn một. Trinh nhận mượn bút đỏ, nhưng là để chấm lỗi báo cáo của Kiên. Kiên quyết bắt thủ phạm: mua năm chục cây mới, ghi tên KIÊN lên từng cây, đặt một cây làm mồi và rình cả tuần.\n\nVăn phòng bạn có \"kẻ trộm bút\" không?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Mười hai cây bút. Còn một. 🖊️\nKiên ghi tên lên năm chục cây mới và rình cả tuần.\n\nBạn đoán ai lấy?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP023.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP023.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 30000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

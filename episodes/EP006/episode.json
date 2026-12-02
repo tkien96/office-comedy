@@ -1,0 +1,60 @@
+{
+  "id": "EP006",
+  "title": "Ngày Kiên nói không",
+  "contentVersion": 1,
+  "contentHash": "5e216f70269677ab79924e0403647ed91e96578891252d90b78b0afe02d6b236",
+  "createdAt": "2026-11-19T07:52:40.739Z",
+  "duration": {
+    "contentEndSec": 66.38,
+    "videoSec": 66.411,
+    "durationInFrames": 1992,
+    "fps": 30
+  },
+  "paths": {
+    "root": "episodes/EP006",
+    "episodeJson": "episodes/EP006/episode.json",
+    "episodeLock": "episodes/EP006/.lock",
+    "scriptDir": "episodes/EP006/script",
+    "script": "episodes/EP006/script/script.json",
+    "scriptMd": "episodes/EP006/script/script.md",
+    "timeline": "episodes/EP006/script/timeline.json",
+    "audioDir": "episodes/EP006/audio",
+    "preview": "episodes/EP006/audio/dialogue-preview.wav",
+    "linesDir": "episodes/EP006/audio/lines",
+    "assetsDir": "episodes/EP006/assets",
+    "exportsDir": "episodes/EP006/exports",
+    "video": "episodes/EP006/exports/EP006.mp4",
+    "captions": "episodes/EP006/exports/EP006.srt",
+    "thumbnailsDir": "episodes/EP006/thumbnails",
+    "thumbnail9x16": "episodes/EP006/thumbnails/thumb-9x16.png",
+    "teaser1x1": "episodes/EP006/thumbnails/teaser-1x1.png",
+    "socialDir": "episodes/EP006/social",
+    "social": "episodes/EP006/social/social.json",
+    "reportsDir": "episodes/EP006/reports",
+    "qaReport": "episodes/EP006/reports/qa-report.md",
+    "captionsQc": "episodes/EP006/reports/captions-qc.md",
+    "deliveryDir": "episodes/EP006/delivery",
+    "publicAudio": "public/audio/episodes/EP006/dialogue.wav"
+  },
+  "versions": {
+    "voiceConfigHash": "79a5e10c01239a3f242835721c3564a0bef10c5ae134a821bf818bc163ef707f",
+    "sharedAssetsHash": "dbbb624b920fe35d8106e314e87e6d9fce53ae35c75de1838dfa7a7ac68b2524",
+    "gitCommit": "5617180",
+    "ttsModel": "vieneu@3.8.4/v3turbo-onnx-fp32/pnnbao-ump/VieNeu-TTS-v3-Turbo@61b85e3d937fbbacb387714180e8182823512523/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX@ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "stagingFile": "src/episodes/ep006-staging.ts",
+    "stagingHash": "77eee6876f245db6d4af53b0dca9a9c38d2967227f059e7659436054c22eb7d4",
+    "thumbnailDesignHash": "4d11ebd32aaf7b90cd869c6c1bf63678da06688e27b8eaa990eb4c434bc3a5a1"
+  },
+  "checks": {
+    "verify": {
+      "at": "2026-11-19",
+      "tool": "npm run episode:verify -- EP006",
+      "result": "10/10 đạt",
+      "videoSha256": "2ad98a5ea43b3b94c9f4fe7c414c2d2a6850732d13f9faf6a27c7d36509db9ae"
+    }
+  },
+  "published": {
+    "at": "2026-12-01T09:57:20.240Z",
+    "by": "studio"
+  }
+}

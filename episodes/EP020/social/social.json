@@ -1,0 +1,85 @@
+{
+  "$comment": "Nội dung social EP020, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP020). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP020",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Sếp xếp hàng đúng lịch, rồi khen lịch rõ ràng, công bằng và giao Kiên lập lịch họp cho cả phòng, mười lăm phút một cuộc: quyền lực một buổi chiều, phần thưởng là thêm một việc.",
+    "keepSecret": [
+      "Sếp xếp hàng đúng lịch",
+      "lập lịch họp cả phòng",
+      "thêm một việc"
+    ],
+    "allowedPremise": "Phòng sửa điện, chỉ còn một ổ cắm ngay dưới bàn Kiên. Trinh mang bánh tới xin cắm sạc; Kiên lần đầu có quyền lực và lập lịch sạc mười lăm phút một lượt. Rồi laptop của Sếp hết pin.",
+    "punchlineMustNotAppear": [
+      "lịch họp",
+      "thêm một việc",
+      "xếp hàng",
+      "đợi đến lượt",
+      "công bằng",
+      "phần thưởng"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Ổ cắm cuối cùng 🔌 | Hài công sở",
+      "body": "Phòng sửa điện, chỉ còn đúng một ổ cắm. Ngay dưới bàn Kiên. Trinh mang bánh tới xin sạc, và lần đầu tiên Kiên có quyền lực: lịch sạc mười lăm phút một lượt, bánh ngọt đổi mười lăm phút, bánh mặn đổi ba mươi phút. Rồi giữa buổi thuyết trình, laptop của Sếp hết pin.\n\nNếu bạn giữ ổ cắm cuối cùng của phòng, bạn sẽ làm gì?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Cả phòng còn đúng một ổ cắm. 🔌\nNó nằm dưới bàn Kiên.\n\nBạn sẽ trả bao nhiêu bánh cho một lượt sạc?",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP020.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP020.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 45000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

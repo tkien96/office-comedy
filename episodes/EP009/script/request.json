@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-19T10:08:30.699Z",
+  "requestToken": "cc-ep009-khao-sat-an-danh-20261119",
+  "ideaSource": "user",
+  "title": "Khảo sát ẩn danh",
+  "idea": "Sếp gửi phiếu khảo sát mức độ hài lòng ẩn danh. Kiên vốn cả nể nên chấm 5 sao cho việc tăng ca, trong khi cả phòng chấm thấp. Sếp bất ngờ, muốn tìm người chấm 5 sao để tuyên dương. Kiên phải giấu, vì nếu lộ ra thì đồng nghiệp sẽ không thích.",
+  "punchlineDirection": "Sếp muốn tìm và tuyên dương người chấm 5 sao cho tăng ca; Kiên phải giấu vì đồng nghiệp sẽ không thích nếu lộ ra.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Ý tưởng gốc 'Khảo sát ẩn danh' (5 sao cho cà phê) được người dùng đổi thành 5 sao cho việc tăng ca. Sếp không phải người xấu.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

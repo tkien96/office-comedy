@@ -1,0 +1,454 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-01T10:01:53.495Z",
+  "hash": "a597bf44966fb131d32f683814a675f69064773ab0dd40b9e0d214cb98b21825",
+  "source": "claude-code",
+  "note": "Bản đầu (Claude Code): Cây bút biến mất, 6 cảnh, hiểu lầm vô hại",
+  "baseVersion": null,
+  "proposalId": "p-mx4j1fpt-ygwxds",
+  "script": {
+    "$comment": "Dữ liệu kịch bản EP023 (nguồn duy nhất cho âm thanh và video). Mỗi beat là câu thoại (line) hoặc nhịp hành động không lời (action, \"sec\" theo nội dung hành động). Hành động diễn ra trong lúc có thoại ghi ở \"visual\" của câu đó, không cộng thêm thời gian. Bút và số đếm thể hiện bằng thẻ chữ. Hiểu lầm vô hại: Sếp không cố ý lấy bút, cũng không biết từ đầu.",
+    "id": "EP023",
+    "title": "Cây bút biến mất",
+    "logline": "Bút của Kiên lần lượt biến mất. Kiên ghi tên lên năm chục cây bút mới và rình cả tuần, rồi thấy chữ KIÊN trong túi áo Sếp.",
+    "creative": {
+      "premise": "Kiên mất bút liên tục, nghi Trinh, ghi tên lên từng cây bút mới và rình; trong buổi họp Sếp rút ra bút ghi KIÊN, trong cặp có 47 cây.",
+      "punchline": "Sếp tưởng ống bút là bút chung và tưởng KIÊN là tên hãng bút, viết trơn, tìm mua mãi không thấy; Kiên có thêm một việc: nhập bút cho sếp."
+    },
+    "fps": 30,
+    "timing": {
+      "turnGapSec": 0.22,
+      "sameTurnGapSec": 0.2,
+      "leadInSec": 0.25
+    },
+    "scenes": [
+      {
+        "id": "S1",
+        "title": "Còn một cây",
+        "location": "office",
+        "speakers": [
+          "kien",
+          "trinh"
+        ],
+        "note": "Văn phòng."
+      },
+      {
+        "id": "S2",
+        "title": "Nghi phạm",
+        "location": "pantry",
+        "speakers": [
+          "kien",
+          "trinh"
+        ]
+      },
+      {
+        "id": "S3",
+        "title": "Cái bẫy",
+        "location": "office",
+        "speakers": [
+          "kien",
+          "trinh"
+        ]
+      },
+      {
+        "id": "S4",
+        "title": "Ba cây bút",
+        "location": "meeting",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Phòng họp."
+      },
+      {
+        "id": "S5",
+        "title": "Cái cặp",
+        "location": "meeting",
+        "speakers": [
+          "kien",
+          "sep"
+        ]
+      },
+      {
+        "id": "S6",
+        "title": "Hãng bút",
+        "location": "meeting",
+        "speakers": [
+          "kien",
+          "sep"
+        ],
+        "note": "Lời dẫn chốt là của Kiên."
+      }
+    ],
+    "beats": [
+      {
+        "id": "n01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Đầu tháng tôi mua một hộp mười hai cây bút.",
+        "visual": "Văn phòng. Kiên và Trinh ngồi ở bàn.",
+        "expression": {
+          "kien": "neutral"
+        }
+      },
+      {
+        "id": "a01",
+        "scene": "S1",
+        "kind": "action",
+        "desc": "Kiên lục ống bút trên bàn, chỉ còn một cây. Thẻ: Bút của Kiên: 12 → 1.",
+        "sec": 1.6
+      },
+      {
+        "id": "n02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Giờ còn một.",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "kien",
+        "text": "Trinh ơi, em có thấy bút của anh đâu không?",
+        "expression": {
+          "kien": "neutral",
+          "trinh": "neutral"
+        }
+      },
+      {
+        "id": "t01",
+        "scene": "S1",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Bút nào anh? Bút bi xanh hả?",
+        "expression": {
+          "trinh": "neutral"
+        }
+      },
+      {
+        "id": "k02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "kien",
+        "text": "Mười một cây bút bi xanh.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "t02",
+        "scene": "S1",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Trời, vậy là mất gần hết hộp rồi còn gì.",
+        "expression": {
+          "trinh": "surprised"
+        }
+      },
+      {
+        "id": "k03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Em nói thiệt đi. Em có mượn bút của anh không?",
+        "visual": "Pantry. Kiên và Trinh đứng cạnh bình nước.",
+        "expression": {
+          "kien": "suspicious",
+          "trinh": "neutral"
+        }
+      },
+      {
+        "id": "t03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Em chỉ mượn bút đỏ thôi.",
+        "expression": {
+          "trinh": "neutral"
+        }
+      },
+      {
+        "id": "t04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Bút đỏ để chấm lỗi báo cáo của anh.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "k04",
+        "scene": "S2",
+        "kind": "line",
+        "role": "kien",
+        "text": "Báo cáo của anh có nhiều lỗi vậy sao?",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "t05",
+        "scene": "S2",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Hết một cây rồi đó anh.",
+        "expression": {
+          "trinh": "happy"
+        }
+      },
+      {
+        "id": "n03",
+        "scene": "S2",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tôi chưa tìm ra bút xanh. Nhưng biết thêm một tin buồn.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a02",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Văn phòng. Kiên mở hộp bút mới, ghi chữ KIÊN lên từng cây. Thẻ: Bút mới: 50 cây, cây nào cũng ghi KIÊN.",
+        "sec": 1.8
+      },
+      {
+        "id": "t06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh mua tới năm chục cây luôn hả?",
+        "expression": {
+          "trinh": "surprised",
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "k05",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Mua sỉ cho rẻ. Giờ ai lấy là biết ngay.",
+        "expression": {
+          "kien": "happy"
+        }
+      },
+      {
+        "id": "a03",
+        "scene": "S3",
+        "kind": "action",
+        "desc": "Kiên đặt một cây bút giữa bàn làm mồi, núp sau màn hình rình.",
+        "sec": 1.6
+      },
+      {
+        "id": "t07",
+        "scene": "S3",
+        "kind": "line",
+        "role": "trinh",
+        "text": "Anh định rình vậy cả ngày hả?",
+        "expression": {
+          "trinh": "suspicious"
+        }
+      },
+      {
+        "id": "k06",
+        "scene": "S3",
+        "kind": "line",
+        "role": "kien",
+        "text": "Cả tuần. Tới khi bắt được thủ phạm.",
+        "expression": {
+          "kien": "suspicious"
+        }
+      },
+      {
+        "id": "n04",
+        "scene": "S3",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Tôi rình cả tuần. Bút vẫn mất, toàn lúc tôi đi họp.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a04",
+        "scene": "S4",
+        "kind": "action",
+        "desc": "Phòng họp. Sếp rút từ túi áo ra ba cây bút, cây nào cũng ghi chữ KIÊN.",
+        "sec": 1.8
+      },
+      {
+        "id": "s01",
+        "scene": "S4",
+        "kind": "line",
+        "role": "sep",
+        "text": "Các em xem số liệu quý này nhé.",
+        "expression": {
+          "sep": "neutral",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k07",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… sếp ơi, mấy cây bút đó…",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "s02",
+        "scene": "S4",
+        "kind": "line",
+        "role": "sep",
+        "text": "À, bút này viết trơn lắm. Em dùng thử không?",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "k08",
+        "scene": "S4",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… em dùng rồi ạ.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "k09",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "text": "Sếp lấy bút này ở đâu vậy ạ?",
+        "expression": {
+          "kien": "neutral",
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "s03",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Ở cái ống bút đầu dãy bàn. Anh tưởng bút chung của phòng.",
+        "expression": {
+          "sep": "neutral"
+        }
+      },
+      {
+        "id": "a05",
+        "scene": "S5",
+        "kind": "action",
+        "desc": "Sếp mở cặp ra. Bên trong đầy bút. Thẻ: Trong cặp Sếp: 47 cây, cây nào cũng ghi KIÊN.",
+        "sec": 1.8
+      },
+      {
+        "id": "k10",
+        "scene": "S5",
+        "kind": "line",
+        "role": "kien",
+        "text": "Bốn mươi bảy cây…",
+        "expression": {
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "s04",
+        "scene": "S5",
+        "kind": "line",
+        "role": "sep",
+        "text": "Bút tốt thì anh để dành. Hết lại khó mua.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "s05",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "text": "Mà Kiên này, KIÊN là hãng bút nào thế?",
+        "expression": {
+          "sep": "neutral",
+          "kien": "surprised"
+        }
+      },
+      {
+        "id": "k11",
+        "scene": "S6",
+        "kind": "line",
+        "role": "kien",
+        "text": "Dạ… KIÊN là em đó sếp.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "s06",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "text": "Ơ, anh tưởng KIÊN là tên hãng bút.",
+        "expression": {
+          "sep": "surprised"
+        }
+      },
+      {
+        "id": "s07",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "text": "Viết trơn lắm. Anh tìm mua mãi không thấy bán.",
+        "expression": {
+          "sep": "happy"
+        }
+      },
+      {
+        "id": "s08",
+        "scene": "S6",
+        "kind": "line",
+        "role": "sep",
+        "text": "Thế em mua giúp anh một hộp nhé.",
+        "expression": {
+          "sep": "happy",
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "n05",
+        "scene": "S6",
+        "kind": "line",
+        "role": "narrator",
+        "text": "Từ hôm đó, tôi có thêm một việc: nhập bút cho sếp.",
+        "expression": {
+          "kien": "embarrassed"
+        }
+      },
+      {
+        "id": "a06",
+        "scene": "S6",
+        "kind": "action",
+        "desc": "Sếp trả cặp bút cho Kiên, nhưng giữ lại một cây trong túi áo; kết thúc.",
+        "sec": 1.4
+      }
+    ],
+    "duration": {
+      "minSec": 60,
+      "targetRangeSec": [
+        60,
+        90
+      ]
+    }
+  }
+}

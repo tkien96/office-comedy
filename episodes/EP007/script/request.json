@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-19T08:25:57.755Z",
+  "requestToken": "cc-c70193c0-9836-400d-bf1e-2f47626248d9",
+  "ideaSource": "user",
+  "title": "Sinh nhật bất ngờ",
+  "idea": "Trinh rủ Kiên lén tổ chức sinh nhật bất ngờ cho Sếp ở pantry: bánh kem, nến, thiệp ký tên cả phòng. Sếp cứ xuất hiện đúng lúc nguy hiểm, Kiên phải chống chế: giấu bánh, nhét thiệp vào áo, bịa cuộc họp khẩn để giữ Sếp trong phòng họp.",
+  "punchlineDirection": "Đúng giờ, Kiên bưng bánh ra chúc Sếp; Sếp nói sinh nhật mình tháng Ba, hôm nay là sinh nhật Kiên. Trinh và Sếp mới là người tổ chức; vụ sinh nhật Sếp chỉ là trò đánh lạc hướng. Kết ấm áp.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "pantry",
+  "notes": "Lần đầu kết ấm áp. Sếp điềm tĩnh, có chút tinh nghịch, mê quy trình. Không hát bài hát có thật (bản quyền).",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

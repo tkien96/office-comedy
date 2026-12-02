@@ -1,0 +1,84 @@
+{
+  "$comment": "Nội dung social EP022, dạng dùng chung: shared.video / shared.teaser dùng cho mọi nền tảng; bài của từng nền tảng chỉ giữ thông tin riêng (loại bài, ảnh, phụ đề, khung bìa). Đăng thủ công bằng bộ delivery (npm run episode:delivery -- EP022). social.md tạo bằng npm run episode:social. Không lộ câu chốt, không hứa ngày/giờ.",
+  "episode": "EP022",
+  "language": "vi",
+  "spoilerGuard": {
+    "punchline": "Sếp cũng không qua được cổng: ảnh thẻ của Sếp chụp lúc đang ăn bánh mì. Sếp lẳng lặng cắn bánh mì trước máy; Kiên và Sếp nhìn nhau, không ai nói gì.",
+    "keepSecret": [
+      "Sếp không qua được cổng",
+      "ảnh thẻ của Sếp đang ăn bánh mì",
+      "Sếp cắn bánh mì trước máy"
+    ],
+    "allowedPremise": "Công ty lắp cổng chấm công nhận diện khuôn mặt, học từ ảnh thẻ. Máy nhận ra mọi người, trừ Kiên: ảnh thẻ của Kiên là tấm đang hắt hơi. Cả tuần Kiên hắt hơi ở cổng, đồng nghiệp tưởng Kiên bị cúm.",
+    "punchlineMustNotAppear": [
+      "bánh mì",
+      "ăn sáng",
+      "sếp cũng",
+      "ngon miệng",
+      "Xin chào, sếp"
+    ],
+    "note": "Danh sách từ khóa chỉ là lưới lọc thô, KHÔNG chứng minh bài không spoil. Đọc lại từng bài trước khi đăng."
+  },
+  "shared": {
+    "video": {
+      "title": "Máy chấm công nhận diện khuôn mặt 🤧 | Hài công sở",
+      "body": "Công ty lắp cổng chấm công bằng khuôn mặt, máy học từ ảnh thẻ nhân viên. Trinh qua cổng chưa tới một giây. Đến lượt Kiên: \"Không nhận diện được\". Cười cũng không được, nghiêm mặt cũng không. Vì ảnh thẻ của Kiên là tấm… đang hắt hơi.\n\nẢnh thẻ của bạn chụp lúc nào?\n\nPhim hoạt hình hài công sở, lồng tiếng Việt.",
+      "hashtags": [
+        "#haicongso",
+        "#congso",
+        "#vanphong",
+        "#hoathinh"
+      ]
+    },
+    "teaser": {
+      "body": "Máy chấm công nhận ra cả phòng. 🤧\nTrừ Kiên.\n\nGợi ý: ảnh thẻ của Kiên là tấm đang hắt hơi.",
+      "hashtags": [
+        "#haicongso",
+        "#congso"
+      ]
+    }
+  },
+  "platforms": {
+    "youtube": {
+      "video": {
+        "kind": "short",
+        "extraHashtags": [
+          "#Shorts"
+        ],
+        "madeForKids": false,
+        "privacyAtUpload": "private",
+        "captionsFile": "exports/EP022.srt",
+        "thumbnail": "thumbnails/thumb-9x16.png"
+      },
+      "teaser": {
+        "kind": "community_text",
+        "optional": true,
+        "image": "thumbnails/teaser-1x1.png",
+        "note": "Tùy chọn. Đăng tay trong YouTube Studio (mục Cộng đồng)."
+      }
+    },
+    "facebook": {
+      "video": {
+        "kind": "reel",
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "captionsFile": "exports/EP022.srt"
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    },
+    "tiktok": {
+      "video": {
+        "kind": "video",
+        "coverTimestampMs": 38000,
+        "coverImage": "thumbnails/thumb-9x16.png",
+        "note": "Ảnh bìa: chọn khung hình gợi ý ở coverTimestampMs, hoặc tải ảnh bìa lên nếu app cho phép (xem delivery/tiktok.md)."
+      },
+      "teaser": {
+        "kind": "photo",
+        "image": "thumbnails/teaser-1x1.png"
+      }
+    }
+  }
+}

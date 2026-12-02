@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-20T08:06:13.056Z",
+  "requestToken": "cc-ep014-mot-ngay-nghi-phep-20261120",
+  "ideaSource": "user",
+  "title": "Một ngày nghỉ phép",
+  "idea": "Kiên xin nghỉ đúng một ngày, Sếp duyệt ngay khiến Kiên lo. Kiên bàn giao cho Trinh hai mươi mục (có cả \"tưới cây, đừng tưới nhiều\"). Hôm nghỉ, Kiên \"tiện đường ghé lấy cái sạc\", gặp Trinh ở sảnh, ở pantry dặn thêm việc và trả lời nhóm chat cả ngày, rồi lỡ ngồi vào cuộc họp 3 giờ \"chỉ để nghe thôi\".",
+  "punchlineDirection": "Sếp: \"Em nghỉ phép mà làm đủ tám tiếng. Anh ghi ngày công nhé, phép giữ lại cho em.\" Lời dẫn: tháng sau Kiên lại xin nghỉ, và lại tiện đường ghé lấy cái sạc.",
+  "characters": [
+    "kien",
+    "trinh",
+    "sep"
+  ],
+  "setting": "office",
+  "notes": "Người dùng chọn ý tưởng 2 cho EP014, câu chốt chính (ghi ngày công, giữ phép). Dùng lại bối cảnh có sẵn: văn phòng, sảnh, pantry, phòng họp.",
+  "duration": {
+    "minSec": 60,
+    "targetRangeSec": [
+      60,
+      90
+    ]
+  }
+}

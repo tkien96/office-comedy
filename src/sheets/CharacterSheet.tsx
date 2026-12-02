@@ -13,7 +13,7 @@ import {
 } from "../characters/types";
 import { FONT_FAMILY } from "../design/fonts";
 
-export const SHEET = { width: 2800, height: 2860 } as const;
+export const SHEET = { width: 2800, height: 3740 } as const;
 
 const EXPRESSION_LABEL: Record<Expression, string> = {
   neutral: "Bình thường",
